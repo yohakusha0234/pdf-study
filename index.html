@@ -82,6 +82,49 @@ canvas:not([hidden]) {
   margin: auto;
   background: white;
 }
+.exam-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 145px), 1fr));
+  gap: 12px;
+  margin: 16px 0;
+}
+#exam-study select {
+  display: block;
+  width: 100%;
+  padding: 9px;
+  margin-top: 4px;
+  border: 1px solid #C8D1C7;
+  border-radius: 8px;
+  color: inherit;
+  background: white;
+  font: inherit;
+}
+.exam-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+.exam-attribution {
+  font-size: 14px;
+}
+#ex-images img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 760px;
+  margin: auto;
+}
+#ex-pdf {
+  width: 100%;
+  height: 65vh;
+  border: 1px solid #C8D1C7;
+  border-radius: 10px;
+}
+#ex-result.has-answer {
+  font-size: 20px;
+  font-weight: 700;
+  padding: 12px 0;
+}
 #filename {
   overflow-wrap: anywhere;
 }
@@ -124,23 +167,43 @@ footer {
     </div>
   </section>
 
-<section class="card" id="exam-study">
-<h2>過去問・公式例題</h2><p>愛知県 高卒程度・公式例題（3問）</p>
-<label><input type="checkbox" id="ex-review"> 苦手な問題のみ</label><p id="ex-progress"></p>
-<div id="ex-content">
-  <p id="ex-title"></p>
-  <a id="ex-link" target="_blank" rel="noopener">公式問題PDFを別タブで開く</a>
-  <p id="ex-pdf-help"><small>埋め込み表示が白紙の場合や目的のページが開かない場合は、上のリンクから原本を開いてページを選んでください。</small></p>
-  <iframe id="ex-pdf" title="公式問題PDF" aria-describedby="ex-pdf-help"
-    style="width:100%;height:65vh;border:1px solid #C8D1C7;border-radius:10px" loading="lazy"></iframe>
-  <div class="toolbar" id="ex-options"></div>
-  <p id="ex-result" role="status"></p>
-  <div class="toolbar" id="ex-rating"></div>
-</div><div class="toolbar"><button id="ex-prev">前へ</button><button id="ex-next">次へ</button></div><small id="ex-save"></small>
-</section>
-<script>
-(()=>{const $=s=>document.getElementById('ex-'+s), key='yohaku-aichi-v1', correct=[3,1,2], subjects=['社会科学','自然科学','数的推理'];let records={},pos=0;try{records=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch(e){}const save=()=>{try{localStorage.setItem(key,JSON.stringify(records));$('save').textContent='学習記録を保存しました'}catch(e){$('save').textContent='学習記録を保存できませんでした'}};const list=()=>[0,1,2].filter(i=>!$('review').checked||(records[i]&&(records[i].answer!==correct[i]||['△','×'].includes(records[i].rating))));function render(){const a=list();pos=Math.max(0,Math.min(pos,a.length-1));const i=a[pos];$('progress').textContent=a.length?(pos+1)+' / '+a.length:'復習対象なし';$('content').hidden=i===undefined;$('prev').disabled=pos===0;$('next').disabled=pos>=a.length-1;if(i===undefined)return;$('title').textContent='第'+(i+1)+'問 '+subjects[i];$('link').href='https://www.pref.aichi.jp/uploaded/attachment/606236.pdf#page='+(i+1);if($('pdf').getAttribute('src')!==$('link').href)$('pdf').src=$('link').href;$('options').replaceChildren();$('rating').replaceChildren();const r=records[i];$('result').style.cssText=r?'font-size:20px;font-weight:700;color:'+(r.answer===correct[i]?'#34734b':'#a53e3e')+';padding:12px 0':'';$('result').textContent=r?(r.answer===correct[i]?'○ 正解！':'× 不正解')+' ／ 公式正答：'+correct[i]+' ／ 理解度：'+(r.rating||'未記録'):'';for(let n=1;n<=5;n++){const b=document.createElement('button');b.textContent=n;b.setAttribute('aria-pressed',String(r?.answer===n));if(r?.answer===n){b.style.background=r.answer===correct[i]?'#34734b':'#a53e3e';b.style.outline='3px solid '+b.style.background;b.style.outlineOffset='3px'}b.onclick=()=>{records[i]={answer:n,rating:records[i]?.rating};save();render()};$('options').append(b)}if(r)for(const v of ['○','△','×']){const b=document.createElement('button');b.textContent=v+' '+({'○':'理解できた','△':'自信がない','×':'理解できない'}[v]);b.setAttribute('aria-pressed',String(r.rating===v));b.style.background=r.rating===v?({'○':'#34734b','△':'#916a20','×':'#a53e3e'}[v]):'#e8ebe6';b.style.color=r.rating===v?'white':'#383F39';if(r.rating===v){b.textContent+=' ✓';b.style.fontWeight='700'}b.onclick=()=>{records[i].rating=v;save();render()};$('rating').append(b)}}$('review').onchange=()=>{pos=0;render()};$('prev').onclick=()=>{pos--;render()};$('next').onclick=()=>{pos++;render()};render()})();
-</script>
+  <section class="card" id="exam-study">
+    <h2>過去問・公式例題</h2>
+    <p id="ex-count" role="status">教材を読み込み中…</p>
+    <div class="exam-filters">
+      <label>年度 <select id="ex-year"><option value="">すべて</option></select></label>
+      <label>出典 <select id="ex-source-filter"><option value="">すべて</option></select></label>
+      <label>分野 <select id="ex-subject"><option value="">すべて</option></select></label>
+    </div>
+    <label><input type="checkbox" id="ex-review"> 苦手な問題のみ</label>
+    <p id="ex-progress" aria-live="polite"></p>
+    <div id="ex-content" hidden>
+      <label>問題 <select id="ex-question"></select></label>
+      <h3 id="ex-title"></h3>
+      <p id="ex-meta"></p>
+      <p class="exam-links">
+        <a id="ex-link" target="_blank" rel="noopener">公式問題PDFを別タブで開く</a>
+        <a id="ex-answer-key" target="_blank" rel="noopener">公式正答を別タブで開く</a>
+      </p>
+      <div id="ex-images"></div>
+      <p id="ex-image-error" role="status" hidden>問題画像を表示できませんでした。公式問題PDFを開いてください。</p>
+      <div id="ex-embed" hidden>
+        <p id="ex-pdf-help"><small>愛知県公式サイトのPDFを表示しています。白紙の場合は、上のリンクから原本を開いてください。</small></p>
+        <iframe id="ex-pdf" title="愛知県公式サイトの問題PDF" aria-describedby="ex-pdf-help" loading="lazy"></iframe>
+      </div>
+      <p class="exam-attribution">
+        <a id="ex-source" target="_blank" rel="noopener"></a>
+        <span id="ex-attribution"></span>
+        <a id="ex-terms" target="_blank" rel="noopener">利用条件</a>
+      </p>
+      <div class="toolbar" id="ex-options"></div>
+      <p id="ex-result" role="status"></p>
+      <div class="toolbar" id="ex-rating"></div>
+    </div>
+    <div class="toolbar"><button id="ex-prev" disabled>前へ</button><button id="ex-next" disabled>次へ</button></div>
+    <small id="ex-save" role="status"></small>
+  </section>
+  <script defer src="exam-bank.js"></script>
 
   <footer>余白舎 — Version 0.1</footer>
 </main>
