@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F5F3EE">
+<title>余白。</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #F5F3EE;
+  color: #383F39;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 28px 20px 60px;
+}
+h1 {
+  font-size: 36px;
+  letter-spacing: 5px;
+  margin-bottom: 8px;
+}
+.subtitle {
+  color: #778278;
+  font-size: 14px;
+  margin-bottom: 32px;
+}
+h2 { font-size: 19px; }
+.upload {
+  display: block;
+  padding: 36px 20px;
+  border: 2px dashed #C8D1C7;
+  border-radius: 18px;
+  background: white;
+  text-align: center;
+  cursor: pointer;
+}
+.upload span {
+  display: block;
+  font-size: 34px;
+  color: #849B89;
+  margin-bottom: 10px;
+}
+small { color: #778278; }
+input[type="file"] { display: none; }
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  margin-top: 16px;
+}
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 16px;
+  background: #849B89;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+button:disabled { opacity: .4; }
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0;
+}
+.viewer {
+  overflow: auto;
+  background: #E5E7E1;
+  padding: 10px;
+  border-radius: 12px;
+}
+canvas {
+  display: block;
+  margin: auto;
+  background: white;
+}
+#filename {
+  overflow-wrap: anywhere;
+}
+footer {
+  text-align: center;
+  color: #929B92;
+  font-size: 12px;
+  margin-top: 40px;
+}
+</style>
+</head>
+<body>
+<main>
+  <h1>余白。</h1>
+  <p class="subtitle">自分のペースで、少しずつ。</p>
+
+  <label class="upload">
+    <span>＋</span>
+    <strong>教材を追加</strong>
+    <p><small>PDFファイルを読み込む</small></p>
+    <input id="file" type="file" accept="application/pdf,.pdf">
+  </label>
+
+  <h2>マイ教材</h2>
+  <section class="card">
+    <strong id="filename">まだ教材がありません</strong>
+    <p id="status"><small>PDFを追加して学習を始めましょう。</small></p>
+
+    <div id="reader" hidden>
+      <div class="toolbar">
+        <button id="prev">前へ</button>
+        <span id="page"></span>
+        <button id="next">次へ</button>
+        <button id="minus">縮小</button>
+        <button id="plus">拡大</button>
+      </div>
+      <div class="viewer" id="viewer">
+        <canvas id="canvas"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <footer>余白舎 — Version 0.1</footer>
+</main>
+
+<script type="module">
+import * as pdfjsLib from
+"https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs";
+
+pdfjsLib.GlobalWorkerOptions.workerSrc =
+"https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs";
+
+const $ = id => document.getElementById(id);
+let pdf = null;
+let page = 1;
+let zoom = 1;
+let busy = false;
+
+async function render() {
+  if (!pdf || busy) return;
+  busy = true;
+
+  try {
+    const p = await pdf.getPage(page);
+    const base = p.getViewport({ scale: 1 });
+    const width = Math.max(100, $("viewer").clientWidth - 20);
+    const viewport = p.getViewport({
+      scale: width / base.width * zoom
+    });
+
+    const canvas = $("canvas");
+    const ratio = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.ceil(viewport.width * ratio);
+    canvas.height = Math.ceil(viewport.height * ratio);
+    canvas.style.width = viewport.width + "px";
+    canvas.style.height = viewport.height + "px";
+
+    await p.render({
+      canvasContext: canvas.getContext("2d"),
+      viewport,
+      transform: [ratio, 0, 0, ratio, 0, 0]
+    }).promise;
+
+    $("page").textContent = page + " / " + pdf.numPages;
+    $("prev").disabled = page <= 1;
+    $("next").disabled = page >= pdf.numPages;
+  } catch (error) {
+    $("status").textContent = "表示エラー：" + error.message;
+  } finally {
+    busy = false;
+  }
+}
+
+$("file").addEventListener("change", async event => {
+  const file = event.target.files[0];
+  if (!file || busy) return;
+
+  $("status").textContent = "読み込み中…";
+
+  try {
+    const data = await file.arrayBuffer();
+    pdf = await pdfjsLib.getDocument({ data }).promise;
+    page = 1;
+    zoom = 1;
+    $("filename").textContent = file.name;
+    $("status").textContent = pdf.numPages + "ページ";
+    $("reader").hidden = false;
+    await render();
+  } catch (error) {
+    $("status").textContent = "読み込みエラー：" + error.message;
+  }
+});
+
+$("prev").onclick = () => {
+  if (pdf && !busy && page > 1) {
+    page--;
+    render();
+  }
+};
+$("next").onclick = () => {
+  if (pdf && !busy && page < pdf.numPages) {
+    page++;
+    render();
+  }
+};
+$("plus").onclick = () => {
+  if (!busy) {
+    zoom = Math.min(zoom + 0.25, 3);
+    render();
+  }
+};
+$("minus").onclick = () => {
+  if (!busy) {
+    zoom = Math.max(zoom - 0.25, 0.5);
+    render();
+  }
+};
+</script>
+</body>
+</html>
