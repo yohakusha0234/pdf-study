@@ -124,6 +124,15 @@ footer {
     </div>
   </section>
 
+<section class="card" id="exam-study">
+<h2>過去問・公式例題</h2><p>愛知県 高卒程度・公式例題（3問）</p>
+<label><input type="checkbox" id="ex-review"> 苦手な問題のみ</label><p id="ex-progress"></p>
+<div id="ex-content"><p id="ex-title"></p><a id="ex-link" target="_blank" rel="noopener">公式問題PDFを開く</a><div class="toolbar" id="ex-options"></div><p id="ex-result" role="status"></p><div class="toolbar" id="ex-rating"></div></div><div class="toolbar"><button id="ex-prev">前へ</button><button id="ex-next">次へ</button></div><small id="ex-save"></small>
+</section>
+<script>
+(()=>{const $=s=>document.getElementById('ex-'+s), key='yohaku-aichi-v1', correct=[3,1,2], subjects=['社会科学','自然科学','数的推理'];let records={},pos=0;try{records=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch(e){}const save=()=>{try{localStorage.setItem(key,JSON.stringify(records));$('save').textContent='学習記録を保存しました'}catch(e){$('save').textContent='学習記録を保存できませんでした'}};const list=()=>[0,1,2].filter(i=>!$('review').checked||(records[i]&&(records[i].answer!==correct[i]||['△','×'].includes(records[i].rating))));function render(){const a=list();pos=Math.max(0,Math.min(pos,a.length-1));const i=a[pos];$('progress').textContent=a.length?(pos+1)+' / '+a.length:'復習対象なし';$('content').hidden=i===undefined;$('prev').disabled=pos===0;$('next').disabled=pos>=a.length-1;if(i===undefined)return;$('title').textContent='第'+(i+1)+'問 '+subjects[i];$('link').href='https://www.pref.aichi.jp/uploaded/attachment/606236.pdf#page='+(i+1);$('options').replaceChildren();$('rating').replaceChildren();const r=records[i];$('result').textContent=r?(r.answer===correct[i]?'正解':'不正解')+' ／ 公式正答：'+correct[i]+' ／ 理解度：'+(r.rating||'未記録'):'';for(let n=1;n<=5;n++){const b=document.createElement('button');b.textContent=n;b.onclick=()=>{records[i]={answer:n,rating:records[i]?.rating};save();render()};$('options').append(b)}if(r)for(const v of ['○','△','×']){const b=document.createElement('button');b.textContent=v;b.onclick=()=>{records[i].rating=v;save();render()};$('rating').append(b)}}$('review').onchange=()=>{pos=0;render()};$('prev').onclick=()=>{pos--;render()};$('next').onclick=()=>{pos++;render()};render()})();
+</script>
+
   <footer>余白舎 — Version 0.1</footer>
 </main>
 
