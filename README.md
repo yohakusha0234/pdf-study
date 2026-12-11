@@ -44,3 +44,9 @@ PDF教材を活用した暗記・復習用学習アプリ
 | [人事院 海上保安大学校学生採用試験](https://www.jinji.go.jp/saiyo/siken/mondairei/mondairei_30.html) | 2025年度 | 第8〜19問、第21〜40問 |
 | [人事院 海上保安学校学生採用試験（特別）](https://www.jinji.go.jp/saiyo/siken/mondairei/mondairei_31.html) | 2025・2026年度 | 各 第8〜40問 |
 | [愛知県 教養試験（高卒程度）](https://www.pref.aichi.jp/soshiki/jinji-syokuin/sikenmondai-reidai.html) | 年度非公表 | 第1〜3問 |
+
+## AI作成の解説
+
+初回は、数的・判断推理などを中心に33問の解説を公開しています。「解説つきのみ」で絞り込めます。公式正答と解説は、その問題に解答してから表示します。すでに学習記録がある問題も、開き直すと再解答できます。解答履歴と復習日時は従来と同じ場所に保存されます。
+
+解説データは [solutions.json](exam-materials/solutions.json) に収録しています。既存の問題IDと公式正答が一致した解説を表示します。計算・論理は原本との照合と再計算（一部は全候補の列挙）を行い、法令・化学の説明は文中の参照資料と照合しました。残り365問の解説は準備中です。

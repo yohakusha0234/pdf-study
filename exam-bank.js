@@ -38,7 +38,8 @@
   let reviewQueue;
   let currentQuestion;
   let initialRecord;
-  let hidePreviousAnswer = false;
+  let hidePreviousAnswer = true;
+  let solutions = {};
 
   function readRecords(key) {
     try {
@@ -71,8 +72,14 @@
     return Number.isFinite(record.dueAt) ? record.dueAt <= now : isWeak(question, record);
   }
 
+  function solutionFor(question) {
+    const solution = solutions[question.id];
+    return solution?.answer === question.answer ? solution : undefined;
+  }
+
   function matchesFilters(question, activeFilters = filters) {
-    return activeFilters.every(([select, value]) => !select.value || value(question) === select.value);
+    return activeFilters.every(([select, value]) => !select.value || value(question) === select.value) &&
+      (!element('with-solutions').checked || Boolean(question.explanationUrl || solutionFor(question)));
   }
 
   function schedule(question, record, now) {
@@ -184,15 +191,9 @@
     element('title').textContent = '第' + number + '問 ' + subject;
     element('meta').textContent = [paper.source, paper.year, paper.exam, paper.kind].join(' ／ ');
     element('link').href = url;
-    element('answer-key').href = paper.keyUrl;
     element('source').href = paper.sourceUrl;
     element('source').textContent = '出典：' + paper.source + '公式サイト';
     element('terms').href = paper.terms;
-    const explanation = element('explanation-link');
-    explanation.hidden = !question.explanationUrl;
-    if (question.explanationUrl) explanation.href = question.explanationUrl;
-    else explanation.removeAttribute('href');
-    element('explanation-missing').hidden = Boolean(question.explanationUrl);
     element('attribution').textContent = isExample ? '' : '（原本から設問範囲を切り出し）';
     element('embed').hidden = !isExample;
     element('image-error').hidden = true;
@@ -213,6 +214,57 @@
     }
   }
 
+  function updateExplanation(question, answered) {
+    const panel = element('solution');
+    const official = element('explanation-link');
+    const key = element('answer-key');
+    const sources = element('solution-sources');
+    const solution = answered ? solutionFor(question) : undefined;
+    panel.hidden = !solution;
+    key.hidden = !answered;
+    official.hidden = !answered || !question.explanationUrl;
+    element('explanation').hidden = !answered;
+    element('explanation-missing').hidden = Boolean(solution || question.explanationUrl);
+    if (answered) key.href = question.paper.keyUrl;
+    else key.removeAttribute('href');
+    if (!official.hidden) official.href = question.explanationUrl;
+    else official.removeAttribute('href');
+    if (!solution) {
+      panel.open = false;
+      element('solution-idea').textContent = '';
+      element('solution-steps').replaceChildren();
+      element('solution-check').textContent = '';
+      sources.replaceChildren();
+      sources.hidden = true;
+      return;
+    }
+
+    element('solution-idea').textContent = solution.idea;
+    element('solution-steps').replaceChildren(...solution.steps.map(step => {
+      const item = document.createElement('li');
+      item.textContent = step.text;
+      for (const expression of step.equations || []) {
+        const equation = document.createElement('span');
+        equation.className = 'solution-equation';
+        equation.textContent = expression;
+        item.append(equation);
+      }
+      return item;
+    }));
+    element('solution-check').textContent = solution.check;
+    sources.replaceChildren(...(solution.sources || []).map(({ label, url }) => {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = url;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      link.textContent = label;
+      item.append(link);
+      return item;
+    }));
+    sources.hidden = !sources.childElementCount;
+  }
+
   function updateAnswers(question) {
     const saved = recordFor(question);
     const record = hidePreviousAnswer || !isAnswered(saved) ? undefined : saved;
@@ -223,7 +275,7 @@
     result.textContent = record
       ? (correct ? '○ 正解！' : '× 不正解') + ' ／ 公式正答：' + question.answer + ' ／ 理解度：' + (record.rating || '未記録')
       : '';
-    element('explanation').hidden = !record;
+    updateExplanation(question, Boolean(record));
     element('schedule').textContent = !record ? '' : Number.isFinite(record.dueAt)
       ? (record.dueAt <= Date.now() ? '復習期限に達しています' : '次の復習 ' + formatDate.format(record.dueAt))
       : '';
@@ -280,14 +332,14 @@
     if (currentQuestion !== question) {
       currentQuestion = question;
       initialRecord = recordFor(question);
-      hidePreviousAnswer = Boolean(reviewQueue);
+      hidePreviousAnswer = true;
     }
     picker.value = question.id;
     updateMaterial(question);
     updateAnswers(question);
   }
 
-  for (const control of [...filters.map(([select]) => select), element('review'), element('due')]) {
+  for (const control of [...filters.map(([select]) => select), element('review'), element('due'), element('with-solutions')]) {
     control.onchange = resetQueue;
   }
   element('restart').onclick = resetQueue;
@@ -304,6 +356,31 @@
 
   refreshFilters();
   render();
+  function updateCount() {
+    const archiveCount = questions.length - examples.length;
+    const explanationCount = questions.filter(question => solutionFor(question) || question.explanationUrl).length;
+    element('count').textContent = '過去問 ' + archiveCount + '問 ／ 公式例題 ' + examples.length +
+      '問 ／ 解説つき ' + explanationCount + '問';
+  }
+
+  let catalogReady = false;
+  fetch('exam-materials/solutions.json').then(response => {
+    if (!response.ok) throw new Error('解説データを取得できませんでした');
+    return response.json();
+  }).then(entries => {
+    solutions = entries;
+    if (catalogReady) updateCount();
+    if (reviewQueue && element('with-solutions').checked) resetQueue();
+    else render();
+  }).catch(() => {
+    const filter = element('with-solutions');
+    const wasChecked = filter.checked;
+    filter.checked = false;
+    filter.disabled = true;
+    filter.parentElement.title = '解説を読み込めませんでした';
+    if (wasChecked) resetQueue();
+  });
+
   fetch('exam-materials/catalog.json').then(response => {
     if (!response.ok) throw new Error('教材データを取得できませんでした');
     return response.json();
@@ -312,7 +389,8 @@
       ...entry, paper, id: paper.id + '-' + entry.number
     })));
     questions = [...examples, ...archive];
-    element('count').textContent = '過去問 ' + archive.length + '問 ／ 公式例題 ' + examples.length + '問';
+    catalogReady = true;
+    updateCount();
     refreshFilters();
     if (reviewQueue) resetQueue();
     else render();
