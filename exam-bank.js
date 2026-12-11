@@ -104,6 +104,7 @@
     const key = recordKey(question);
     const records = recordSets.get(key);
     const now = Date.now();
+    const previouslyAnswered = isAnswered(records[question.id]);
     const record = { ...records[question.id], ...fields };
     records[question.id] = { ...record, ...schedule(question, record, now) };
     hidePreviousAnswer = false;
@@ -113,6 +114,7 @@
     } catch {
       element('save').textContent = '学習記録を保存できませんでした';
     }
+    if (Object.hasOwn(fields, 'answer')) window.studyDashboard?.recordAnswer(question.id, previouslyAnswered, now);
     render();
   }
 
@@ -310,6 +312,10 @@
   }
 
   function render() {
+    window.studyDashboard?.setCoverage(
+      questions.filter(question => isAnswered(recordFor(question))).length,
+      questions.length
+    );
     renderOverview();
     const matches = reviewQueue || questions.filter(question => matchesFilters(question));
     const picker = element('question');

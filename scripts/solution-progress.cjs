@@ -33,7 +33,7 @@ for (const paper of catalog) for (const q of paper.questions) {
   });
 }
 const byId = new Map(queue.map(q => [q.id, q]));
-assert.equal(byId.size, 398);
+assert.ok(byId.size >= 398, 'Previously published questions are missing');
 assert.equal(queue.length, byId.size);
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
 for (const [id, explanation] of Object.entries(solutions)) {
@@ -58,12 +58,34 @@ const priority = q => {
 pending.sort((a, b) => priority(a) - priority(b));
 
 const args = process.argv.slice(2);
+const additions = args.includes('--allow-new-materials');
 const baseline = args.indexOf('--baseline');
 if (baseline !== -1) {
   const revision = args[baseline + 1];
   assert.ok(revision && !revision.startsWith('-'), 'Provide a Git baseline revision');
   const gitShow = file => execFileSync('git', ['show', revision + ':' + file], { cwd: root, encoding: 'utf8' });
-  assert.equal(read(catalogFile), gitShow(catalogFile), 'The official question catalog changed');
+  const previousCatalog = gitShow(catalogFile);
+  if (additions) {
+    const existing = JSON.parse(previousCatalog);
+    assert.deepEqual(catalog.slice(0, existing.length), existing, 'Previously published materials changed');
+    const allowedNew = new Set(catalog.slice(existing.length).flatMap(paper => paper.questions.flatMap(question => question.images)));
+    const changes = execFileSync('git', ['diff', '--name-status', revision, '--', 'exam-materials'], { cwd: root, encoding: 'utf8' });
+    for (const line of changes.trim().split('\n').filter(Boolean)) {
+      const [status, file] = line.split('\t');
+      assert.ok(file === catalogFile || (status === 'A' && allowedNew.has(file)), 'Unexpected material change: ' + file);
+    }
+    const assetPaths = new Set();
+    const imageHashes = new Set();
+    for (const q of queue) for (const image of q.images) {
+      assert.match(image, /^exam-materials\/[a-z0-9-]+\/[a-z0-9.-]+\.png$/);
+      const hash = require('node:crypto').createHash('sha256').update(fs.readFileSync(path.join(root, image))).digest('hex');
+      assert.ok(!assetPaths.has(image) && !imageHashes.has(hash), 'Duplicate question image: ' + image);
+      assetPaths.add(image);
+      imageHashes.add(hash);
+    }
+  } else {
+    assert.ok(read(catalogFile) === previousCatalog, 'The official question catalog changed');
+  }
   const old = JSON.parse(gitShow(solutionFile));
   for (const [id, value] of Object.entries(old)) {
     assert.deepEqual(solutions[id], value, 'Published explanation changed: ' + id);
@@ -74,7 +96,12 @@ async function main() {
     const url = 'https://yohakusha0234.github.io/pdf-study/' + solutionFile;
     const response = await fetch(url, { cache: 'no-store', signal: AbortSignal.timeout(20000) });
     assert.equal(response.status, 200);
-    assert.equal(await response.text(), solutionsText, 'Public explanations differ from this checkout');
+    assert.ok(await response.text() === solutionsText, 'Public explanations differ from this checkout');
+    const materials = await fetch('https://yohakusha0234.github.io/pdf-study/' + catalogFile, {
+      cache: 'no-store', signal: AbortSignal.timeout(20000)
+    });
+    assert.equal(materials.status, 200);
+    assert.ok(await materials.text() === read(catalogFile), 'Public materials differ from this checkout');
     console.log('GitHub Pages matches this checkout.');
   }
   if (args.includes('--pending')) {
