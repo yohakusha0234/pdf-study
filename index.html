@@ -104,6 +104,28 @@ canvas:not([hidden]) {
   flex-wrap: wrap;
   gap: 8px 16px;
 }
+.study-summary {
+  background: #F5F3EE;
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin: 16px 0;
+}
+.study-summary summary { cursor: pointer; }
+#ex-subject-progress {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 8px;
+  padding: 0;
+}
+#ex-subject-progress button {
+  width: 100%;
+  text-align: left;
+  background: white;
+  color: #383F39;
+  border: 1px solid #C8D1C7;
+}
+#ex-subject-progress small { display: block; margin-top: 4px; }
 .exam-attribution {
   font-size: 14px;
 }
@@ -175,7 +197,14 @@ footer {
       <label>出典 <select id="ex-source-filter"><option value="">すべて</option></select></label>
       <label>分野 <select id="ex-subject"><option value="">すべて</option></select></label>
     </div>
-    <label><input type="checkbox" id="ex-review"> 苦手な問題のみ</label>
+    <p class="exam-links">
+      <label><input type="checkbox" id="ex-review"> 苦手な問題のみ</label>
+      <label><input type="checkbox" id="ex-due"> 復習期限に達した問題のみ</label>
+    </p>
+    <details class="study-summary">
+      <summary id="ex-overview">分野別の学習進捗</summary>
+      <ul id="ex-subject-progress"></ul>
+    </details>
     <p id="ex-progress" aria-live="polite"></p>
     <div id="ex-content" hidden>
       <label>問題 <select id="ex-question"></select></label>
@@ -199,8 +228,17 @@ footer {
       <div class="toolbar" id="ex-options"></div>
       <p id="ex-result" role="status"></p>
       <div class="toolbar" id="ex-rating"></div>
+      <p id="ex-schedule" role="status"></p>
+      <p id="ex-explanation" hidden>
+        <a id="ex-explanation-link" target="_blank" rel="noopener" hidden>公式解説を開く</a>
+        <small id="ex-explanation-missing">この問題の公式解説は公開を確認できていません。</small>
+      </p>
     </div>
-    <div class="toolbar"><button id="ex-prev" disabled>前へ</button><button id="ex-next" disabled>次へ</button></div>
+    <div class="toolbar">
+      <button id="ex-prev" disabled>前へ</button>
+      <button id="ex-next" disabled>次へ</button>
+      <button id="ex-restart" hidden>復習対象を更新</button>
+    </div>
     <small id="ex-save" role="status"></small>
   </section>
   <script defer src="exam-bank.js"></script>
