@@ -126,6 +126,26 @@ canvas:not([hidden]) {
   border: 1px solid #C8D1C7;
 }
 #ex-subject-progress small { display: block; margin-top: 4px; }
+.worked-solution {
+  background: #F5F3EE;
+  border: 1px solid #C8D1C7;
+  border-radius: 12px;
+  margin: 16px 0;
+  padding: 14px 16px;
+}
+.worked-solution summary { cursor: pointer; font-weight: 700; }
+.worked-solution li { line-height: 1.75; margin-top: 0.65em; }
+.solution-equation {
+  display: block;
+  overflow-x: auto;
+  margin: 0.35em 0;
+  padding: 0.45em 0.65em;
+  border-left: 3px solid #849B89;
+  background: white;
+  font: 1.05rem/1.6 ui-monospace, monospace;
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+}
 .exam-attribution {
   font-size: 14px;
 }
@@ -200,6 +220,7 @@ footer {
     <p class="exam-links">
       <label><input type="checkbox" id="ex-review"> 苦手な問題のみ</label>
       <label><input type="checkbox" id="ex-due"> 復習期限に達した問題のみ</label>
+      <label><input type="checkbox" id="ex-with-solutions"> 解説つきのみ</label>
     </p>
     <details class="study-summary">
       <summary id="ex-overview">分野別の学習進捗</summary>
@@ -212,7 +233,6 @@ footer {
       <p id="ex-meta"></p>
       <p class="exam-links">
         <a id="ex-link" target="_blank" rel="noopener">公式問題PDFを別タブで開く</a>
-        <a id="ex-answer-key" target="_blank" rel="noopener">公式正答を別タブで開く</a>
       </p>
       <div id="ex-images"></div>
       <p id="ex-image-error" role="status" hidden>問題画像を表示できませんでした。公式問題PDFを開いてください。</p>
@@ -229,9 +249,17 @@ footer {
       <p id="ex-result" role="status"></p>
       <div class="toolbar" id="ex-rating"></div>
       <p id="ex-schedule" role="status"></p>
+      <details id="ex-solution" class="worked-solution" hidden>
+        <summary>AI作成の解説</summary>
+        <p id="ex-solution-idea"></p>
+        <ol id="ex-solution-steps"></ol>
+        <p id="ex-solution-check"></p>
+        <ul id="ex-solution-sources" aria-label="参考資料" hidden></ul>
+      </details>
       <p id="ex-explanation" hidden>
+        <a id="ex-answer-key" target="_blank" rel="noopener" hidden>公式正答を別タブで開く</a>
         <a id="ex-explanation-link" target="_blank" rel="noopener" hidden>公式解説を開く</a>
-        <small id="ex-explanation-missing">この問題の公式解説は公開を確認できていません。</small>
+        <small id="ex-explanation-missing">この問題の解説は準備中です。</small>
       </p>
     </div>
     <div class="toolbar">
