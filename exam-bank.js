@@ -28,7 +28,17 @@
   let questions = examples;
   let visible = [];
   let position = 0;
+  const minute = 60_000;
+  const day = 24 * 60 * minute;
+  const intervals = [1, 3, 7, 14, 30];
+  const formatDate = new Intl.DateTimeFormat('ja-JP', {
+    month: 'numeric', day: 'numeric', hour: 'numeric', minute: '2-digit'
+  });
   let displayedId;
+  let reviewQueue;
+  let currentQuestion;
+  let initialRecord;
+  let hidePreviousAnswer = false;
 
   function readRecords(key) {
     try {
@@ -43,10 +53,53 @@
     return question.paper === aichi ? legacyKey : archiveKey;
   }
 
+  function recordFor(question) {
+    return recordSets.get(recordKey(question))[question.id];
+  }
+
+  function isAnswered(record) {
+    return Number.isInteger(record?.answer) && record.answer >= 1 && record.answer <= 5;
+  }
+
+  function isWeak(question, record) {
+    return isAnswered(record) &&
+      (record.answer !== question.answer || record.rating === '△' || record.rating === '×');
+  }
+
+  function isDue(question, record, now) {
+    if (!isAnswered(record)) return false;
+    return Number.isFinite(record.dueAt) ? record.dueAt <= now : isWeak(question, record);
+  }
+
+  function matchesFilters(question, activeFilters = filters) {
+    return activeFilters.every(([select, value]) => !select.value || value(question) === select.value);
+  }
+
+  function schedule(question, record, now) {
+    const scheduled = Number.isFinite(initialRecord?.dueAt);
+    const previousStage = Number.isInteger(initialRecord?.stage)
+      ? Math.max(0, Math.min(intervals.length - 1, initialRecord.stage)) : 0;
+    const early = scheduled && initialRecord.dueAt > now;
+
+    if (record.answer !== question.answer || record.rating === '×') {
+      return { dueAt: now + 10 * minute, stage: 0 };
+    }
+    if (record.rating !== '○') {
+      return { dueAt: early ? Math.min(initialRecord.dueAt, now + day) : now + day, stage: 0 };
+    }
+    if (early) return { dueAt: initialRecord.dueAt, stage: previousStage };
+    const previousSuccess = scheduled && initialRecord.answer === question.answer && initialRecord.rating === '○';
+    const stage = previousSuccess ? Math.min(intervals.length - 1, previousStage + 1) : 0;
+    return { dueAt: now + intervals[stage] * day, stage };
+  }
+
   function save(question, fields) {
     const key = recordKey(question);
     const records = recordSets.get(key);
-    records[question.id] = { ...records[question.id], ...fields };
+    const now = Date.now();
+    const record = { ...records[question.id], ...fields };
+    records[question.id] = { ...record, ...schedule(question, record, now) };
+    hidePreviousAnswer = false;
     try {
       localStorage.setItem(key, JSON.stringify(records));
       element('save').textContent = '学習記録を保存しました';
@@ -56,13 +109,61 @@
     render();
   }
 
-  function filteredQuestions() {
-    return questions.filter(question => {
-      if (!filters.every(([select, value]) => !select.value || value(question) === select.value)) return false;
-      if (!element('review').checked) return true;
-      const record = recordSets.get(recordKey(question))[question.id];
-      return record && (record.answer !== question.answer || ['△', '×'].includes(record.rating));
+  function resetQueue() {
+    position = 0;
+    currentQuestion = undefined;
+    const weakOnly = element('review').checked;
+    const dueOnly = element('due').checked;
+    const now = Date.now();
+    reviewQueue = weakOnly || dueOnly ? questions.filter(question => {
+      if (!matchesFilters(question)) return false;
+      const record = recordFor(question);
+      return (!weakOnly || isWeak(question, record)) && (!dueOnly || isDue(question, record, now));
+    }) : undefined;
+    element('restart').hidden = !reviewQueue;
+    render();
+  }
+
+  function renderOverview() {
+    const groups = new Map();
+    const now = Date.now();
+    const sourceFilters = filters.slice(0, 2);
+    const total = { questions: 0, answered: 0, correct: 0, weak: 0, due: 0 };
+    for (const question of questions) {
+      if (!matchesFilters(question, sourceFilters)) continue;
+      if (!groups.has(question.subject)) {
+        groups.set(question.subject, { questions: 0, answered: 0, correct: 0, weak: 0, due: 0 });
+      }
+      const record = recordFor(question);
+      for (const counts of [groups.get(question.subject), total]) {
+        counts.questions++;
+        counts.answered += Number(isAnswered(record));
+        counts.correct += Number(record?.answer === question.answer);
+        counts.weak += Number(isWeak(question, record));
+        counts.due += Number(isDue(question, record, now));
+      }
+    }
+    element('overview').textContent = '分野別の学習進捗 ／ 解答 ' + total.answered + ' / ' +
+      total.questions + '問 ／ 復習期限 ' + total.due + '問';
+    if (!element('subject-progress').parentElement.open) return;
+    const items = [...groups].sort(([left], [right]) => left.localeCompare(right, 'ja')).map(([subject, counts]) => {
+      const item = document.createElement('li');
+      const button = document.createElement('button');
+      const description = document.createElement('small');
+      button.type = 'button';
+      button.textContent = subject;
+      description.textContent = '解答 ' + counts.answered + '/' + counts.questions +
+        ' ／ 正解 ' + counts.correct + ' ／ 苦手 ' + counts.weak + ' ／ 復習期限 ' + counts.due;
+      button.append(description);
+      button.onclick = () => {
+        element('subject').value = subject;
+        resetQueue();
+        element('subject').focus();
+      };
+      item.append(button);
+      return item;
     });
+    element('subject-progress').replaceChildren(...items);
   }
 
   function refreshFilters() {
@@ -87,6 +188,11 @@
     element('source').href = paper.sourceUrl;
     element('source').textContent = '出典：' + paper.source + '公式サイト';
     element('terms').href = paper.terms;
+    const explanation = element('explanation-link');
+    explanation.hidden = !question.explanationUrl;
+    if (question.explanationUrl) explanation.href = question.explanationUrl;
+    else explanation.removeAttribute('href');
+    element('explanation-missing').hidden = Boolean(question.explanationUrl);
     element('attribution').textContent = isExample ? '' : '（原本から設問範囲を切り出し）';
     element('embed').hidden = !isExample;
     element('image-error').hidden = true;
@@ -108,13 +214,18 @@
   }
 
   function updateAnswers(question) {
-    const record = recordSets.get(recordKey(question))[question.id];
+    const saved = recordFor(question);
+    const record = hidePreviousAnswer || !isAnswered(saved) ? undefined : saved;
     const correct = record?.answer === question.answer;
     const result = element('result');
     result.classList.toggle('has-answer', Boolean(record));
     result.style.color = correct ? '#34734b' : '#a53e3e';
     result.textContent = record
       ? (correct ? '○ 正解！' : '× 不正解') + ' ／ 公式正答：' + question.answer + ' ／ 理解度：' + (record.rating || '未記録')
+      : '';
+    element('explanation').hidden = !record;
+    element('schedule').textContent = !record ? '' : Number.isFinite(record.dueAt)
+      ? (record.dueAt <= Date.now() ? '復習期限に達しています' : '次の復習 ' + formatDate.format(record.dueAt))
       : '';
     element('options').replaceChildren();
     element('rating').replaceChildren();
@@ -147,7 +258,8 @@
   }
 
   function render() {
-    const matches = filteredQuestions();
+    renderOverview();
+    const matches = reviewQueue || questions.filter(question => matchesFilters(question));
     const picker = element('question');
     if (visible.length !== matches.length || matches.some((question, index) => question !== visible[index])) {
       picker.replaceChildren(...matches.map(question => new Option(
@@ -160,22 +272,29 @@
     const question = visible[position];
     element('progress').textContent = question
       ? (position + 1) + ' / ' + visible.length + '問'
-      : element('review').checked ? '復習対象なし' : '条件に合う問題がありません';
+      : reviewQueue ? '復習対象なし' : '条件に合う問題がありません';
     element('content').hidden = !question;
     element('prev').disabled = position === 0;
     element('next').disabled = position >= visible.length - 1;
     if (!question) return;
+    if (currentQuestion !== question) {
+      currentQuestion = question;
+      initialRecord = recordFor(question);
+      hidePreviousAnswer = Boolean(reviewQueue);
+    }
     picker.value = question.id;
     updateMaterial(question);
     updateAnswers(question);
   }
 
-  for (const control of [...filters.map(([select]) => select), element('review')]) {
-    control.onchange = () => {
-      position = 0;
-      render();
-    };
+  for (const control of [...filters.map(([select]) => select), element('review'), element('due')]) {
+    control.onchange = resetQueue;
   }
+  element('restart').onclick = resetQueue;
+  element('subject-progress').parentElement.addEventListener('toggle', renderOverview);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') renderOverview();
+  });
   element('question').onchange = () => {
     position = element('question').selectedIndex;
     render();
@@ -195,7 +314,8 @@
     questions = [...examples, ...archive];
     element('count').textContent = '過去問 ' + archive.length + '問 ／ 公式例題 ' + examples.length + '問';
     refreshFilters();
-    render();
+    if (reviewQueue) resetQueue();
+    else render();
   }).catch(() => {
     element('count').textContent = '過去問を読み込めませんでした。公式例題3問を表示しています。';
   });
