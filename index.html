@@ -177,11 +177,57 @@ footer {
   margin-top: 40px;
 }
 </style>
+<link rel="stylesheet" href="study-dashboard.css">
 </head>
 <body>
 <main>
   <h1>余白。</h1>
   <p class="subtitle">自分のペースで、少しずつ。</p>
+
+  <section class="card study-home" aria-labelledby="study-title">
+    <h2 id="study-title">今日の学習</h2>
+    <div class="study-today">
+      <div id="study-ring" class="study-ring" role="progressbar" aria-label="今日の目標" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <strong id="study-percent" aria-hidden="true">0%</strong>
+      </div>
+      <div>
+        <p>目標 <strong id="study-target"></strong></p>
+        <p>今日解いた <strong id="study-today"></strong></p>
+        <p>目標まで <strong id="study-remaining"></strong></p>
+        <p id="study-achieved" role="status" hidden>今日の目標達成！</p>
+      </div>
+    </div>
+    <dl class="study-metrics">
+      <div><dt>連続学習</dt><dd id="study-streak"></dd></div>
+      <div><dt>累計学習（異なる問題）</dt><dd id="study-lifetime"></dd></div>
+      <div><dt>累計実績（記録開始後）</dt><dd id="study-attempts"></dd></div>
+      <div><dt>試験まで</dt><dd id="study-countdown"></dd></div>
+      <div><dt>全体の学習進捗</dt><dd id="study-coverage"></dd></div>
+    </dl>
+    <p id="study-recommendation"></p>
+    <details id="study-history">
+      <summary>週間・月間の学習実績</summary>
+      <p>直近7日 <strong id="study-week"></strong></p>
+      <ol id="study-chart" class="study-chart" aria-label="直近7日の学習問題数"></ol>
+      <p>今月 <strong id="study-month"></strong></p>
+      <small>同じ問題は1日に1問として数えます。初めて解いた日は新規、別の日に再び解くと復習です。これまでの記録は累計と全体進捗に含みます。</small>
+    </details>
+    <details>
+      <summary>学習目標を設定</summary>
+      <form id="study-form" class="study-form">
+        <label>1日の共通目標（問）<input id="study-daily" type="number" min="0" max="100000" step="1" inputmode="numeric" required></label>
+        <label>試験日<input id="study-exam" type="date" max="9999-12-31"></label>
+        <label>試験前の復習期間（日）<input id="study-review" type="number" min="0" max="3650" step="1" inputmode="numeric" required></label>
+        <fieldset class="study-weekdays">
+          <legend>曜日別の目標</legend>
+          <small>空欄は共通目標、0は目標なし。</small>
+          <div id="study-weekday-inputs" class="study-form"></div>
+        </fieldset>
+        <button type="submit">目標を保存</button>
+      </form>
+    </details>
+    <p id="study-status" role="status"></p>
+  </section>
 
   <label class="upload">
     <span>＋</span>
@@ -269,6 +315,7 @@ footer {
     </div>
     <small id="ex-save" role="status"></small>
   </section>
+  <script defer src="study-dashboard.js"></script>
   <script defer src="exam-bank.js"></script>
 
   <footer>余白舎 — Version 0.1</footer>

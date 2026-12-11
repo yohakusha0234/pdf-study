@@ -1,0 +1,23 @@
+# 公式教材の収集と公開
+
+重複のない公式問題を1,000問以上に増やします。地方公務員の高卒程度を最優先とし、国家公務員の高卒程度も調査します。SCOAは提供元や試験内容の異なる別枠で扱います。
+
+## 教材更新と解説更新
+
+- 教材担当は最新 `main` を取得し、未処理の教材PRと下の台帳を確認します。公式の試験名・年度・問題番号、問題と公式正答のURL、適用される利用条件、第三者権利を照合し記録します。転載許諾が確認できない本文・選択肢・図表は公開用データに含めません。
+- 配布元が違う同一問題を確認するため、原本PDFのSHA-256、同一設問画像のハッシュ、再スキャン・並べ替え・同文の可能性がある設問の目視比較を行います。AIによる問題の創作や、元の画像・選択肢・公式正答の変更は行いません。
+- 教材のブランチでは `catalog.json` と新規画像を追記し、この台帳を更新します。既存のカタログ項目と問題IDは保持します。新しい問題は解説の未対応一覧に自動で入り、解説は別ブランチで制作します。共通ファイルの変更が必要な場合は先行PRのマージ後に取り込み直します。
+- `node scripts/solution-progress.cjs --baseline origin/main --allow-new-materials` で既存分との整合と完全一致重複を確認し、追加教材の表示・正答をテストします。マージ後はPagesの成功と `node scripts/solution-progress.cjs --live` を照合します。解説は [解説制作の手順](SOLUTION_WORKFLOW.md) を使います。
+
+## 調査台帳
+
+| 優先 | 出典 | 確認状況・次の確認 |
+| --- | --- | --- |
+| 地方・高校卒 | [横浜市公式例題](https://www.city.yokohama.lg.jp/city-info/saiyo-jinji/saiyo/saiyo-info/kako/r01-rei-kako-kou.html) | 公式問題・正答あり。対象PDFへの転載許諾の表示を確認できず、公開転用は保留。[サイトポリシー](https://www.city.yokohama.lg.jp/aboutweb/sitepolicy.html#3) |
+| 地方・高校卒 | [静岡県公式例題](https://www.pref.shizuoka.jp/kensei/saiyoinfo/employ/info/1004010/index.html)・[熊本県公式例題](https://www.pref.kumamoto.jp/site/saiyou/262922.html) | 対象PDFの公開転載を許す条件を確認できず、公式リンクを保持。[静岡県の条件](https://www.pref.shizuoka.jp/about/link.html)・[熊本県の条件](https://www.pref.kumamoto.jp/soshiki/1/56078.html) |
+| 国家・高卒 | [人事院 海上保安学校2024年度の基礎能力試験（特別）](https://www.jinji.go.jp/content/900035874.pdf) | 32ページの原本を取得。SHA-256 は `a6c268f7ebbff3f45b60b72f580b7932eb675e98cbe6b95e48d4dc867a500007`。公式正答表・設問単位の重複・第三者資料の範囲は要照合。[公式掲載元](https://www.jinji.go.jp/saiyo/siken/mondairei/mondairei_31.html) |
+| SCOA（別枠） | [日本経営協会総合研究所 SCOA-A](https://www.noma.co.jp/service/assessment/scoa-a/index.html) | 提供元の試験情報を確認。自治体の採用案内にSCOAが記載されていても、第三者が作った問題の公開転載を許す根拠にはしません。利用可能な公式例題と条件を別途確認するまで、公開問題数に含めません。 |
+
+## 公開転載できない資料で学ぶ
+
+公式サイトで閲覧できる資料は、まず公式ページで利用します。配布元の条件が個人学習目的の取得・利用を許す場合は、手元のPDFを「教材を追加」から選択できます。この機能は端末上で読み取って表示し、学習用PDFを公開カタログやリポジトリへ送信しません。私的使用に該当するかは、取得方法と利用範囲に応じて確認します。[著作権法第30条](https://laws.e-gov.go.jp/law/345AC0000000048#Mp-At_30)
