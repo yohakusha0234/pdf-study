@@ -15,7 +15,8 @@
 | --- | --- | --- |
 | 地方・高校卒 | [横浜市公式例題](https://www.city.yokohama.lg.jp/city-info/saiyo-jinji/saiyo/saiyo-info/kako/r01-rei-kako-kou.html) | 公式問題・正答あり。対象PDFへの転載許諾の表示を確認できず、公開転用は保留。[サイトポリシー](https://www.city.yokohama.lg.jp/aboutweb/sitepolicy.html#3) |
 | 地方・高校卒 | [静岡県公式例題](https://www.pref.shizuoka.jp/kensei/saiyoinfo/employ/info/1004010/index.html)・[熊本県公式例題](https://www.pref.kumamoto.jp/site/saiyou/262922.html) | 対象PDFの公開転載を許す条件を確認できず、公式リンクを保持。[静岡県の条件](https://www.pref.shizuoka.jp/about/link.html)・[熊本県の条件](https://www.pref.kumamoto.jp/soshiki/1/56078.html) |
-| 国家・高卒 | [人事院 海上保安学校2024年度の基礎能力試験（特別）](https://www.jinji.go.jp/content/900035874.pdf) | 32ページの原本を取得。SHA-256 は `a6c268f7ebbff3f45b60b72f580b7932eb675e98cbe6b95e48d4dc867a500007`。公式正答表・設問単位の重複・第三者資料の範囲は要照合。[公式掲載元](https://www.jinji.go.jp/saiyo/siken/mondairei/mondairei_31.html) |
+| 地方・高校卒 | [鳥取県 高校卒業程度の教養例題](https://www.pref.tottori.lg.jp/282340.htm) | [公式PDF](https://www.pref.tottori.lg.jp/secure/1154979/03R7-kyouyou-kousotu.pdf) に9問と各正答あり。対象ページに自由利用の記載を確認できず、県の著作権規定に従い公開転載を保留。法令の認める範囲で、公式PDFを端末上の個人学習に利用できる。[著作権規定](https://www.pref.tottori.lg.jp/9314.htm) |
+| 国家・高卒 | [人事院 海上保安学校2024年度の基礎能力試験（特別）](https://www.jinji.go.jp/content/900035874.pdf) | 32ページの原本を取得。SHA-256 は `a6c268f7ebbff3f45b60b72f580b7932eb675e98cbe6b95e48d4dc867a500007`。32ページの公式正答表と照合。設問内・図に第三者の権利表記がないNo. 8〜12の5問を、人事院の公共データ利用規約準拠の条件で収録。設問範囲のみを画像として切り出し、出典を明示。ファイルハッシュとOCRで既存資料の近い候補を調べ、本文・設問条件を比較した。次回は同PDFのNo. 13〜40の第三者資料と重複を確認する。[人事院の利用条件](https://www.jinji.go.jp/shinsei/notice.html)[公式掲載元](https://www.jinji.go.jp/saiyo/siken/mondairei/mondairei_31.html) |
 | SCOA（別枠） | [日本経営協会総合研究所 SCOA-A](https://www.noma.co.jp/service/assessment/scoa-a/index.html) | 提供元の試験情報を確認。自治体の採用案内にSCOAが記載されていても、第三者が作った問題の公開転載を許す根拠にはしません。利用可能な公式例題と条件を別途確認するまで、公開問題数に含めません。 |
 
 ## 公開転載できない資料で学ぶ

@@ -3710,5 +3710,63 @@
         ]
       }
     ]
+  },
+  {
+    "id": "coast-school-special-2024",
+    "source": "人事院",
+    "year": "2024年度",
+    "exam": "海上保安学校学生採用試験（基礎能力・特別）",
+    "kind": "過去問",
+    "pdf": "https://www.jinji.go.jp/content/900035874.pdf",
+    "sourceUrl": "https://www.jinji.go.jp/saiyo/siken/mondairei/mondairei_31.html",
+    "keyUrl": "https://www.jinji.go.jp/content/900035874.pdf#page=32",
+    "terms": "https://www.jinji.go.jp/shinsei/notice.html",
+    "questions": [
+      {
+        "number": 8,
+        "page": 9,
+        "subject": "判断推理",
+        "answer": 1,
+        "images": [
+          "exam-materials/coast-school-special-2024/08.png"
+        ]
+      },
+      {
+        "number": 9,
+        "page": 10,
+        "subject": "判断推理",
+        "answer": 5,
+        "images": [
+          "exam-materials/coast-school-special-2024/09.png"
+        ]
+      },
+      {
+        "number": 10,
+        "page": 11,
+        "subject": "判断推理",
+        "answer": 5,
+        "images": [
+          "exam-materials/coast-school-special-2024/10.png"
+        ]
+      },
+      {
+        "number": 11,
+        "page": 12,
+        "subject": "判断推理",
+        "answer": 1,
+        "images": [
+          "exam-materials/coast-school-special-2024/11.png"
+        ]
+      },
+      {
+        "number": 12,
+        "page": 13,
+        "subject": "判断推理",
+        "answer": 5,
+        "images": [
+          "exam-materials/coast-school-special-2024/12.png"
+        ]
+      }
+    ]
   }
 ]
