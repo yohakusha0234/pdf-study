@@ -31,3 +31,4 @@
 | 2025年度海上保安大学校・数的推理 | `coast-academy-2025-16`・`coast-academy-2025-17` | 原本・公式正答表、3桁の全候補からの絞り込みと有理数座標による作図の再計算、Chromium |
 | 2025年度海上保安大学校・貸出と体積 | `coast-academy-2025-12`・`coast-academy-2025-18` | 原本・公式正答表、貸出・返却順の全候補列挙、円錐台の公式による体積の別計算、Chromium |
 | 2024年度海上保安学校（特別）・判断推理 | `coast-school-special-2024-8`・`coast-school-special-2024-10`〜`coast-school-special-2024-12` | 原本・32ページの公式正答表、行き先・果物・出場日・立方体の全候補の列挙、Chromium |
+| 2024年度海上保安学校（特別）・ケージの配置 | `coast-school-special-2024-9` | 原本・32ページの公式正答表、左右と向かいの条件による全配置の列挙、Chromium |
