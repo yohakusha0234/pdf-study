@@ -3029,5 +3029,43 @@
         "url": "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel"
       }
     ]
+  },
+  "general-2025-23": {
+    "answer": 1,
+    "idea": "同素体は、同じ元素だけからできていて、原子の結び付き方や並び方が違う単体です。",
+    "steps": [
+      {
+        "text": "選択肢1の酸素とオゾンは、どちらも酸素原子だけでできています。酸素分子は酸素原子2個、オゾン分子は3個で構造と性質が異なるため、互いに同素体です。",
+        "equations": [
+          "酸素：O₂",
+          "オゾン：O₃"
+        ]
+      },
+      {
+        "text": "2の黒鉛とダイヤモンドは、炭素原子の並び方が違う同素体です。一般に黒鉛は電気を通し、純粋なダイヤモンドは電気をほとんど通しません。4の黄リン（白リンを指す呼び名）と赤リンも、リンの同素体です。空気中で自然発火しやすいのは黄リンの方です。"
+      },
+      {
+        "text": "3のドライアイスは二酸化炭素が固体になったもので、気体の二酸化炭素と同じ化合物です。状態の違いは同素体の違いではありません。5の水素の3種類は、いずれも陽子1個を持ち、中性子の数が0、1、2と異なる同位体です。中性の原子なら電子の数はどれも1です。"
+      }
+    ],
+    "check": "元素が同じで構造が違う単体の組を正しく述べたのは選択肢1です。",
+    "sources": [
+      {
+        "label": "英国王立化学会 酸素とオゾン",
+        "url": "https://periodic-table.rsc.org/element/8/oxygen"
+      },
+      {
+        "label": "英国王立化学会 炭素の同素体",
+        "url": "https://periodic-table.rsc.org/element/6/carbon"
+      },
+      {
+        "label": "英国王立化学会 リンの同素体",
+        "url": "https://periodic-table.rsc.org/element/15/phosphorus"
+      },
+      {
+        "label": "英国王立化学会 水素の同位体",
+        "url": "https://periodic-table.rsc.org/element/1/hydrogen"
+      }
+    ]
   }
 }
