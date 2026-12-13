@@ -43,3 +43,4 @@
 | 2026年度海上保安学校・スイッチ回路 | `coast-school-2026-12` | 原本・公式正答表、全選択肢の上下経路の通電判定、Chromium |
 | 2025年度一般職（高卒者）・立方体の切断 | `general-2025-14` | 原本・公式正答表、立方体中心を原点とした8平面と頂点・面の照合、Chromium |
 | 2024年度海上保安学校（特別）・数的推理 | `coast-school-special-2024-part2-15`〜`coast-school-special-2024-part2-18` | 原本・32ページの公式正答表、出目・整数・操作時刻の候補列挙、内接円の半径の別計算、Chromium |
+| 2024年度海上保安学校（特別）・空間把握 | `coast-school-special-2024-part2-13`・`coast-school-special-2024-part2-14` | 原本・32ページの公式正答表、駒の全配置と頂点座標の投影、Chromium |
