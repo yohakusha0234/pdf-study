@@ -3067,5 +3067,46 @@
         "url": "https://periodic-table.rsc.org/element/1/hydrogen"
       }
     ]
+  },
+  "general-2025-24": {
+    "answer": 3,
+    "idea": "光合成は、光のエネルギーを有機物に蓄えるしくみです。",
+    "steps": [
+      {
+        "text": "光合成では、光のエネルギーを使って二酸化炭素から糖のもとをつくります。糖はデンプンなどの原料になります。この過程で、使われた水に由来する酸素が放出されます。したがって3が妥当です。"
+      },
+      {
+        "text": "1の用語は逆です。小さな分子をつないで大きな分子をつくるのが同化で、大きな分子を分解するのが異化です。2も誤りです。ATPは植物でも動物でも、細胞内でエネルギーを受け渡します。クロロフィルは光を吸収する色素です。"
+      },
+      {
+        "text": "4の細胞呼吸では、最初の解糖系は細胞質で進み、真核細胞で酸素を使ってATPをつくる段階は主にミトコンドリアで進みます。リボソームの主な役割はタンパク質の合成です。グルコースなど、呼吸で分解される有機物が呼吸基質です。"
+      },
+      {
+        "text": "5の独立栄養と従属栄養の説明は逆です。二酸化炭素などから有機物をつくる植物や一部の細菌は独立栄養生物です。動物や菌類は、ほかの生物がつくった有機物を得て利用する従属栄養生物です。"
+      }
+    ],
+    "check": "光合成で光エネルギーが化学エネルギーに変換されることを正しく述べた選択肢3です。",
+    "sources": [
+      {
+        "label": "OpenStax 代謝",
+        "url": "https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism"
+      },
+      {
+        "label": "OpenStax ATP",
+        "url": "https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate"
+      },
+      {
+        "label": "OpenStax 解糖系",
+        "url": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis"
+      },
+      {
+        "label": "OpenStax 細胞呼吸",
+        "url": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle"
+      },
+      {
+        "label": "OpenStax 光合成と栄養",
+        "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis"
+      }
+    ]
   }
 }
