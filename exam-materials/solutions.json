@@ -2992,5 +2992,42 @@
       }
     ],
     "check": "100年を超えるのは図に示された5か国のうちカナダとオーストラリアだけなので、選択肢3です。"
+  },
+  "general-2025-22": {
+    "answer": 3,
+    "idea": "電子の電荷、導体の形、つなぎ方の三つを順に確かめます。",
+    "steps": [
+      {
+        "text": "電子の電荷は負です。もともと電気的に中性だった物体が電子を失うと、負の電荷が減って正の電荷が多くなるので、Aは「正」です。"
+      },
+      {
+        "text": "同じ材質・温度で断面が一様な導体の抵抗は、抵抗率×長さ÷断面積です。他の条件が同じなら、長さを2倍にすると抵抗は2倍、断面積を2倍にすると抵抗は半分です。よってBは「比例」、Cは「反比例」です。",
+        "equations": [
+          "抵抗 ＝ 抵抗率 × 長さ ÷ 断面積"
+        ]
+      },
+      {
+        "text": "並列接続では各枝に同じ電圧がかかり、枝を通る電流が足し合わされます。同じ電圧で全体の電流が増えるので、合成抵抗は各枝の抵抗より小さくなります。したがってDは「並列」です。例えば6 Ωと3 Ωでは、合成抵抗の逆数は各抵抗の逆数の和です。",
+        "equations": [
+          "逆数の和：1/6 + 1/3 = 1/6 + 2/6 = 1/2",
+          "合成抵抗：2 Ω"
+        ]
+      }
+    ],
+    "check": "正・比例・反比例・並列の組は3です。1と2は帯電の符号が違い、2と5は長さと断面積の関係も逆です。直列では抵抗値を足すため、1・4・5の「直列」では合成抵抗が小さくなりません。",
+    "sources": [
+      {
+        "label": "OpenStax 電荷",
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/5-1-electric-charge"
+      },
+      {
+        "label": "OpenStax 抵抗率と抵抗",
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/9-3-resistivity-and-resistance"
+      },
+      {
+        "label": "OpenStax 抵抗の直列・並列接続",
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel"
+      }
+    ]
   }
 }
