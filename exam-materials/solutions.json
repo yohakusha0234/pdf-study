@@ -3548,5 +3548,43 @@
       }
     ],
     "check": "ことわざと意味が一致するのは選択肢5です。"
+  },
+  "general-2025-32": {
+    "answer": 4,
+    "idea": "空欄の前後を見て、何をするのか、何に答えたのか、誰が好むのかを順番に確かめます。",
+    "steps": [
+      {
+        "text": "アは to make です。find it difficult to ～ は「～するのが難しいと分かる」という形です。it は後ろの内容を先に受ける役目をし、to make a reservation が何をするのかを示します。make だけの1・2・3はここで外れます。"
+      },
+      {
+        "text": "イは whatever です。whatever he was asked 全体が answered の目的語で、「尋ねられたことは何でも」という意味になります。which は選択が限られた「どれ」を表したり、先行詞を説明したりする語です。この文の「何でも」には合わず、5も外れます。"
+      },
+      {
+        "text": "ウは others です。Some people と対にして「ほかにパンを好む人たちもいる」と表します。another だけを主語にすると「もう一人」という単数になり、prefer は prefers になります。"
+      }
+    ],
+    "check": "to make・whatever・others の組合せは選択肢4です。"
+  },
+  "general-2025-33": {
+    "answer": 2,
+    "idea": "英語を日本語に戻し、比較、推量、否定、依頼、動作の向きに注目します。",
+    "steps": [
+      {
+        "text": "2の less important than は「～ほど重要ではない」、no less important than はその「重要さが劣る」という比較を打ち消す表現です。ここでは「運動は勉強に劣らず大切だ」という意味になり、「運動は勉強と同じくらい大切である」に合います。"
+      },
+      {
+        "text": "1の must have studied は「勉強したに違いない」という過去についての強い推量です。「勉強すべきだった」なら should have studied が対応します。"
+      },
+      {
+        "text": "3の never meet without shaking hands は「握手せずに会うことがない」、つまり「会うと必ず握手する」です。「会っても握手しない」とは逆です。"
+      },
+      {
+        "text": "4の Would you mind writing ～? は「～を書いていただけますか」という依頼です。「～を書いたことがありますか」と経験を尋ねるなら Have you ever written ～? が対応します。"
+      },
+      {
+        "text": "5の speaking to a stranger では、彼が知らない人に話しかけます。「話しかけられる」と、動作を受ける側を表すには being spoken to を使います。"
+      }
+    ],
+    "check": "比較の意味が和文に合うのは選択肢2です。"
   }
 }
