@@ -3145,5 +3145,47 @@
         "url": "https://www.jishin.go.jp/main/yogo/d.htm"
       }
     ]
+  },
+  "general-2025-26": {
+    "answer": 1,
+    "idea": "産業革命の技術が輸送にどう応用されたかと、各時代の人物・外交関係を照合します。",
+    "steps": [
+      {
+        "text": "18世紀の英国で、ジェームズ・ワットは既存の蒸気機関を改良しました。その後、蒸気の力を利用した機関車や船が普及し、人や物を大量に、より速く運べるようになりました。蒸気機関の改良と、その技術の輸送への応用を述べた1が妥当です。"
+      },
+      {
+        "text": "2は貿易の相手と品目が違います。英国が清から茶を輸入する一方、英領インドで生産されたアヘンが清に流入し、その取引に銀が使われたことがアヘン戦争の背景です。3のグラッドストンは自由党の政治家です。ヴィクトリア時代後半の二大政党は保守党と自由党で、チャーチルが首相になったのは20世紀です。"
+      },
+      {
+        "text": "4の日英同盟は1902年に結ばれ、主にロシアの東アジアへの進出に対抗しました。香港島は1842年の南京条約で清から英国に割譲されています。5の三国協商は英国・フランス・ロシアの関係を指します。イタリアは第一次世界大戦前、ドイツ・オーストリア＝ハンガリーと三国同盟を結んでいました。"
+      }
+    ],
+    "check": "技術や外交の名称だけで判断せず、その時代の使われ方や当事国も確認すると、選択肢1に絞れます。",
+    "sources": [
+      {
+        "label": "ブリタニカ 産業革命",
+        "url": "https://www.britannica.com/event/Industrial-Revolution"
+      },
+      {
+        "label": "ブリタニカ ワット",
+        "url": "https://www.britannica.com/biography/James-Watt"
+      },
+      {
+        "label": "ブリタニカ アヘン戦争",
+        "url": "https://www.britannica.com/event/Opium-Wars"
+      },
+      {
+        "label": "ブリタニカ グラッドストン",
+        "url": "https://www.britannica.com/biography/William-Ewart-Gladstone"
+      },
+      {
+        "label": "ブリタニカ 日英同盟",
+        "url": "https://www.britannica.com/event/Anglo-Japanese-Alliance"
+      },
+      {
+        "label": "ブリタニカ 三国協商",
+        "url": "https://www.britannica.com/event/Triple-Entente"
+      }
+    ]
   }
 }
