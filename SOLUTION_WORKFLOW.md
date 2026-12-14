@@ -56,3 +56,4 @@
 | 2025年度一般職（高卒者）・三角形の敷き詰め | `general-2025-13` | 原本・公式正答表、三角格子上で裏返しを除く回転と配置を全列挙、Chromium |
 | 2024年度海上保安学校（特別）・資料解釈、数学、情報 | `coast-school-special-2024-part3-20`・`coast-school-special-2024-part3-21`・`coast-school-special-2024-part3-40` | 原本・32ページの公式正答表、分数の比較、平方完成と代入、単位変換の別計算、Chromium |
 | 2024年度海上保安学校（特別）・音と光 | `coast-school-special-2024-part3-22` | 原本・32ページの公式正答表、OpenStaxの波・音速・聴覚・光の記述と照合、Chromium |
+| 2024年度海上保安学校（特別）・元素と結晶 | `coast-school-special-2024-part3-23` | 原本・32ページの公式正答表、英国王立化学会の元素資料と照合、Chromium |

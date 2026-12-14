@@ -3373,5 +3373,43 @@
         "url": "https://openstax.org/books/college-physics-2e/pages/24-3-the-electromagnetic-spectrum"
       }
     ]
+  },
+  "coast-school-special-2024-part3-23": {
+    "answer": 1,
+    "idea": "結合の種類と、周期表での元素のグループを区別します。",
+    "steps": [
+      {
+        "text": "ダイヤモンドでは、炭素原子1個が周囲の4個の炭素原子と電子を共有して結び付きます。この共有結合が立体的に広がって結晶になるので、選択肢1が妥当です。"
+      },
+      {
+        "text": "2の硫黄は16族の非金属で、常温の単体は通常黄色です。アルカリ土類金属ではありません。3のケイ素は14族で、価電子は4個です。17族のハロゲンとは異なり、ケイ素は半導体として利用されます。"
+      },
+      {
+        "text": "4の鉄では金属結合が結晶をつくります。自由に動ける電子があることは、イオン結晶であるという意味ではありません。5では、ナトリウムの炎色を青緑色としている点が誤りです。ナトリウムは黄色を示します。"
+      }
+    ],
+    "check": "炭素の共有結合が広がってできる結晶の例がダイヤモンドなので、選択肢1です。",
+    "sources": [
+      {
+        "label": "英国王立化学会 炭素",
+        "url": "https://periodic-table.rsc.org/element/6/carbon"
+      },
+      {
+        "label": "英国王立化学会 硫黄",
+        "url": "https://periodic-table.rsc.org/element/16/sulfur"
+      },
+      {
+        "label": "英国王立化学会 ケイ素",
+        "url": "https://periodic-table.rsc.org/element/14/silicon"
+      },
+      {
+        "label": "英国王立化学会 鉄",
+        "url": "https://periodic-table.rsc.org/element/26/iron"
+      },
+      {
+        "label": "英国王立化学会 ナトリウム",
+        "url": "https://periodic-table.rsc.org/element/11/sodium"
+      }
+    ]
   }
 }
