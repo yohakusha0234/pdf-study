@@ -3835,5 +3835,72 @@
         ]
       }
     ]
+  },
+  {
+    "id": "coast-school-special-2024-part3",
+    "source": "人事院",
+    "year": "2024年度",
+    "exam": "海上保安学校学生採用試験（基礎能力・特別）",
+    "kind": "過去問",
+    "pdf": "https://www.jinji.go.jp/content/900035874.pdf",
+    "sourceUrl": "https://www.jinji.go.jp/saiyo/siken/mondairei/mondairei_31.html",
+    "keyUrl": "https://www.jinji.go.jp/content/900035874.pdf#page=32",
+    "terms": "https://www.jinji.go.jp/shinsei/notice.html",
+    "questions": [
+      {
+        "number": 20,
+        "page": 20,
+        "subject": "資料解釈",
+        "answer": 4,
+        "images": [
+          "exam-materials/coast-school-special-2024-part3/20.png"
+        ]
+      },
+      {
+        "number": 21,
+        "page": 21,
+        "subject": "数学",
+        "answer": 4,
+        "images": [
+          "exam-materials/coast-school-special-2024-part3/21.png"
+        ]
+      },
+      {
+        "number": 22,
+        "page": 21,
+        "subject": "自然科学",
+        "answer": 5,
+        "images": [
+          "exam-materials/coast-school-special-2024-part3/22.png"
+        ]
+      },
+      {
+        "number": 23,
+        "page": 22,
+        "subject": "自然科学",
+        "answer": 1,
+        "images": [
+          "exam-materials/coast-school-special-2024-part3/23.png"
+        ]
+      },
+      {
+        "number": 24,
+        "page": 22,
+        "subject": "自然科学",
+        "answer": 1,
+        "images": [
+          "exam-materials/coast-school-special-2024-part3/24.png"
+        ]
+      },
+      {
+        "number": 40,
+        "page": 31,
+        "subject": "情報",
+        "answer": 2,
+        "images": [
+          "exam-materials/coast-school-special-2024-part3/40.png"
+        ]
+      }
+    ]
   }
 ]
