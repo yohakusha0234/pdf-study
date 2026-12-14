@@ -3335,5 +3335,43 @@
       }
     ],
     "check": "選択肢2です。先に1画素を24 ÷ 8 = 3バイトと直しても、2,000 × 3 = 6,000バイトになります。"
+  },
+  "coast-school-special-2024-part3-22": {
+    "answer": 5,
+    "idea": "振動数は1秒間に振動する回数です。音の高さと光の色は、それぞれ波の振動数に関係します。",
+    "steps": [
+      {
+        "text": "音は振動数が大きいほど高く聞こえます。人の可聴域の上限の目安は約20,000 Hzで、これを超える音を超音波と呼びます。したがって5が正しい記述です。"
+      },
+      {
+        "text": "1について、空気中の音は縦波で、空気などの媒質がない真空中では伝わりません。光は横波の電磁波で、真空中も伝わります。2のように音の強さが周期的に変わる「うなり」は、振動数が近い二つの音が重なると聞こえます。共鳴は、物体が固有振動数に近い振動を受けて大きく揺れる現象です。"
+      },
+      {
+        "text": "3について、単色光の色を決めるのは振動数です。振幅が大きくなると光の強さは増しますが、色が緑に近づくわけではありません。4では速さの関係がどちらも逆です。通常、音は水中の方が空気中より速く、光は空気中の方が水中より速く進みます。"
+      }
+    ],
+    "check": "高い振動数の音の呼び名を正しく述べている選択肢5です。",
+    "sources": [
+      {
+        "label": "OpenStax 音速と振動数",
+        "url": "https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength"
+      },
+      {
+        "label": "OpenStax 聴覚",
+        "url": "https://openstax.org/books/college-physics-2e/pages/17-6-hearing"
+      },
+      {
+        "label": "OpenStax 波の重ね合わせ",
+        "url": "https://openstax.org/books/college-physics-2e/pages/16-10-superposition-and-interference"
+      },
+      {
+        "label": "OpenStax 光の屈折",
+        "url": "https://openstax.org/books/college-physics-2e/pages/25-3-the-law-of-refraction"
+      },
+      {
+        "label": "OpenStax 電磁波のスペクトル",
+        "url": "https://openstax.org/books/college-physics-2e/pages/24-3-the-electromagnetic-spectrum"
+      }
+    ]
   }
 }
