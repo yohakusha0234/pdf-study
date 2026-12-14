@@ -3187,5 +3187,43 @@
         "url": "https://www.britannica.com/event/Triple-Entente"
       }
     ]
+  },
+  "general-2025-27": {
+    "answer": 1,
+    "idea": "各地域について、近代化を進めた人物と、植民地を支配した国を確かめます。",
+    "steps": [
+      {
+        "text": "シャム王国のラーマ5世（チュラロンコーン王）は中央官庁を整備し、地方行政を中央政府の下にまとめる改革を進めました。イギリスとフランスの勢力が周辺に広がる中でも、シャム王国は独立を保ちました。選択肢1が妥当です。"
+      },
+      {
+        "text": "2のベトナムはフランスの支配下に置かれ、カンボジアやラオスとともに仏領インドシナを構成しました。ネパールはインドシナ半島の国ではありません。3はフィリピンの支配の順序が逆です。スペインの植民地だったフィリピンは、1898年に米西戦争でスペインが敗れた後、米国に割譲されました。"
+      },
+      {
+        "text": "4のインドネシアの大部分はオランダ領東インドでした。華僑は国外に住む中国系の人々を指し、印僑は国外に住むインド系の人々を指す呼称です。5の海峡植民地はイギリスが支配し、主な拠点はペナン、マラッカ、シンガポールです。サイゴンは仏領インドシナの都市です。"
+      }
+    ],
+    "check": "タイの近代化と独立維持を正しく述べた選択肢1です。",
+    "sources": [
+      {
+        "label": "ブリタニカ ラーマ5世",
+        "url": "https://www.britannica.com/biography/Chulalongkorn"
+      },
+      {
+        "label": "ブリタニカ 仏領インドシナ",
+        "url": "https://www.britannica.com/place/French-Indochina"
+      },
+      {
+        "label": "ブリタニカ 米西戦争",
+        "url": "https://www.britannica.com/event/Spanish-American-War"
+      },
+      {
+        "label": "ブリタニカ インドネシア",
+        "url": "https://www.britannica.com/place/Indonesia"
+      },
+      {
+        "label": "ブリタニカ 海峡植民地",
+        "url": "https://www.britannica.com/topic/Straits-Settlements"
+      }
+    ]
   }
 }
