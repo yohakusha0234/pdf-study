@@ -57,3 +57,4 @@
 | 2024年度海上保安学校（特別）・資料解釈、数学、情報 | `coast-school-special-2024-part3-20`・`coast-school-special-2024-part3-21`・`coast-school-special-2024-part3-40` | 原本・32ページの公式正答表、分数の比較、平方完成と代入、単位変換の別計算、Chromium |
 | 2024年度海上保安学校（特別）・音と光 | `coast-school-special-2024-part3-22` | 原本・32ページの公式正答表、OpenStaxの波・音速・聴覚・光の記述と照合、Chromium |
 | 2024年度海上保安学校（特別）・元素と結晶 | `coast-school-special-2024-part3-23` | 原本・32ページの公式正答表、英国王立化学会の元素資料と照合、Chromium |
+| 2024年度海上保安学校（特別）・体液と循環 | `coast-school-special-2024-part3-24` | 原本・32ページの公式正答表、OpenStaxの血糖調節・尿生成・肺循環などと照合、Chromium |
