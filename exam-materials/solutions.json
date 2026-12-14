@@ -3411,5 +3411,46 @@
         "url": "https://periodic-table.rsc.org/element/11/sodium"
       }
     ]
+  },
+  "coast-school-special-2024-part3-24": {
+    "answer": 1,
+    "idea": "血糖の調節、尿の生成、血液の流れで、どの臓器や細胞が何をするかを確認します。",
+    "steps": [
+      {
+        "text": "血糖値が下がると、すい臓から分泌されるグルカゴンが肝臓に作用します。肝臓は蓄えていたグリコーゲンを分解し、グルコースを血液中に放出して血糖値を保ちます。したがって1が妥当です。"
+      },
+      {
+        "text": "2について、アミノ酸の分解に伴って生じた有害なアンモニアから、毒性の低い尿素をつくる主な臓器は肝臓です。3の原尿は、腎臓の糸球体で血液の成分がろ過されてでき、その後、尿細管などで水や必要な物質が再吸収されます。"
+      },
+      {
+        "text": "4の肺循環は右心室から肺動脈、肺の毛細血管、肺静脈を経て左心房へ戻る流れです。5について、血液が運ぶ酸素の大部分は赤血球に含まれるヘモグロビンと結び付きます。フィブリンは血液凝固に関わるタンパク質です。",
+        "equations": [
+          "右心室 → 肺動脈 → 肺の毛細血管 → 肺静脈 → 左心房"
+        ]
+      }
+    ],
+    "check": "血糖値が下がったときの肝臓の役割を正しく述べた選択肢1です。",
+    "sources": [
+      {
+        "label": "OpenStax グルカゴンと血糖調節",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas"
+      },
+      {
+        "label": "OpenStax 心臓と肺循環",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+      },
+      {
+        "label": "OpenStax 赤血球",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes"
+      },
+      {
+        "label": "OpenStax 尿の生成",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+      },
+      {
+        "label": "OpenStax タンパク質の代謝",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-4-protein-metabolism"
+      }
+    ]
   }
 }
