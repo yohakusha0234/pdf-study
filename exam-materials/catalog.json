@@ -3902,5 +3902,36 @@
         ]
       }
     ]
+  },
+  {
+    "id": "coast-school-special-2024-part4",
+    "source": "人事院",
+    "year": "2024年度",
+    "exam": "海上保安学校学生採用試験（基礎能力・特別）",
+    "kind": "過去問",
+    "pdf": "https://www.jinji.go.jp/content/900035874.pdf",
+    "sourceUrl": "https://www.jinji.go.jp/saiyo/siken/mondairei/mondairei_31.html",
+    "keyUrl": "https://www.jinji.go.jp/content/900035874.pdf#page=32",
+    "terms": "https://www.jinji.go.jp/shinsei/notice.html",
+    "questions": [
+      {
+        "number": 25,
+        "page": 23,
+        "subject": "自然科学",
+        "answer": 4,
+        "images": [
+          "exam-materials/coast-school-special-2024-part4/25.png"
+        ]
+      },
+      {
+        "number": 26,
+        "page": 23,
+        "subject": "人文科学",
+        "answer": 5,
+        "images": [
+          "exam-materials/coast-school-special-2024-part4/26.png"
+        ]
+      }
+    ]
   }
 ]
