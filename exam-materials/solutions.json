@@ -4188,5 +4188,194 @@
       }
     ],
     "check": "standing・makes・to buy の組合せは選択肢1です。"
+  },
+  "general-2023-33": {
+    "answer": 4,
+    "idea": "空欄だけでなく、前後の語を含めた決まり文句を見ます。",
+    "steps": [
+      {
+        "text": "アは tell です。to tell the truth は「本当のことを言うと」で、tell の目的語が the truth です。talk を使うなら talk about the truth のように話題をつなぎます。"
+      },
+      {
+        "text": "イは as です。so as not to ～ は「～しないように」という目的を表します。so for not to ではこの形になりません。"
+      },
+      {
+        "text": "ウは sure です。be sure to ～ は「必ず～する」。fine は「良い」などの意味で、ここで確実な実行を求める表現にはなりません。"
+      }
+    ],
+    "check": "tell・as・sure がそろう選択肢4です。"
+  },
+  "general-2023-34": {
+    "answer": 5,
+    "idea": "疑問詞が何を尋ねているかと、動詞が誰の行動を表すかを確認します。",
+    "steps": [
+      {
+        "text": "5の as if は「まるで～であるかのように」です。knew はここで現在の事実から距離を置いた仮定を表し、過去の出来事を報告しているわけではありません。"
+      },
+      {
+        "text": "1の had her son’s watch repaired は、息子の時計を修理してもらったという使役です。修理済みの時計を所有していたという文ではありません。2は Is this ～? なので「ここがその店ですか」と尋ねています。"
+      },
+      {
+        "text": "3の What made him choose ～? は、選んだテーマそのものではなく、選ぶきっかけを聞きます。4の couldn’t help asking は「尋ねずにはいられなかった」で、「尋ねられなかった」とは行動が逆です。"
+      }
+    ],
+    "check": "真実を知っているかのように話す、という意味が合う選択肢5です。"
+  },
+  "guard-2023-33": {
+    "answer": 2,
+    "idea": "それぞれの動詞や形容詞と一緒に使う前置詞を確認します。",
+    "steps": [
+      {
+        "text": "prevent ＋ 人 ＋ from ＋ -ing で「人が～するのを妨げる」のでアは from です。hand in は「提出する」なのでイは in です。hand at はその意味になりません。"
+      },
+      {
+        "text": "exchange A for B は「Aを渡してBと交換する」。円をドルに換えるのでウは for です。be aware of ～ は「～に気づいている」なので、危険を続けるエには of が入ります。"
+      }
+    ],
+    "check": "from・in・for・of がそろう選択肢2です。"
+  },
+  "guard-2023-34": {
+    "answer": 3,
+    "idea": "助動詞、時を示す語、熟語が表す意味を和訳と照らします。",
+    "steps": [
+      {
+        "text": "3の will have finished は未来の基準時点までに完了していることを表し、by the end of July はその期限を「7月末までに」と示します。"
+      },
+      {
+        "text": "1の If I had enough time, I could ～ は「時間が十分あれば～できるのに」という仮定です。実際に時間があって行けたとは述べません。2の on purpose は「わざと」で、「たまたま」とは異なります。"
+      },
+      {
+        "text": "4の whatever you know は「知っていることは何でも」です。5の made room for me は「私のために場所を空けた」で、部屋を貸したとは述べていません。"
+      }
+    ],
+    "check": "完了の期限と未来の見通しが一致する選択肢3です。"
+  },
+  "correction-2023-33": {
+    "answer": 2,
+    "idea": "決まり文句と、完了・数量・否定が示す意味を見ます。",
+    "steps": [
+      {
+        "text": "2の When it comes to ～ は「～のこととなると」。music が話題で、always talks a lot はいつもよく話すことを示します。"
+      },
+      {
+        "text": "1の Needless to say は「言うまでもなく」で、誰かに伝える必要の有無を指示していません。3の has read ～ before は以前に読んだ経験を表し、本を以前から所有している意味ではありません。"
+      },
+      {
+        "text": "4の a little milk は「牛乳が少しある」。ほとんどないなら little milk です。5の Not all は「全員がするわけではない」という部分否定です。誰もしないとは言っていません。"
+      }
+    ],
+    "check": "音楽の話になるとよく話す、という意味が一致する選択肢2です。"
+  },
+  "correction-2023-34": {
+    "answer": 3,
+    "idea": "空欄の後ろが動詞の原形か、主語と動詞を含む文かを見ます。",
+    "steps": [
+      {
+        "text": "アは to です。what to read で「何を読むべきか」。should を使う場合は what you should read のように主語が必要です。"
+      },
+      {
+        "text": "イは go です。let ＋ 人 ＋ 動詞の原形で「人に～させる」。過去の時点は last year から分かり、let の後の go は went にしません。"
+      },
+      {
+        "text": "ウは that です。John won the game は主語と動詞を持つ文で、that を付けると fact の中身を説明できます。前置詞 of の直後には、この文をそのまま置けません。"
+      }
+    ],
+    "check": "to・go・that がそろう選択肢3です。"
+  },
+  "coast-academy-2025-32": {
+    "answer": 1,
+    "idea": "動詞と一緒に使う短い語を、表現全体の意味から判断します。",
+    "steps": [
+      {
+        "text": "アは in です。take part in ～ は「～に参加する」。会議が参加先なので、相手と一緒であることを示す with は合いません。"
+      },
+      {
+        "text": "イは of です。get rid of ～ は「～を取り除く」で、ここでは風邪が治るかという話です。up を入れるとその意味になりません。"
+      },
+      {
+        "text": "ウは to です。according to the circumstances は「状況に応じて」で、行くかとどまるかの判断基準を表します。"
+      }
+    ],
+    "check": "in・of・to の組合せは選択肢1です。"
+  },
+  "coast-academy-2025-33": {
+    "answer": 5,
+    "idea": "否定や仮定、二つの出来事の時間関係を区別します。",
+    "steps": [
+      {
+        "text": "5の If it were not for ～ は「もし～がなかったら」です。life would be boring はその仮定の結果を表し、芸術がなければ人生は退屈だろうという訳に合います。"
+      },
+      {
+        "text": "1の persuaded her not to quit は「辞めないよう説得した」です。2の What is the food in China like? は中国の食べ物がどんなものかを聞き、好みの料理を尋ねていません。"
+      },
+      {
+        "text": "3の No sooner ～ than … は「～するやいなや…した」です。しばらく時間が空いたわけではありません。4の prevented us from going out は「外出できなくなった」で、出かけられたという訳とは逆です。"
+      }
+    ],
+    "check": "芸術がない場合を仮定する選択肢5です。"
+  },
+  "coast-school-2025-32": {
+    "answer": 4,
+    "idea": "和文が示す仮定や時間と、英文で必要な文法を照らします。",
+    "steps": [
+      {
+        "text": "4は too ＋ 形容詞 ＋ for 人 ＋ to ～ の形で「その人には～するには…すぎる」。本が難しすぎて彼らには理解できなかった、という意味です。"
+      },
+      {
+        "text": "1は現実と異なる仮定なので If I were a bird, I could fly のように表します。2は Could you の後に動詞の原形 open が必要です。"
+      },
+      {
+        "text": "3は子どもだった頃の話なので likes を liked にします。5は比較級 longer を強める語が必要です。many は複数名詞の数を表すため、ここでは much longer のようにします。"
+      }
+    ],
+    "check": "文法と和文の意味が合う選択肢4です。"
+  },
+  "coast-school-2025-33": {
+    "answer": 3,
+    "idea": "受け身、使役、尋ねる内容、名詞の修飾を順に判断します。",
+    "steps": [
+      {
+        "text": "アは spoken です。English is spoken は「英語が話される」という受け身で、英語自体が話す is speaking にはなりません。イは introduce です。let me の直後は動詞の原形です。"
+      },
+      {
+        "text": "ウは what です。what you thought about the story は「その話についてどう思ったか」で、意見を自由に尋ねています。which は限られた候補からどれかを尋ねるときに使います。"
+      },
+      {
+        "text": "エは sleeping です。sleeping on the chair が「いすの上で眠っている」と the cat を説明します。この文で to sleep は現在の猫の様子を表しません。"
+      }
+    ],
+    "check": "spoken・introduce・what・sleeping の組合せは選択肢3です。"
+  },
+  "coast-school-2026-32": {
+    "answer": 1,
+    "idea": "英訳が状態・経過・否定のどれを表すかを確認します。",
+    "steps": [
+      {
+        "text": "1の was left open は受け身で、open が辞書の状態を示します。「開いたままになっていた」に対応します。"
+      },
+      {
+        "text": "2の It was not long before ～ は「まもなく～した」。人気が出るまでの時間が短いという意味で、人気が続いた時間ではありません。3の as if he were a lawyer は「まるで弁護士であるかのように」で、かつて弁護士だった時期の話ではありません。"
+      },
+      {
+        "text": "4の didn’t ask for ～ は「求めなかった」です。5の has just closed は「たった今閉館した」で、まもなく閉館するという未来の意味ではありません。"
+      }
+    ],
+    "check": "辞書が開いた状態で残されたことを示す選択肢1です。"
+  },
+  "coast-school-2026-33": {
+    "answer": 4,
+    "idea": "空欄と前後の語を組み合わせて、動詞の使い方や所有関係を見ます。",
+    "steps": [
+      {
+        "text": "アは talk です。talk about the problem は「その問題について話す」。discuss は通常 the problem を直接続けます。"
+      },
+      {
+        "text": "イは have been です。have been to は訪れた経験を表し、ここでは時点を指定せずに回数を述べています。went も過去の訪問を表せますが、他の空欄も含めて合う選択肢を選びます。"
+      },
+      {
+        "text": "ウは whose です。whose job の形で job が sister に属することを表します。who は job の前で所有を示せません。エは with です。come up with は「思いつく」。came up by にはその意味がありません。"
+      }
+    ],
+    "check": "talk・have been・whose・with がそろう選択肢4です。"
   }
 }
