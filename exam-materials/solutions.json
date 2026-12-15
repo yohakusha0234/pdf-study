@@ -5644,5 +5644,43 @@
         "url": "https://www.kokusen.go.jp/soudan_now/data/coolingoff.html"
       }
     ]
+  },
+  "general-2024-35": {
+    "answer": 4,
+    "idea": "人権に関する制度を、提案・採択した組織と実際に果たす役割で見分けます。",
+    "steps": [
+      {
+        "text": "国連開発計画（UNDP）は、1994年の人間開発報告で「人間の安全保障」を取り上げました。国境や国家の安全だけでなく、人々が疾病や貧困などの脅威から守られ、暮らしを続けられるかに着目します。選択肢4はこの考え方を述べています。"
+      },
+      {
+        "text": "1の難民条約では、迫害のおそれなどを難民の定義に含め、教育や就労などの待遇についても規定しています。2の南アフリカでは少数の白人による支配のもとで人種隔離政策が行われ、1994年に全人種が参加する選挙が実施されました。"
+      },
+      {
+        "text": "3の世界人権宣言は1948年に国連総会が採択した宣言です。条約として採択された文書ではありません。5で個人の刑事責任を裁く機関は国際刑事裁判所（ICC）です。アムネスティ・インターナショナルは人権のために活動する団体です。"
+      }
+    ],
+    "check": "個々の人々に着目する人間の安全保障と、これを取り上げたUNDPを結び付ける選択肢4です。",
+    "sources": [
+      {
+        "label": "外務省「人間の安全保障」",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/oda/bunya/security/index.html"
+      },
+      {
+        "label": "外務省「世界人権宣言」",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/udhr/1b_001.html"
+      },
+      {
+        "label": "UNHCR Refworld「難民の地位に関する条約」",
+        "url": "https://www.refworld.org/legal/agreements/unga/1951/en/39821"
+      },
+      {
+        "label": "南アフリカ政府「History」",
+        "url": "https://www.gov.za/about-sa/history"
+      },
+      {
+        "label": "国際刑事裁判所「About the Court」",
+        "url": "https://www.icc-cpi.int/about/the-court"
+      }
+    ]
   }
 }
