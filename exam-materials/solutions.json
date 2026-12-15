@@ -5577,5 +5577,38 @@
         "url": "https://openstax.org/books/principles-economics-3e/pages/3-2-shifts-in-demand-and-supply-for-goods-and-services"
       }
     ]
+  },
+  "general-2025-36": {
+    "answer": 4,
+    "idea": "1940年代に作られた仕組みを、為替・復興融資・貿易の役割から見分けます。",
+    "steps": [
+      {
+        "text": "Aは1944年のブレトンウッズ協定です。スミソニアン協定は1971年の為替調整なので、Aがスミソニアンの1・2は外れます。"
+      },
+      {
+        "text": "Bは為替の安定や国際通貨協力を担う国際通貨基金（IMF）です。世界貿易機関（WTO）は貿易の枠組みなので、BがWTOの3は外れます。"
+      },
+      {
+        "text": "Cは国際復興開発銀行（IBRD）です。戦後の復興を支える長期融資が役割でした。経済協力開発機構（OECD）は政策の協力を進める機関で、この戦後復興融資を担う銀行ではありません。"
+      },
+      {
+        "text": "Dは1947年に結ばれた関税及び貿易に関する一般協定（GATT）です。TPPは1940年代の多国間貿易の枠組みではありません。"
+      }
+    ],
+    "check": "ブレトンウッズ・IMF・IBRD・GATT の組合せは選択肢4です。",
+    "sources": [
+      {
+        "label": "米連邦準備制度「ブレトンウッズ会議」",
+        "url": "https://www.federalreservehistory.org/essays/bretton-woods-created"
+      },
+      {
+        "label": "米連邦準備制度「スミソニアン協定」",
+        "url": "https://www.federalreservehistory.org/essays/smithsonian-agreement"
+      },
+      {
+        "label": "WTO「多角的貿易体制の沿革」",
+        "url": "https://www.wto.org/english/thewto_e/history_e/history_e.htm"
+      }
+    ]
   }
 }
