@@ -4028,5 +4028,165 @@
       }
     ],
     "check": "英文の構造と和文の意味の両方が合うのは選択肢2です。"
+  },
+  "general-2024-32": {
+    "answer": 3,
+    "idea": "空欄の後ろまで含めて、動詞のまとまりを確認します。",
+    "steps": [
+      {
+        "text": "アは made です。make up one’s mind は「決心する」で、続く to visit が決めた行動です。looked ではこの意味になりません。"
+      },
+      {
+        "text": "イは off です。put off は「延期する」。put on には「身につける」などの意味がありますが、会議を来週に延ばす意味になりません。"
+      },
+      {
+        "text": "ウは seeing です。look forward to の to は前置詞なので、動作は seeing のような -ing 形で続けます。seen は過去分詞です。"
+      }
+    ],
+    "check": "made・off・seeing がそろうのは選択肢3です。"
+  },
+  "general-2024-33": {
+    "answer": 3,
+    "idea": "英文から、動作の向き・時間・程度を一つずつ読み取ります。",
+    "steps": [
+      {
+        "text": "3の keep ＋ -ing は「～し続ける」です。kept smiling は過去にほほえみ続けたことを、during the interview はその時間を示します。"
+      },
+      {
+        "text": "1の don’t have to は「～する必要がない」で、禁止の意味にはなりません。2の be respected by you は「あなたに尊重される」で、尊重する側が逆です。"
+      },
+      {
+        "text": "4の in case it rains は「雨が降る場合に備えて」。今すでに降っているとは述べていません。5の not as beautiful as は「あの花ほど美しくない」で、美しさの比較が逆です。"
+      }
+    ],
+    "check": "インタビュー中にほほえみ続けたことを述べる選択肢3が合います。"
+  },
+  "guard-2025-32": {
+    "answer": 1,
+    "idea": "四つの空欄で、基準・距離・数・年を表す形を見ます。",
+    "steps": [
+      {
+        "text": "アの above sea level は「海面より上」です。基準を直接続けるには above が合い、up だけではつながりません。"
+      },
+      {
+        "text": "イは away です。距離 ＋ away from で「～からその距離だけ離れている」と言えます。long は長さや時間を述べる語で、ここでは離れていることを示しません。"
+      },
+      {
+        "text": "ウは many です。people は人数を数えられる複数名詞です。much は量を表す数えられない名詞に使います。エは in です。年を示す in 2010 で「2010年に」となり、of では出生時点を表せません。"
+      }
+    ],
+    "check": "above・away・many・in がそろうのは選択肢1です。"
+  },
+  "guard-2025-33": {
+    "answer": 5,
+    "idea": "否定語がどこにかかるかを確かめると、和訳の範囲が分かります。",
+    "steps": [
+      {
+        "text": "5の Not all は「全員が～したわけではない」という部分否定です。出席者が一人もいなかったとは言っていません。"
+      },
+      {
+        "text": "1の had already begun は、到着した時点ですでに試合が始まっていたことを示します。2の can’t help laughing at him は「彼を笑わずにはいられない」で、彼を笑わせる意味ではありません。"
+      },
+      {
+        "text": "3の Will you be coming ～? は会合に来る予定かを尋ねています。和訳は来てほしいという依頼です。4の little time は「時間がほとんどなかった」という意味です。「少しはあった」なら a little time が対応します。"
+      }
+    ],
+    "check": "全員の出席を否定する意味が一致する選択肢5です。"
+  },
+  "correction-2025-32": {
+    "answer": 3,
+    "idea": "定型表現が、文のつながりをどう変えるかを確かめます。",
+    "steps": [
+      {
+        "text": "3の It is said that ～ は「～と言われている」です。that 以下が「笑いは最良の薬だ」という、言われている内容です。"
+      },
+      {
+        "text": "1の in spite of は「～にもかかわらず」です。忙しさは出席することによる結果ではありません。2は has been learning と since があり、幼い頃に始めて今まで習い続けている意味です。"
+      },
+      {
+        "text": "4の Don’t speak any Japanese は「日本語を一切話すな」です。頻度だけを制限する文ではありません。5の The more ～, the more … は「食べれば食べるほど、もっと欲しくなる」で、許可を表していません。"
+      }
+    ],
+    "check": "伝聞の形と内容が和訳に合う選択肢3です。"
+  },
+  "correction-2025-33": {
+    "answer": 1,
+    "idea": "目的・見たもの・年齢差の三つを、英文の形に合わせます。",
+    "steps": [
+      {
+        "text": "アは order です。in order to は「～するために」で、健康を保つという目的を示します。in number to にはこの働きがありません。"
+      },
+      {
+        "text": "イは what です。what I saw は「私が見たもの」で、believe の対象です。when は時を表すので、ここで saw の目的語になる「もの」を補えません。"
+      },
+      {
+        "text": "ウは by です。比較級の後に by four years を置いて「どれだけ年上か」を示します。in four years では4年後などの時間を表し、年齢差になりません。"
+      }
+    ],
+    "check": "order・what・by は選択肢1です。"
+  },
+  "guard-2024-32": {
+    "answer": 3,
+    "idea": "空欄を含めた熟語の形と、その直後に来る語を見ます。",
+    "steps": [
+      {
+        "text": "アは such です。such a good time のように、such は a を含む名詞句の前に来ます。so を使う場合は so good a time の語順になります。"
+      },
+      {
+        "text": "イは to です。thanks to は「～のおかげで」。ウは with で、be familiar with は「～に詳しい、よく知っている」です。ここでは brother が勝った理由、classical music が知っている対象です。"
+      },
+      {
+        "text": "エは other です。on the other hand は「一方で」で、英語が得意なことと数学が苦手なことを対比します。"
+      }
+    ],
+    "check": "such・to・with・other の組合せは選択肢3です。"
+  },
+  "guard-2024-33": {
+    "answer": 1,
+    "idea": "時刻、繰り返し、慣れを表す語の意味を確かめます。",
+    "steps": [
+      {
+        "text": "1の on time は「時間どおりに」です。Did ～ arrive ～? は過去に到着したかを聞くので、列車についての和訳と合います。"
+      },
+      {
+        "text": "2の whenever I ask her to は「私が頼むたびに」で、たまにしか弾かないという意味にはなりません。3の is used to preparing は「用意することに慣れている」で、過去の習慣を述べる used to prepare とは形が異なります。"
+      },
+      {
+        "text": "4の as well as a bag は「バッグも靴も」という追加を表します。バッグに似合うという意味ではありません。5の every five years は「5年ごと」で、5年間毎年とは期間の取り方が違います。"
+      }
+    ],
+    "check": "到着時刻について一致する選択肢1です。"
+  },
+  "correction-2024-32": {
+    "answer": 4,
+    "idea": "熟語と助動詞を先に読み、時制や確かさが訳と一致するかを見ます。",
+    "steps": [
+      {
+        "text": "4の by herself は「彼女一人で」です。visited は過去形で、in Australia は友人のいる場所を表します。"
+      },
+      {
+        "text": "1の should have brought は「持っていくべきだった」と過去を振り返る形です。2の call her back は「彼女に電話をかけ直す」で、送っていくことではありません。"
+      },
+      {
+        "text": "3の take place は「開催される」で、場所の変更は意味に含まれません。5の may know は「知っているかもしれない」で、「知っているに違いない」ほど強い確信を表しません。"
+      }
+    ],
+    "check": "誰が、どこにいる友人を、どう訪ねたかが合う選択肢4です。"
+  },
+  "correction-2024-33": {
+    "answer": 1,
+    "idea": "名詞を説明する形、文の動詞、方法を示す形を見分けます。",
+    "steps": [
+      {
+        "text": "アは standing です。standing next to Bob が the woman を後ろから説明します。この文の述語は is なので、stood という過去形の動詞をそのまま置くことはできません。"
+      },
+      {
+        "text": "イは makes です。主語 His song は単数で、日常的なことを現在形で述べます。make ＋ 人 ＋ 形容詞で「人をその状態にする」です。making だけでは文の述語になりません。"
+      },
+      {
+        "text": "ウは to buy です。how to ＋ 動詞の原形 で「～する方法」を示します。how buying では、この文で買い方を表せません。"
+      }
+    ],
+    "check": "standing・makes・to buy の組合せは選択肢1です。"
   }
 }
