@@ -5682,5 +5682,47 @@
         "url": "https://www.icc-cpi.int/about/the-court"
       }
     ]
+  },
+  "general-2024-38": {
+    "answer": 1,
+    "idea": "国内の文民統制と、国際協力や軍縮に関する制度の年代を区別します。",
+    "steps": [
+      {
+        "text": "自衛隊法7条では、内閣総理大臣が内閣を代表して自衛隊の最高の指揮監督権を持ちます。国家安全保障会議の議長も内閣総理大臣であり、同会議は国防に関わる重要事項などを審議します。この仕組みは文民統制の一部です。"
+      },
+      {
+        "text": "2の国際平和協力法は平成4年、つまり1992年の法律です。3の非核三原則は1967年の国会答弁で示された「持たず、作らず、持ち込ませず」です。"
+      },
+      {
+        "text": "4の中距離核戦力全廃条約は米国とソ連が1987年に署名しました。5の包括的核実験禁止条約は発効に必要な条件を満たしていません。"
+      }
+    ],
+    "check": "国内の指揮監督と国防の審議を正しく説明する選択肢1です。",
+    "sources": [
+      {
+        "label": "自衛隊法 第7条",
+        "url": "https://laws.e-gov.go.jp/law/329AC0000000165#Mp-At_7"
+      },
+      {
+        "label": "国家安全保障会議設置法",
+        "url": "https://laws.e-gov.go.jp/law/361AC0000000071"
+      },
+      {
+        "label": "国際平和協力法",
+        "url": "https://laws.e-gov.go.jp/law/404AC0000000079"
+      },
+      {
+        "label": "外務省「非核三原則」",
+        "url": "https://www.mofa.go.jp/policy/un/disarmament/nnp/index.html"
+      },
+      {
+        "label": "NATO「中距離核戦力全廃条約の沿革」",
+        "url": "https://www.nato.int/cps/en/natohq/topics_166100.htm"
+      },
+      {
+        "label": "包括的核実験禁止条約機関準備委員会「条約」",
+        "url": "https://www.ctbto.org/our-mission/the-treaty"
+      }
+    ]
   }
 }
