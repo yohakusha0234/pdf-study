@@ -6278,5 +6278,49 @@
         "url": "https://science.nasa.gov/venus/facts/"
       }
     ]
+  },
+  "correction-2023-39": {
+    "answer": 1,
+    "idea": "情報社会の用語の意味と、二つの法律の目的を一つずつ確認します。",
+    "steps": [
+      {
+        "text": "Aは妥当です。ユビキタス社会では、コンピューターが身近な機器などに組み込まれ、場所や時間を問わずネットワークで情報をやり取りできる環境が広がります。"
+      },
+      {
+        "text": "Bは妥当です。電子商取引はネットワークを利用した財やサービスの取引です。Bは企業、Cは消費者を表します。B to Bは企業間、B to Cは企業と消費者の間、C to Cは消費者間の取引です。"
+      },
+      {
+        "text": "Cで説明している利用機会の格差はデジタル・ディバイドです。情報リテラシーは必要な情報を探し、内容を評価し、適切に使う力を指します。"
+      },
+      {
+        "text": "Dにある目的は個人情報保護法第1条が定めています。行政機関の情報公開法第1条は、行政文書の開示を請求する権利を定め、行政機関の保有する情報の公開を図ることなどを目的にしています。"
+      },
+      {
+        "text": "2・3・5にはCが含まれ、4・5にはDが含まれています。妥当なAとBだけを組み合わせたものが1です。"
+      }
+    ],
+    "check": "妥当なのはAとBなので、正解は選択肢1です。",
+    "sources": [
+      {
+        "label": "IBM「ユビキタスコンピューティング」",
+        "url": "https://www.ibm.com/think/topics/ubiquitous-computing"
+      },
+      {
+        "label": "IBM「電子商取引」",
+        "url": "https://www.ibm.com/think/topics/ecommerce"
+      },
+      {
+        "label": "ITU「Facts and Figures」",
+        "url": "https://www.itu.int/en/ITU-D/Statistics/Pages/facts/default.aspx"
+      },
+      {
+        "label": "個人情報の保護に関する法律 第1条",
+        "url": "https://laws.e-gov.go.jp/law/415AC0000000057#Mp-At_1"
+      },
+      {
+        "label": "行政機関の保有する情報の公開に関する法律 第1条",
+        "url": "https://laws.e-gov.go.jp/law/411AC0000000042#Mp-At_1"
+      }
+    ]
   }
 }
