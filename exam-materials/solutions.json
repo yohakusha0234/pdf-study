@@ -6186,5 +6186,53 @@
         "url": "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases"
       }
     ]
+  },
+  "general-2024-24": {
+    "answer": 4,
+    "idea": "血球がつくられる場所と、各器官の働きを一つずつ確認します。",
+    "steps": [
+      {
+        "text": "骨髄の造血幹細胞は、分裂してさまざまな種類の血球のもとになります。そこから赤血球、白血球、そして巨核球がつくられます。血小板は巨核球の一部が分かれてできる小さな断片です。白血球は病原体への防御など、免疫に関わります。"
+      },
+      {
+        "text": "1はホルモンの働きが逆です。血糖値が上がるとインスリンの分泌が増えて血糖値を下げ、血糖値が下がるとグルカゴンの分泌が増えて血糖値を上げます。"
+      },
+      {
+        "text": "2のアドレナリンは副腎髄質から出ますが、血糖値を上げる方向に働きます。副腎皮質から出る鉱質コルチコイドの代表であるアルドステロンは、体内の塩分や水分の調節に関わります。"
+      },
+      {
+        "text": "3では、肝臓が血糖値を調節する際に貯蔵・分解するのはグリコーゲンです。尿素は、アミノ酸の分解などで生じるアンモニアを材料につくられます。"
+      },
+      {
+        "text": "5の甲状腺刺激ホルモンは下垂体前葉から出ます。その刺激を受けた甲状腺が分泌する甲状腺ホルモンは、代謝や熱産生を高めます。"
+      }
+    ],
+    "check": "赤血球・白血球・血小板が骨髄の造血幹細胞に由来し、白血球が免疫に関わることを示した選択肢4です。",
+    "sources": [
+      {
+        "label": "OpenStax「血球がつくられる仕組み」",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements"
+      },
+      {
+        "label": "OpenStax「すい臓の内分泌」",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas"
+      },
+      {
+        "label": "OpenStax「副腎」",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands"
+      },
+      {
+        "label": "OpenStax「肝臓などの働き」",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+      },
+      {
+        "label": "OpenStax「タンパク質の代謝」",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-4-protein-metabolism"
+      },
+      {
+        "label": "OpenStax「甲状腺」",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland"
+      }
+    ]
   }
 }
