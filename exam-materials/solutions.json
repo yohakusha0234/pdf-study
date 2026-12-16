@@ -5768,5 +5768,69 @@
         "url": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services"
       }
     ]
+  },
+  "coast-school-special-2024-part6-33": {
+    "answer": 3,
+    "idea": "空欄が文の動詞か、名詞を説明する部分かを順に見ます。",
+    "steps": [
+      {
+        "text": "アは are です。主語 Some students は複数で、be able to は「～できる」という意味です。being だけでは文の述語がありません。"
+      },
+      {
+        "text": "イは to visit です。It was important for them to ～ は「彼らにとって～することが重要だった」という形です。visited を置くと、すでにある述語 was の後に過去形がそのまま並んでしまいます。"
+      },
+      {
+        "text": "ウは who です。who are playing tennis が the girls を説明し、who は are playing の主語です。whom は目的語として使います。エは covered です。テーブルは布で覆われる側なので is covered with という受け身を使います。"
+      }
+    ],
+    "check": "are・to visit・who・covered がそろう選択肢3です。"
+  },
+  "coast-school-special-2024-part6-34": {
+    "answer": 1,
+    "idea": "衆議院の優越と、国会の各手続を憲法の条文で確認します。",
+    "steps": [
+      {
+        "text": "予算では憲法60条、内閣総理大臣の指名では67条が、両院の議決が異なり両院協議会でも一致しないとき、衆議院の議決を国会の議決とすることを定めています。"
+      },
+      {
+        "text": "2は国会の種類を取り違えています。衆議院の解散に伴う総選挙後は30日以内に国会が召集され、これを特別会といいます。内閣の決定や議員の要求で行うのが臨時会です。3の国政調査権は両議院にあり、証人の出頭や証言も要求できます。"
+      },
+      {
+        "text": "4の弾劾裁判所の対象は裁判官です。5では、内閣は国会に対して連帯して責任を負います。衆議院で不信任案が可決された場合、10日以内に衆議院が解散されなければ内閣は総辞職します。"
+      }
+    ],
+    "check": "予算と首相指名で衆議院の議決が優先される条件を述べた選択肢1です。",
+    "sources": [
+      {
+        "label": "衆議院「日本国憲法」",
+        "url": "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/dl-constitution.htm"
+      }
+    ]
+  },
+  "coast-school-special-2024-part6-35": {
+    "answer": 4,
+    "idea": "保障される権利と、憲法が明記する制度を条文ごとに確かめます。",
+    "steps": [
+      {
+        "text": "憲法15条は公務員を選定・罷免する権利と成年者による普通選挙を保障します。96条は国会が発議した憲法改正について国民の承認を求めており、国民投票などで過半数の賛成が必要です。"
+      },
+      {
+        "text": "1で無償と定めるのは、憲法26条の義務教育です。2の居住・移転・職業選択の自由は憲法22条にあり、「公共の福祉に反しない限り」という条件があります。"
+      },
+      {
+        "text": "3の集会・言論・出版などは21条で保障され、同条は検閲を禁止しています。拘束や苦役からの自由は18条の人身の自由です。5について、対象事業で環境への影響を事前に調べる手続は環境影響評価法に定められています。"
+      }
+    ],
+    "check": "普通選挙と憲法改正の国民投票を述べる選択肢4です。",
+    "sources": [
+      {
+        "label": "衆議院「日本国憲法」",
+        "url": "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/dl-constitution.htm"
+      },
+      {
+        "label": "環境影響評価法",
+        "url": "https://laws.e-gov.go.jp/law/409AC0000000081"
+      }
+    ]
   }
 }
