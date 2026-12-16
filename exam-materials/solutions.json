@@ -6234,5 +6234,49 @@
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland"
       }
     ]
+  },
+  "general-2024-25": {
+    "answer": 2,
+    "idea": "光球で何が観察できるかを確かめ、ほかの選択肢では太陽系の成立や天体の種類を確認します。",
+    "steps": [
+      {
+        "text": "太陽の表面のように見え、私たちが見る可視光を主に放つ層が光球です。光球には、周囲より低温で暗く見える黒点や、周りより明るく見える白斑があります。この説明に当てはまるのが2です。"
+      },
+      {
+        "text": "1の太陽系は約46億年前にガスやちりの雲が重力で収縮してでき始めました。太陽を取り巻いた物質から惑星が形成され、現在数えられる惑星は8個です。"
+      },
+      {
+        "text": "3のハビタブルゾーンは、適切な条件の下で惑星の表面に液体の水が存在しうる、恒星からの距離の範囲です。固体の氷が存在するだけでは条件を満たさず、水星は太陽に近すぎます。"
+      },
+      {
+        "text": "4の月は地球の周囲を公転する天然の衛星です。小惑星は太陽の周りを回る小天体の一種です。"
+      },
+      {
+        "text": "5の火星は地球より太陽から遠い軌道を回ります。厚い大気による強い温室効果で表面が約500℃に達するという説明は、火星ではなく金星の特徴です。"
+      }
+    ],
+    "check": "光球とそこで見られる黒点・白斑について述べた選択肢2です。",
+    "sources": [
+      {
+        "label": "NASA「太陽」",
+        "url": "https://science.nasa.gov/sun/facts/"
+      },
+      {
+        "label": "NASA「太陽の白斑」",
+        "url": "https://solarscience.msfc.nasa.gov/feature3.shtml"
+      },
+      {
+        "label": "NASA「太陽系」",
+        "url": "https://science.nasa.gov/solar-system/facts/"
+      },
+      {
+        "label": "NASA「ハビタブルゾーン」",
+        "url": "https://science.nasa.gov/exoplanets/habitable-zone/"
+      },
+      {
+        "label": "NASA「金星」",
+        "url": "https://science.nasa.gov/venus/facts/"
+      }
+    ]
   }
 }
