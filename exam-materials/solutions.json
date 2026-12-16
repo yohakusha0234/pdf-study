@@ -6112,5 +6112,79 @@
       }
     ],
     "check": "使用割合は18％なので、選択肢2です。"
+  },
+  "general-2024-22": {
+    "answer": 1,
+    "idea": "波が進む向きと、その場所にある水や葉が動く向きを分けて考えます。",
+    "steps": [
+      {
+        "text": "葉がある場所に波の山が来ると葉は持ち上がり、谷が来ると下がります。葉は多少前後にも動きますが、小石から外へ進む波紋と一緒に運ばれ続けるわけではありません。波として伝わるのは水面の揺れです。"
+      },
+      {
+        "text": "2では、二つの波は重なった場所で変位が足し合わされます。山どうしは高くなり、山と谷では小さくなることがありますが、一方が他方に吸収されるという説明は誤りです。"
+      },
+      {
+        "text": "3では横波と縦波の定義が逆です。進行方向と振動の向きが垂直なら横波、平行なら縦波です。空気中の音や地震のP波は縦波です。"
+      },
+      {
+        "text": "4では、外から加わる振動の振動数が固有振動数に近いと共振し、振幅が大きくなりやすくなります。5では音速は媒質の性質や温度などに依存し、通常の空気中で高音だから速く伝わるとはいえません。"
+      }
+    ],
+    "check": "水面の波紋が進んでも葉はほぼ同じ場所で上下するので、選択肢1です。",
+    "sources": [
+      {
+        "label": "OpenStax「波の種類」",
+        "url": "https://openstax.org/books/physics/pages/13-1-types-of-waves"
+      },
+      {
+        "label": "OpenStax「波の重ね合わせ」",
+        "url": "https://openstax.org/books/physics/pages/13-3-wave-interaction-superposition-and-interference"
+      },
+      {
+        "label": "OpenStax「音速」",
+        "url": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"
+      },
+      {
+        "label": "OpenStax「強制振動と共振」",
+        "url": "https://openstax.org/books/college-physics-2e/pages/16-8-forced-oscillations-and-resonance"
+      }
+    ]
+  },
+  "general-2024-23": {
+    "answer": 5,
+    "idea": "電子の受け渡しでできるイオンと、水溶液の酸性を表すpHを区別して考えます。",
+    "steps": [
+      {
+        "text": "水に酸を加えると水素イオン濃度 [H⁺] が高くなり、pHは下がります。水に塩基を加えると [H⁺] は下がり、pHは上がります。常温付近の水溶液ではpH 7がおよその中性で、pHが低いほど酸性が強くなります。"
+      },
+      {
+        "text": "1のナトリウム原子は電子を得るのではなく、1個失ってNa⁺になります。電子は11個から10個になり、ネオン原子の電子配置と同じになります。2の水分子では、水素と酸素が電子を共有する共有結合でつながっています。"
+      },
+      {
+        "text": "3にある塩化カルシウムと二酸化ケイ素のうち、塩化カルシウムはイオン結晶ですが、二酸化ケイ素は原子が共有結合でつながった結晶です。したがって両方をイオン結晶の例にはできません。"
+      },
+      {
+        "text": "4では、水中でほぼ完全に電離する酸が強酸です。硫化水素は水中で一部だけ電離する弱酸で、アンモニアは水から水素イオンを受け取る弱塩基です。"
+      }
+    ],
+    "check": "酸と塩基を加えたときの [H⁺] の変化とpHの関係を正しく示す、選択肢5です。",
+    "sources": [
+      {
+        "label": "OpenStax「イオン結合」",
+        "url": "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding"
+      },
+      {
+        "label": "OpenStax「共有結合」",
+        "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding"
+      },
+      {
+        "label": "OpenStax「pHとpOH」",
+        "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh"
+      },
+      {
+        "label": "OpenStax「酸・塩基の強さ」",
+        "url": "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases"
+      }
+    ]
   }
 }
