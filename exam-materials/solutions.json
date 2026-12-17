@@ -6505,5 +6505,74 @@
         "url": "https://www.britannica.com/event/Meiji-Restoration"
       }
     ]
+  },
+  "general-2024-29": {
+    "answer": 4,
+    "idea": "気候区分の名称と実際の分布を結び付けます。",
+    "steps": [
+      {
+        "text": "地中海性気候は夏に乾燥し、冬に降水が多いのが特徴です。地中海沿岸のヨーロッパ・西アジアや北アフリカに加え、北アメリカのカリフォルニアなどにも分布します。したがって4が妥当です。"
+      },
+      {
+        "text": "1の熱帯には熱帯雨林気候もあります。サバナ気候には乾季に加え雨季もあるため、乾季だけという説明は当てはまりません。"
+      },
+      {
+        "text": "2のステップ気候は砂漠よりも降水が多い半乾燥の気候です。降水や灌漑の条件次第で作物栽培も行われるため、両方の気候で農耕が成り立たないとする説明は広すぎます。"
+      },
+      {
+        "text": "3の西岸海洋性気候は、たとえば西ヨーロッパの比較的高緯度に見られます。温暖冬季少雨気候が温帯で最も高緯度という説明も、この分布に合いません。"
+      },
+      {
+        "text": "5のツンドラ気候は寒帯です。亜寒帯の広い分布は主に北半球にあり、南北両半球に同じように広がるという説明は誤りです。"
+      }
+    ],
+    "check": "地中海性気候の分布を正しく示す4です。",
+    "sources": [
+      {
+        "label": "Britannica「ケッペンの気候区分」",
+        "url": "https://www.britannica.com/science/Koppen-climate-classification"
+      },
+      {
+        "label": "Britannica「地中海性気候」",
+        "url": "https://www.britannica.com/science/Mediterranean-climate"
+      }
+    ]
+  },
+  "general-2024-39": {
+    "answer": 2,
+    "idea": "それぞれの思想を表す言葉と、師弟関係を手掛かりにします。",
+    "steps": [
+      {
+        "text": "Aはエピクロスです。ここでいう快楽は刺激の強さではなく、身体の苦痛がなく、心が乱されない穏やかな状態を指します。ゼノンは、徳を重んじるストア派を開いた人物です。"
+      },
+      {
+        "text": "Bはソクラテスです。自分が知らないことを自覚し、対話で考えを吟味します。ただ生きることより、善く生きることを重んじました。"
+      },
+      {
+        "text": "Cはソクラテスの弟子のプラトンです。目に見えるものの背後にある、理性で捉えるイデアを考え、理想の国家では哲学者が統治すると論じました。"
+      },
+      {
+        "text": "1と4はBをアリストテレスとしています。3と5のCにあるアリストテレスはプラトンに学んだ人物です。4と5はAのゼノンも当てはまりません。"
+      }
+    ],
+    "check": "Aがエピクロス、Bがソクラテス、Cがプラトンなので、正解は2です。",
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia of Philosophy「エピクロス」",
+        "url": "https://plato.stanford.edu/entries/epicurus/"
+      },
+      {
+        "label": "同「ソクラテス」",
+        "url": "https://plato.stanford.edu/entries/socrates/"
+      },
+      {
+        "label": "同「プラトン」",
+        "url": "https://plato.stanford.edu/entries/plato/"
+      },
+      {
+        "label": "同「ストア派」",
+        "url": "https://plato.stanford.edu/entries/stoicism/"
+      }
+    ]
   }
 }
