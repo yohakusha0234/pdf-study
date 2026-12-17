@@ -6425,5 +6425,49 @@
         "url": "https://www.britannica.com/place/Latin-America/The-independence-of-Latin-America"
       }
     ]
+  },
+  "general-2024-27": {
+    "answer": 5,
+    "idea": "どの国・地域で、誰が何年に何をしたかを順に確認します。",
+    "steps": [
+      {
+        "text": "1947年、国連総会はパレスチナにユダヤ人国家とアラブ人国家を設ける分割案を採択しました。エルサレムには国際管理を予定していました。翌1948年にイスラエルが独立を宣言し、周辺アラブ諸国との戦争が始まりました。その後も戦争が繰り返され、パレスチナ問題は続きました。"
+      },
+      {
+        "text": "1の中華人民共和国の成立を1949年に宣言したのは毛沢東です。台湾へ移った国民党を率いたのは蒋介石です。"
+      },
+      {
+        "text": "2では終戦後の占領主体と指導者が入れ替わっています。北部はソ連、南部は米国が占領しました。1948年に南に李承晩を大統領とする大韓民国、北に金日成を首相とする朝鮮民主主義人民共和国が成立しました。"
+      },
+      {
+        "text": "3のベトナムはフランス領インドシナの一部でした。1945年にホー＝チ＝ミンが独立を宣言し、その後フランスとの間で第一次インドシナ戦争が起きました。"
+      },
+      {
+        "text": "4のインドとパキスタンは、1947年にイギリスの支配から分離独立しました。ガンディーは分割に反対し、スカルノはインドネシア独立の指導者です。"
+      }
+    ],
+    "check": "1947年の国連総会の分割決議と、その後の中東戦争を述べた5が妥当です。",
+    "sources": [
+      {
+        "label": "米国国務省歴史局「イスラエルの成立」",
+        "url": "https://history.state.gov/milestones/1945-1952/creation-israel"
+      },
+      {
+        "label": "米国国務省歴史局「中国革命」",
+        "url": "https://history.state.gov/milestones/1945-1952/chinese-rev"
+      },
+      {
+        "label": "Britannica「朝鮮戦争」",
+        "url": "https://www.britannica.com/event/Korean-War"
+      },
+      {
+        "label": "Britannica「第一次インドシナ戦争」",
+        "url": "https://www.britannica.com/event/First-Indochina-War"
+      },
+      {
+        "label": "Britannica「インド分割」",
+        "url": "https://www.britannica.com/event/Partition-of-India"
+      }
+    ]
   }
 }
