@@ -6897,5 +6897,49 @@
         "url": "https://www.stats.govt.nz/topics/imports-and-exports/"
       }
     ]
+  },
+  "guard-2025-34": {
+    "answer": 2,
+    "idea": "条約の対象を確認し、EEZで沿岸国が持つ権利と他国の航行の自由を区別します。",
+    "steps": [
+      {
+        "text": "国連海洋法条約56条は、排他的経済水域（EEZ）で天然資源を探査・開発するなどの主権的権利を沿岸国に認めます。57条では、EEZを領海の幅を測る基線から200海里を超えて設定できないと定めています。"
+      },
+      {
+        "text": "58条によれば、EEZでは他国にも航行の自由があります。資源を利用する権利と、船が通る自由を区別すると2が妥当です。"
+      },
+      {
+        "text": "1の気候変動枠組条約は、温室効果ガスの大気中の濃度を安定化させることを目指す条約です。酸性雨を対象とする条約ではありません。"
+      },
+      {
+        "text": "3の難民条約が定義する難民は、迫害のおそれなどのため国籍国の外にいる人です。国境を越えずに避難している人は国内避難民です。"
+      },
+      {
+        "text": "4の核兵器禁止条約は、締約国に核兵器の保有などを禁じます。特定国に保有を認める仕組みではなく、日本も締約国ではありません。5のマーストリヒト条約は欧州連合（EU）の設立に関する条約です。NATOは北大西洋条約に基づく別の組織です。"
+      }
+    ],
+    "check": "EEZの上限、沿岸国の資源に関する権利、航行の自由を正しく述べる2です。",
+    "sources": [
+      {
+        "label": "国連海洋法条約 第5部",
+        "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/part5.htm"
+      },
+      {
+        "label": "気候変動枠組条約",
+        "url": "https://unfccc.int/resource/docs/convkp/conveng.pdf"
+      },
+      {
+        "label": "UNHCR「難民条約」",
+        "url": "https://www.unhcr.org/about-unhcr/who-we-are/1951-refugee-convention"
+      },
+      {
+        "label": "国連軍縮部「核兵器禁止条約」",
+        "url": "https://disarmament.unoda.org/en/our-work/weapons-mass-destruction/nuclear-weapons/treaty-prohibition-nuclear-weapons"
+      },
+      {
+        "label": "EUR-Lex「欧州連合条約」",
+        "url": "https://eur-lex.europa.eu/eli/treaty/teu/sign/eng"
+      }
+    ]
   }
 }
