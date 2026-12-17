@@ -6760,5 +6760,53 @@
         "url": "https://www.archives.gov/founding-docs/constitution"
       }
     ]
+  },
+  "guard-2025-27": {
+    "answer": 1,
+    "idea": "出来事の時代と作品の作者を一つずつ確かめます。",
+    "steps": [
+      {
+        "text": "明治初期には欧米の制度や生活様式が取り入れられ、文明開化と呼ばれました。1873年から太陽暦が使われ、東京の銀座には煉瓦造りの街並みがつくられました。これを述べた1が妥当です。"
+      },
+      {
+        "text": "2の『こころ』は夏目漱石、『舞姫』は森鷗外の作品です。設問にある作者の組み合わせは一致しません。"
+      },
+      {
+        "text": "3のラジオ放送は大正期の1925年に始まり、日本放送協会は1926年に発足しました。テレビの本放送は昭和期の1953年に始まりました。"
+      },
+      {
+        "text": "4の『みだれ髪』は与謝野晶子の歌集で、『たけくらべ』は樋口一葉の小説です。いずれも明治期に発表された作品です。"
+      },
+      {
+        "text": "5の廃仏毀釈は、明治初期の神仏分離を背景に起きた動きです。日中戦争の開始後に柳田国男や岡倉天心が提唱したとする説明は年代が合いません。"
+      }
+    ],
+    "check": "文明開化、太陽暦、煉瓦造りの建築を挙げた選択肢1です。",
+    "sources": [
+      {
+        "label": "国立国会図書館「日本の暦 年表」",
+        "url": "https://www.ndl.go.jp/koyomi/chapter1/s3.html"
+      },
+      {
+        "label": "国立国会図書館「銀座」",
+        "url": "https://www.ndl.go.jp/landmarks/sights/ginza/"
+      },
+      {
+        "label": "青空文庫「こころ」",
+        "url": "https://www.aozora.gr.jp/cards/000148/card773.html"
+      },
+      {
+        "label": "青空文庫「舞姫」",
+        "url": "https://www.aozora.gr.jp/cards/000129/card2078.html"
+      },
+      {
+        "label": "青空文庫「たけくらべ」",
+        "url": "https://www.aozora.gr.jp/cards/000064/card389.html"
+      },
+      {
+        "label": "NHKクロニクル",
+        "url": "https://www.nhk.or.jp/archives/chronicle/"
+      }
+    ]
   }
 }
