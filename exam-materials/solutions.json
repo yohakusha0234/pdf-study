@@ -6853,5 +6853,49 @@
         "url": "https://www.nps.gov/subjects/caves/karst-landscapes.htm"
       }
     ]
+  },
+  "guard-2025-29": {
+    "answer": 5,
+    "idea": "地名・組織名・輸出品が、どの国の特徴かを分けて考えます。",
+    "steps": [
+      {
+        "text": "オーストラリアでは小麦の栽培や牛・羊の飼育が行われています。牛肉は日本にも輸出されているため、選択肢5が妥当です。"
+      },
+      {
+        "text": "1のグレートバリアリーフは、北東部のクイーンズランド州沖に広がります。大陸の中央部には乾燥した地域が広がります。"
+      },
+      {
+        "text": "2のOPECは石油輸出国機構です。オセアニアの貿易自由化を目的とする組織ではなく、オーストラリアも日本も加盟国ではありません。"
+      },
+      {
+        "text": "3のアパルトヘイトは南アフリカで行われた人種隔離政策です。マオリはニュージーランドの先住民です。"
+      },
+      {
+        "text": "4のニュージーランドでは乳製品や食肉が主要な輸出品です。重化学工業製品が農産品を上回るという説明は、同国の輸出の特徴に合いません。"
+      }
+    ],
+    "check": "オーストラリアの小麦・牧畜・牛肉輸出を正しく説明している5です。",
+    "sources": [
+      {
+        "label": "Britannica「オーストラリアの農業」",
+        "url": "https://www.britannica.com/place/Australia/Agriculture"
+      },
+      {
+        "label": "豪州食肉畜産業協会「日本市場」",
+        "url": "https://www.mla.com.au/prices-markets/overseas-markets/japan/"
+      },
+      {
+        "label": "UNESCO「グレートバリアリーフ」",
+        "url": "https://whc.unesco.org/en/list/154/"
+      },
+      {
+        "label": "OPECの加盟国",
+        "url": "https://www.opec.org/member-countries.html"
+      },
+      {
+        "label": "ニュージーランド統計局「輸出入」",
+        "url": "https://www.stats.govt.nz/topics/imports-and-exports/"
+      }
+    ]
   }
 }
