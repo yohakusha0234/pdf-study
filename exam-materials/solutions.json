@@ -6808,5 +6808,50 @@
         "url": "https://www.nhk.or.jp/archives/chronicle/"
       }
     ]
+  },
+  "guard-2025-28": {
+    "answer": 4,
+    "idea": "川がどこで流れを弱め、どんな堆積物を残すかを比べます。",
+    "steps": [
+      {
+        "text": "扇状地は、川が山地から平地に出るところでできます。傾斜がゆるくなって流れが弱まり、運ばれてきた礫や砂がたまります。水の流れが出口から広がるため、堆積物も扇形に広がります。"
+      },
+      {
+        "text": "三角州は、川が海や湖に入るところでできます。流れが弱まって細かい砂や泥などが河口にたまります。山地の出口と河口を正しく区別しているのが4です。"
+      },
+      {
+        "text": "1のプレートは厚さが場所により異なり、主要なものだけでも5枚より多くあります。2でプレートが近づくのは「狭まる境界」です。海洋プレートが沈み込む場所には海溝ができることがあります。"
+      },
+      {
+        "text": "3のフィヨルドは、氷河に削られた谷に海水が入ってできる入り江です。川が削ったV字谷ではありません。5のU字谷やカールも氷河による侵食地形です。石灰岩が雨水や地下水に溶かされてできるのはカルスト地形です。"
+      }
+    ],
+    "check": "山地の出口の扇状地と、河口の三角州を正しく説明する4です。",
+    "sources": [
+      {
+        "label": "扇状地",
+        "url": "https://www.britannica.com/science/alluvial-fan"
+      },
+      {
+        "label": "三角州",
+        "url": "https://www.britannica.com/science/delta-river-system-component"
+      },
+      {
+        "label": "プレートテクトニクス",
+        "url": "https://www.britannica.com/science/plate-tectonics"
+      },
+      {
+        "label": "フィヨルド",
+        "url": "https://www.britannica.com/science/fjord"
+      },
+      {
+        "label": "カール",
+        "url": "https://www.britannica.com/science/cirque"
+      },
+      {
+        "label": "米国国立公園局「カルスト地形」",
+        "url": "https://www.nps.gov/subjects/caves/karst-landscapes.htm"
+      }
+    ]
   }
 }
