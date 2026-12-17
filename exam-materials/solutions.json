@@ -6712,5 +6712,53 @@
         "url": "https://science.nasa.gov/solar-system/facts/"
       }
     ]
+  },
+  "guard-2025-26": {
+    "answer": 3,
+    "idea": "独立戦争を中心に、前の戦争、独立宣言、条約、憲法の順序を整理します。",
+    "steps": [
+      {
+        "text": "ワシントンが大陸軍の総司令官を務め、フランスは1778年にアメリカ側と同盟を結びました。1781年のヨークタウンでは米仏の陸軍とフランス艦隊が協力し、イギリス軍を降伏させました。このため3が妥当です。"
+      },
+      {
+        "text": "1のフレンチ＝インディアン戦争に勝ったのはイギリスです。1763年のパリ条約でフランスはカナダをイギリスに譲り、フロリダをイギリスに譲ったのはスペインです。"
+      },
+      {
+        "text": "2のボストン茶会事件は茶に関する政策への抗議です。植民地住民は船の茶を海に投げ捨て、イギリスは懲罰的な措置をとりました。禁酒法による撤回という説明は誤りです。"
+      },
+      {
+        "text": "4の独立宣言は、ジェファソンが主に起草し、北米植民地の代表からなる大陸会議が1776年に採択しました。イギリスが独立を正式に認めたのは1783年のパリ条約です。"
+      },
+      {
+        "text": "5のアメリカ合衆国憲法は1787年に起草され、初代大統領は1789年に就任したワシントンです。リンカンの就任は1861年です。"
+      }
+    ],
+    "check": "ワシントンの指揮とフランスなどの支援を述べた選択肢3です。",
+    "sources": [
+      {
+        "label": "米国国務省歴史局「フランスとの同盟」",
+        "url": "https://history.state.gov/milestones/1776-1783/french-alliance"
+      },
+      {
+        "label": "米国国務省歴史局「1763年のパリ条約」",
+        "url": "https://history.state.gov/milestones/1750-1775/treaty-of-paris"
+      },
+      {
+        "label": "Britannica「ボストン茶会事件」",
+        "url": "https://www.britannica.com/event/Boston-Tea-Party"
+      },
+      {
+        "label": "米国国立公文書館「独立宣言」",
+        "url": "https://www.archives.gov/founding-docs/declaration"
+      },
+      {
+        "label": "米国国立公文書館「1783年のパリ条約」",
+        "url": "https://www.archives.gov/milestone-documents/treaty-of-paris"
+      },
+      {
+        "label": "米国国立公文書館「憲法」",
+        "url": "https://www.archives.gov/founding-docs/constitution"
+      }
+    ]
   }
 }
