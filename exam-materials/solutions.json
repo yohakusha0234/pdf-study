@@ -6632,5 +6632,85 @@
         "url": "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions"
       }
     ]
+  },
+  "guard-2025-24": {
+    "answer": 3,
+    "idea": "抗体がはたらく体液性免疫を中心に、細胞の役割と予防接種の仕組みを区別します。",
+    "steps": [
+      {
+        "text": "獲得免疫のうち、体液性免疫で中心になるのが抗体です。B細胞が分化した形質細胞が分泌し、抗体は免疫グロブリンという種類のタンパク質です。鍵と鍵穴が合うように、特定の抗原の一部を認識して結合します。これが抗原抗体反応です。"
+      },
+      {
+        "text": "1では、白血球のもとになる細胞がつくられる主な場所は骨髄です。T細胞は胸腺で成熟します。甲状腺やすい臓と取り違えないようにします。"
+      },
+      {
+        "text": "2の自然免疫で病原体を取り込むのは、主に好中球やマクロファージです。血小板は止血に関わり、ヘルパーT細胞は他の免疫細胞の働きを調節します。"
+      },
+      {
+        "text": "4の自己成分に対する免疫反応は自己免疫です。関節リウマチは自己免疫疾患で、花粉症は花粉に対するアレルギーです。"
+      },
+      {
+        "text": "5で述べる弱毒化した病原体や無毒化した毒素などの接種は、ワクチンで自分の免疫をあらかじめ準備する方法です。血清療法では、すでに作られた抗体を投与します。"
+      }
+    ],
+    "check": "抗体と抗原の特異的な結合を説明する3が妥当です。",
+    "sources": [
+      {
+        "label": "OpenStax「自然免疫」",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response"
+      },
+      {
+        "label": "OpenStax「B細胞と抗体」",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies"
+      },
+      {
+        "label": "OpenStax「免疫反応に関わる疾患」",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-6-diseases-associated-with-depressed-or-overactive-immune-responses"
+      }
+    ]
+  },
+  "guard-2025-25": {
+    "answer": 2,
+    "idea": "太陽に近い岩石惑星4個と、その外側の巨大惑星4個を先に思い浮かべます。",
+    "steps": [
+      {
+        "text": "太陽から近い順に、水星、金星、地球、火星です。この4個は岩石質の地球型惑星です。水星は太陽に最も近く、8惑星の中で半径・質量がともに最小です。"
+      },
+      {
+        "text": "1の海王星は外側を回る巨大惑星で、より細かく分類すると天王星とともに氷巨大惑星です。火星は内側を回る地球型惑星です。"
+      },
+      {
+        "text": "3の金星は地球に近い大きさで、厚い大気の主成分は二酸化炭素です。強い温室効果で表面は約465℃に達します。"
+      },
+      {
+        "text": "4の火星の半径は地球のおよそ半分、質量はおよそ10分の1です。過去の河川や湖の痕跡はありますが、生命の存在は確認されていません。"
+      },
+      {
+        "text": "5の木星は太陽系で最大の惑星で、主に水素とヘリウムからなる巨大ガス惑星です。岩石でできた固体表面にクレーターが広がるという説明は当てはまりません。"
+      }
+    ],
+    "check": "水星の分類・大きさ・軌道を正しく示す選択肢2です。",
+    "sources": [
+      {
+        "label": "NASA「水星」",
+        "url": "https://science.nasa.gov/mercury/facts/"
+      },
+      {
+        "label": "NASA「金星」",
+        "url": "https://science.nasa.gov/venus/facts/"
+      },
+      {
+        "label": "NASA「火星」",
+        "url": "https://science.nasa.gov/mars/facts/"
+      },
+      {
+        "label": "NASA「木星」",
+        "url": "https://science.nasa.gov/jupiter/facts/"
+      },
+      {
+        "label": "NASA「太陽系」",
+        "url": "https://science.nasa.gov/solar-system/facts/"
+      }
+    ]
   }
 }
