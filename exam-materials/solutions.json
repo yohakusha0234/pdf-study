@@ -7043,5 +7043,75 @@
         "url": "https://www.eia.gov/energyexplained/natural-gas/liquefied-natural-gas.php"
       }
     ]
+  },
+  "correction-2025-24": {
+    "answer": 1,
+    "idea": "血液が心臓のどの部屋から出て、どこへ戻るかを追います。",
+    "steps": [
+      {
+        "text": "体循環では、左心室から大動脈を通って全身に血液が送られます。毛細血管で組織に酸素を渡し、二酸化炭素を受け取った血液は、大静脈を通って右心房に戻ります。この道筋を述べた1が妥当です。"
+      },
+      {
+        "text": "2では液体成分が血しょうで、赤血球などが有形成分です。赤血球が赤いのは、酸素を運ぶヘモグロビンを含むためです。リパーゼは脂肪を分解する酵素です。"
+      },
+      {
+        "text": "3の肺では多数の肺胞でガス交換が起きます。柔毛があるのは小腸です。また吸気では横隔膜が下がり、肋骨が持ち上がって胸腔が広がります。"
+      },
+      {
+        "text": "4のタンパク質の消化は主に胃や小腸で進み、グリコーゲンは主に肝臓や骨格筋に貯蔵されます。5では、肝臓がアンモニアを尿素に変え、腎臓が血液をろ過して尿をつくります。設問では変換の向きと臓器の役割が合いません。"
+      }
+    ],
+    "check": "左心室から全身を通って右心房に戻る体循環を正しく述べた1です。",
+    "sources": [
+      {
+        "label": "OpenStax「心臓の構造と血液の流れ」",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+      },
+      {
+        "label": "OpenStax「赤血球」",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes"
+      },
+      {
+        "label": "OpenStax「呼吸運動」",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+      },
+      {
+        "label": "OpenStax「タンパク質の代謝」",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-4-protein-metabolism"
+      },
+      {
+        "label": "OpenStax「尿の形成」",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+      }
+    ]
+  },
+  "correction-2025-25": {
+    "answer": 3,
+    "idea": "海流の向きを決める地球の回転と、海面水温の変化を別々に考えます。",
+    "steps": [
+      {
+        "text": "Aは自転です。自転している地球上から見ると、海水などの動きが北半球では進行方向の右、南半球では左に曲げられるように見えます。この効果と海上の風などが海流を形づくります。"
+      },
+      {
+        "text": "北太平洋の亜熱帯循環では、低緯度の貿易風が西向き、高緯度の偏西風が東向きの流れをつくることに関わります。西側では黒潮が北上し、北側では東へ、東側では南へ、低緯度側では西へ戻るので、全体は時計回りです。Bは時計回りです。"
+      },
+      {
+        "text": "Cはエルニーニョです。赤道付近の太平洋中部から東部で海面水温が平年より高い状態が続く現象です。これが低くなる側の現象がラニーニャです。"
+      },
+      {
+        "text": "1と2はAを公転としています。2と5はBが逆向きです。1・4・5は海面水温が高くなる現象をラニーニャとしているため、Cが合いません。"
+      }
+    ],
+    "check": "自転、時計回り、エルニーニョに当てはまる3です。",
+    "sources": [
+      {
+        "label": "NOAA「海洋の環流」",
+        "url": "https://oceanservice.noaa.gov/facts/gyre.html"
+      },
+      {
+        "label": "気象庁「エルニーニョ／ラニーニャ現象とは」",
+        "url": "https://www.data.jma.go.jp/cpd/data/elnino/learning/faq/whatiselnino.html"
+      }
+    ]
   }
 }
