@@ -7149,5 +7149,53 @@
         "url": "https://www.britannica.com/event/Treaty-of-Shimonoseki"
       }
     ]
+  },
+  "correction-2025-27": {
+    "answer": 5,
+    "idea": "各事件で、どの国や組織がどのような行動をとったかを整理します。",
+    "steps": [
+      {
+        "text": "2001年の米国同時多発テロを受け、米国は実行組織アルカイダをかくまうタリバン政権下のアフガニスタンで軍事行動を始めました。2003年には、イラクによる大量破壊兵器保有の疑いなどを理由に、米国や英国がイラクへ侵攻しました。選択肢5は開戦の経緯を述べています。"
+      },
+      {
+        "text": "1で1990年にクウェートへ侵攻したのはイラクです。国連安保理の決議を受けて、米国を中心とする多国籍軍が戦いました。"
+      },
+      {
+        "text": "2では、1991年のクーデター未遂後、旧ソ連の一部の共和国が独立国家共同体（CIS）を設けました。冷戦期の軍事同盟であるワルシャワ条約機構は1955年に成立し、1991年に解体されました。"
+      },
+      {
+        "text": "3のチェコスロヴァキアは1993年にチェコとスロヴァキアの二国に平和的に分かれました。選択肢は旧ユーゴスラヴィアで起きた紛争と混同しています。"
+      },
+      {
+        "text": "4の暫定自治への合意は、ノルウェーが仲介したオスロ合意です。交渉したのはイスラエルとパレスチナ解放機構（PLO）です。"
+      }
+    ],
+    "check": "2001年のアフガニスタンでの軍事行動と、2003年のイラク侵攻の経緯を述べた5です。",
+    "sources": [
+      {
+        "label": "米国国務省歴史局「湾岸戦争」",
+        "url": "https://history.state.gov/milestones/1989-1992/gulf-war"
+      },
+      {
+        "label": "米国国務省歴史局「ソ連の解体」",
+        "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union"
+      },
+      {
+        "label": "米国国務省歴史局「オスロ合意」",
+        "url": "https://history.state.gov/milestones/1993-2000/oslo"
+      },
+      {
+        "label": "Britannica「ビロード離婚」",
+        "url": "https://www.britannica.com/event/Velvet-Divorce"
+      },
+      {
+        "label": "Britannica「アフガニスタン戦争」",
+        "url": "https://www.britannica.com/event/Afghanistan-War"
+      },
+      {
+        "label": "Britannica「イラク戦争」",
+        "url": "https://www.britannica.com/event/Iraq-War"
+      }
+    ]
   }
 }
