@@ -7539,5 +7539,50 @@
         "url": "https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles"
       }
     ]
+  },
+  "general-2023-25": {
+    "answer": 5,
+    "idea": "海面付近が暖まる仕組みと、風や波による混ざり方を考えます。",
+    "steps": [
+      {
+        "text": "海面付近は太陽のエネルギーで暖められます。風や波が上のほうの海水をかき混ぜると、その範囲では深さによる水温の差が小さくなります。これが表層混合層です。一般に、その下の深い海水より水温が高くなります。"
+      },
+      {
+        "text": "1の大気の層は、地表から対流圏、成層圏、中間圏、熱圏の順です。オーロラは主に熱圏の高さで見られます。2の乾燥した大気は窒素約78％、酸素約21％が主成分です。二酸化炭素は温室効果ガスですが、窒素は主要な温室効果ガスに含まれません。"
+      },
+      {
+        "text": "3のフェーン現象は、山を越えた風が風下に吹き下り、その地域が暖かく乾く現象です。赤道付近の太平洋の中部から東部で海面水温が平年より低くなる現象はラニーニャです。"
+      },
+      {
+        "text": "4では、海洋に存在する水は地球上の水の約97％を占めます。約60％という記述と一致しません。"
+      }
+    ],
+    "check": "表層混合層の成因と水温を正しく述べた選択肢5です。",
+    "sources": [
+      {
+        "label": "NOAA「水温躍層」",
+        "url": "https://oceanservice.noaa.gov/facts/thermocline.html"
+      },
+      {
+        "label": "NOAA「海の水」",
+        "url": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+      },
+      {
+        "label": "UCAR「大気の層」",
+        "url": "https://scied.ucar.edu/learning-zone/atmosphere/layers-earths-atmosphere"
+      },
+      {
+        "label": "UCAR「空気の組成」",
+        "url": "https://scied.ucar.edu/learning-zone/air-quality/whats-in-the-air"
+      },
+      {
+        "label": "英国気象庁「フェーン現象」",
+        "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/wind/foehn-effect"
+      },
+      {
+        "label": "気象庁「エルニーニョ／ラニーニャ現象とは」",
+        "url": "https://www.data.jma.go.jp/cpd/data/elnino/learning/faq/whatiselnino.html"
+      }
+    ]
   }
 }
