@@ -7584,5 +7584,38 @@
         "url": "https://www.data.jma.go.jp/cpd/data/elnino/learning/faq/whatiselnino.html"
       }
     ]
+  },
+  "general-2023-26": {
+    "answer": 4,
+    "idea": "第一次世界大戦後と第二次世界大戦後の出来事を、年代とともに区別します。",
+    "steps": [
+      {
+        "text": "ドイツは1945年に無条件降伏し、米・英・仏・ソの4か国が分割占領しました。ベルリンも4か国の占領地区に分かれました。"
+      },
+      {
+        "text": "1948年、米英仏側が占領地区で通貨改革を進めると、ソ連は西ベルリンへの陸路などを封鎖しました。米英などは空輸で物資を届けました。これがベルリン封鎖で、東西の緊張を高めました。"
+      },
+      {
+        "text": "1のヴェルサイユ条約と3のムッソリーニの台頭は、第一次世界大戦後の出来事です。ヴェルサイユ条約ではドイツに軍備の制限や海外植民地の放棄も求められました。"
+      },
+      {
+        "text": "2のNATOは1949年、ワルシャワ条約機構は1955年に成立したので、順序が逆です。5の欧州統合は段階を経て進み、ユーロの導入は1999年、紙幣と硬貨の流通開始は2002年です。"
+      }
+    ],
+    "check": "ドイツの分割占領とベルリン封鎖を正しく述べた4です。",
+    "sources": [
+      {
+        "label": "米国国務省歴史局「ベルリン空輸」",
+        "url": "https://history.state.gov/milestones/1945-1952/berlin-airlift"
+      },
+      {
+        "label": "米国国務省歴史局「NATOの成立」",
+        "url": "https://history.state.gov/milestones/1945-1952/nato"
+      },
+      {
+        "label": "欧州連合「ユーロの歴史」",
+        "url": "https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en"
+      }
+    ]
   }
 }
