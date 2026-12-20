@@ -7222,5 +7222,53 @@
         "url": "https://www.britannica.com/science/Koppen-climate-classification"
       }
     ]
+  },
+  "correction-2025-28": {
+    "answer": 4,
+    "idea": "主要な輸出品と、その品目に経済がどの程度依存しているかに注目します。",
+    "steps": [
+      {
+        "text": "エチオピアのコーヒー豆やナイジェリアの原油は、各国の主要な輸出品です。輸出や経済が特定の一次産品に大きく依存する状態をモノカルチャー経済といいます。農作物だけでなく、原油のような資源への依存も含みます。"
+      },
+      {
+        "text": "1の「アフリカの年」は、多くの国が独立した1960年です。アフリカの広い範囲を植民地とした国には、イギリスやフランスなどがありました。"
+      },
+      {
+        "text": "2では国と出来事が入れ替わっています。マンデラが1994年に大統領に就任した国は南アフリカ共和国です。"
+      },
+      {
+        "text": "3では宗教の分布が合いません。北アフリカではイスラームが広く信仰され、赤道以南ではキリスト教を信仰する人が多い地域があります。"
+      },
+      {
+        "text": "5のナイル川は北へ流れて地中海に注ぎます。キリマンジャロはアフリカ最高峰で、東アフリカのタンザニアにある火山です。"
+      }
+    ],
+    "check": "特定の一次産品への依存をモノカルチャー経済と説明した4です。",
+    "sources": [
+      {
+        "label": "Britannica「エチオピアの経済」",
+        "url": "https://www.britannica.com/place/Ethiopia/Economy"
+      },
+      {
+        "label": "Britannica「ナイジェリアの経済」",
+        "url": "https://www.britannica.com/place/Nigeria/Economy"
+      },
+      {
+        "label": "Britannica「アフリカの宗教」",
+        "url": "https://www.britannica.com/place/Africa/Religion"
+      },
+      {
+        "label": "ネルソン・マンデラ財団「略歴」",
+        "url": "https://www.nelsonmandela.org/content/page/biography"
+      },
+      {
+        "label": "Britannica「ナイル川」",
+        "url": "https://www.britannica.com/place/Nile-River"
+      },
+      {
+        "label": "Britannica「キリマンジャロ」",
+        "url": "https://www.britannica.com/place/Kilimanjaro"
+      }
+    ]
   }
 }
