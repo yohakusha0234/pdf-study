@@ -7617,5 +7617,34 @@
         "url": "https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en"
       }
     ]
+  },
+  "general-2023-27": {
+    "answer": 2,
+    "idea": "明の建国と永楽帝の時代、滅亡を区別します。",
+    "steps": [
+      {
+        "text": "永楽帝は鄭和に大艦隊を率いさせ、東南アジアを経てインド洋方面に派遣しました。各地との外交を進め、使節が明の皇帝に貢ぎ物を届ける朝貢関係を広げようとしたので、2が妥当です。"
+      },
+      {
+        "text": "1の黄巣の乱は唐末の反乱です。元末には紅巾の乱が起こり、朱元璋は南京で明を建てました。"
+      },
+      {
+        "text": "3の北虜南倭とは、北方のモンゴル勢力の侵入と南東沿海部の倭寇の活動を指します。4では銀の流れが逆で、日本などから明へ銀が流入しました。"
+      },
+      {
+        "text": "5で北京を占領したのは李自成の反乱軍です。鄭成功は明の復興を掲げて清に抵抗した人物です。"
+      }
+    ],
+    "check": "永楽帝と鄭和の遠征を述べた2です。",
+    "sources": [
+      {
+        "label": "Britannica「鄭和」",
+        "url": "https://www.britannica.com/biography/Zheng-He"
+      },
+      {
+        "label": "コロンビア大学「明の航海」",
+        "url": "https://afe.easia.columbia.edu/special/china_1000ce_mingvoyages.htm"
+      }
+    ]
   }
 }
