@@ -7506,5 +7506,38 @@
         "url": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"
       }
     ]
+  },
+  "general-2023-24": {
+    "answer": 5,
+    "idea": "生物がどこから来たかと、生態系で何をするかを分けて考えます。",
+    "steps": [
+      {
+        "text": "人間の活動で本来の分布域から移され、移った先で定着した生物がいます。アライグマとウシガエルは、日本の環境省が公表する特定外来生物の例です。"
+      },
+      {
+        "text": "1の植物を食べる動物は消費者です。菌類や多くの細菌は有機物を分解します。2の現存量はある時点で存在する生物体の量です。一定期間に生産された有機物の総量は総生産量です。"
+      },
+      {
+        "text": "3の窒素固定は、根粒菌などが大気中の窒素を生物が使える形に変える過程です。脱窒では、硝酸イオンなどから窒素が大気へ戻ります。"
+      },
+      {
+        "text": "4の光合成で蓄えられるのは有機物の化学エネルギーです。生態系を移動したエネルギーは最終的に熱として環境へ出ていきます。"
+      }
+    ],
+    "check": "日本の外来生物の例を正しく示す5です。",
+    "sources": [
+      {
+        "label": "環境省「特定外来生物等一覧」",
+        "url": "https://www.env.go.jp/nature/intro/2outline/list.html"
+      },
+      {
+        "label": "OpenStax「生態系のエネルギーの流れ」",
+        "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+      },
+      {
+        "label": "OpenStax「物質循環」",
+        "url": "https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles"
+      }
+    ]
   }
 }
