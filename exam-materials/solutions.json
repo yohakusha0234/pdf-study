@@ -8256,5 +8256,57 @@
         "url": "https://www.britannica.com/event/Dreyfus-affair"
       }
     ]
+  },
+  "general-2023-30": {
+    "answer": 4,
+    "idea": "言語の系統を問う記述と、各国の人口や政策を問う記述を分けて判断します。",
+    "steps": [
+      {
+        "text": "4が妥当です。言語を系統で分けると、ポーランド語とチェコ語は西スラブ語群、ウクライナ語は東スラブ語群に入ります。下位のグループは異なりますが、3言語ともスラブ語派です。"
+      },
+      {
+        "text": "1は人口構成の説明が誤りです。インドネシアではジャワ人などが大きな人口集団を構成し、中国系住民が過半数を占めるわけではありません。"
+      },
+      {
+        "text": "2は国勢調査と合いません。インドの2011年国勢調査では、ヒンディー語を母語とする人の割合は約44％です。また、宗教別で最も多いのはヒンドゥー教徒で、仏教徒が最多という順序は誤りです。"
+      },
+      {
+        "text": "3はイランとトルコを含めている点が誤りです。イランではペルシア人が主要な集団で、トルコではトルコ人が多数を占めます。中東にある国がすべてアラブ人多数の国というわけではありません。"
+      },
+      {
+        "text": "5はメキシコの言語の説明が誤りです。広く使われるのはスペイン語で、先住民諸語も使われています。ポルトガル語と英語を指定した国という説明は合いません。"
+      }
+    ],
+    "check": "西スラブと東スラブを含むスラブ語派の例を正しく挙げた4です。",
+    "sources": [
+      {
+        "label": "Cambridge University Press「The Slavic Languages」",
+        "url": "https://assets.cambridge.org/97805212/23157/excerpt/9780521223157_excerpt.htm"
+      },
+      {
+        "label": "Britannica「インドネシアの民族構成」",
+        "url": "https://www.britannica.com/place/Indonesia/Ethnic-groups"
+      },
+      {
+        "label": "インド国勢調査「母語別人口」",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-1625062018.pdf#page=17"
+      },
+      {
+        "label": "インド社会正義・エンパワーメント省「宗教別人口」",
+        "url": "https://socialjustice.gov.in/public/ckeditor/upload/10701719315921.pdf#page=58"
+      },
+      {
+        "label": "Britannica「イランの人口構成」",
+        "url": "https://www.britannica.com/place/Iran/People"
+      },
+      {
+        "label": "Britannica「トルコの人口構成」",
+        "url": "https://www.britannica.com/place/Turkey/People"
+      },
+      {
+        "label": "英国地名常設委員会「メキシコ」",
+        "url": "https://assets.publishing.service.gov.uk/media/68664eb7dd1a7e01559e6d06/Mexico_Toponymic_Factfile.pdf#page=2"
+      }
+    ]
   }
 }
