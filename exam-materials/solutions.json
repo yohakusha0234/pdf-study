@@ -7779,5 +7779,86 @@
         "url": "https://plato.stanford.edu/entries/existentialism/"
       }
     ]
+  },
+  "general-2023-35": {
+    "answer": 5,
+    "idea": "各機関が主に扱う分野を拾います。Aは健康、Bは難民、Cは産油国の政策、Dは貿易と開発です。",
+    "steps": [
+      {
+        "text": "Aは世界保健機関（WHO）です。WHO憲章は、すべての人々が到達可能な最高水準の健康を得ることを目的としています。ILOは労働を扱う機関なので、1と2を除けます。"
+      },
+      {
+        "text": "Bは国連難民高等弁務官事務所（UNHCR）です。緒方貞子は1991年から2000年まで国連難民高等弁務官を務めました。UNICEFは主に子どもの権利と福祉を扱うため、BにUNICEFを置く4は合いません。"
+      },
+      {
+        "text": "Cは石油輸出国機構（OPEC）です。サウジアラビアなど5か国が1960年に設立し、加盟国の石油政策の調整や市場の安定を目指しました。広く経済政策の協力を扱うOECDをCに置く3は合いません。"
+      },
+      {
+        "text": "Dは国連貿易開発会議（UNCTAD）です。1964年に設立され、開発途上国が貿易や投資を発展につなげられるよう取り組んでいます。WTOは1995年に発足し、国際貿易のルールを扱います。"
+      }
+    ],
+    "check": "Aから順にWHO、UNHCR、OPEC、UNCTADとなる5です。",
+    "sources": [
+      {
+        "label": "WHO憲章",
+        "url": "https://www.who.int/about/governance/constitution"
+      },
+      {
+        "label": "UNHCR「緒方貞子」",
+        "url": "https://www.unhcr.org/asia/about-unhcr/who-we-are/high-commissioner/previous-high-commissioners/sadako-ogata"
+      },
+      {
+        "label": "OPEC「沿革」",
+        "url": "https://www.opec.org/brief-history.html"
+      },
+      {
+        "label": "Britannica「国連貿易開発会議」",
+        "url": "https://www.britannica.com/topic/United-Nations-Conference-on-Trade-and-Development"
+      }
+    ]
+  },
+  "general-2023-39": {
+    "answer": 2,
+    "idea": "食料自給率を比べるときは、何を基準に計算した数字かと、対象年をそろえます。",
+    "steps": [
+      {
+        "text": "2が妥当です。カロリーベースの食料自給率は、国内に供給される食料のカロリーのうち、国内生産で賄われた割合です。2022年度の日本は38％で、設問の「約40％」に当たります。同時期の農林水産省の試算では米国とフランスはともに日本を上回ります。"
+      },
+      {
+        "text": "1は誤りです。食料安全保障や飢餓対策を主に扱う機関として国連食糧農業機関（FAO）があります。教育・科学・文化を担うUNESCOによる熱帯雨林の開発を食料危機対策とする説明は合いません。"
+      },
+      {
+        "text": "3は食糧管理制度の時系列が逆です。1995年には食糧管理法が廃止され、主要食糧法に移行しました。1990年代に食糧管理制度を導入したという説明は誤りです。"
+      },
+      {
+        "text": "4は農地を借りられる制度と作物の栽培実績を混同しています。農林水産省によると、国内の遺伝子組換え農作物の商業栽培は観賞用のバラなどに限られており、農地法の改正後に食用・飼料用の生産が急増したとはいえません。"
+      },
+      {
+        "text": "5は交渉時期と関税の説明が誤りです。ウルグアイ・ラウンドは1993年に実質合意しました。日本はミニマム・アクセス（一定の輸入機会の提供）を受け入れ、その後1999年に米を関税化しました。関税を撤廃したわけではありません。"
+      }
+    ],
+    "check": "試験当時の日本の実績38％と、米国・フランスとの比較が一致する2です。",
+    "sources": [
+      {
+        "label": "農林水産省「令和4年度食料自給率」",
+        "url": "https://www.maff.go.jp/j/press/kanbo/anpo/230807.html"
+      },
+      {
+        "label": "農林水産省「食料自給率とは」",
+        "url": "https://www.maff.go.jp/j/zyukyu/zikyu_ritu/011.html"
+      },
+      {
+        "label": "国連食糧農業機関「FAOについて」",
+        "url": "https://www.fao.org/about/about-fao/en/"
+      },
+      {
+        "label": "農林水産省「遺伝子組換え農作物に関するQ&A」",
+        "url": "https://www.maff.go.jp/j/syouan/nouan/carta/kiso_joho/qanda.html"
+      },
+      {
+        "label": "農林水産省「WTO農業交渉の状況」",
+        "url": "https://www.maff.go.jp/j/study/other/keiei/kondan_kai/noukyou/pdf/data2_150421.pdf#page=15"
+      }
+    ]
   }
 }
