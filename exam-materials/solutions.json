@@ -8111,5 +8111,98 @@
         "url": "https://www.ndl.go.jp/modern/utility/chronology.html"
       }
     ]
+  },
+  "guard-2024-28": {
+    "answer": 4,
+    "idea": "地図の矢印の先を確認し、季節風・黒土・プラチナという手掛かりをそれぞれ一つの国に結びつけます。",
+    "steps": [
+      {
+        "text": "Aはインドです。南アジアでインド洋に突き出した半島を探すとウです。夏のモンスーンは海から水分を運ぶため、雨の時期が農業に大きく影響します。インドでは稲や小麦に加え、綿花や茶も栽培されます。"
+      },
+      {
+        "text": "Bはウクライナです。黒海の北側を指すアに当たります。チェルノーゼムは有機物を多く含む肥沃な黒土です。ウクライナでは小麦、てんさい、ひまわりなどが栽培されています。"
+      },
+      {
+        "text": "Cは南アフリカ共和国です。アフリカ大陸南端のイに当たります。プラチナの産出で知られ、南西部のケープ地方では冬に雨が多く夏に乾く地中海性気候を生かして、ワイン用のぶどうが栽培されています。"
+      },
+      {
+        "text": "Aがウなので1・2・3を除外できます。5ではBをイ、Cをエに置いていますが、Bは黒海の北側、Cはアフリカ大陸南端です。"
+      }
+    ],
+    "check": "A・B・Cの順にウ・ア・イになる4です。",
+    "sources": [
+      {
+        "label": "Britannica「インドの気候」",
+        "url": "https://www.britannica.com/place/India/Climate"
+      },
+      {
+        "label": "Britannica「インドの農業」",
+        "url": "https://www.britannica.com/place/India/Agriculture"
+      },
+      {
+        "label": "Britannica「ウクライナの農業」",
+        "url": "https://www.britannica.com/place/Ukraine/Agriculture"
+      },
+      {
+        "label": "Britannica「南アフリカの資源」",
+        "url": "https://www.britannica.com/place/South-Africa/Resources-and-power"
+      },
+      {
+        "label": "Britannica「南アフリカの農業」",
+        "url": "https://www.britannica.com/place/South-Africa/Agriculture-forestry-and-fishing"
+      }
+    ]
+  },
+  "guard-2024-29": {
+    "answer": 4,
+    "idea": "川・政策・産品・宗教と、それぞれに対応する国の組み合わせを確かめます。",
+    "steps": [
+      {
+        "text": "4が妥当です。ベトナムは1986年からドイモイ（刷新）を進め、市場の仕組みを取り入れて経済を対外的に開きました。輸出向けの農業も発展し、コーヒー豆は主要な輸出品の一つです。"
+      },
+      {
+        "text": "1のユーフラテス川は西アジアの川です。タイの中央平原を流れ、水田地帯を形成するのはチャオプラヤ川です。"
+      },
+      {
+        "text": "2は民族構成が違います。マレーシアにはマレー系のほか、中国系、インド系などの住民がいます。トルコ系の住民が多いという説明は合いません。"
+      },
+      {
+        "text": "3のルックイースト政策はマレーシアが始めた政策です。日本などの経験から学ぶため、留学生や研修員の派遣などが行われました。"
+      },
+      {
+        "text": "5では両国の主な宗教の組み合わせが逆です。インドネシアではイスラム教徒が多数を占め、フィリピンではカトリック教徒が多数を占めます。"
+      }
+    ],
+    "check": "ドイモイとコーヒー豆の輸出をベトナムに結びつけた4です。",
+    "sources": [
+      {
+        "label": "Britannica「ベトナムの経済」",
+        "url": "https://www.britannica.com/place/Vietnam/Economy"
+      },
+      {
+        "label": "ベトナム通信社「ベトナムのコーヒー産業」",
+        "url": "https://vietnam.vnanet.vn/english/english/english/english/tin-van/vietnam-cements-status-as-worlds-no2-coffee-producer-robusta-powerhouse-445772.html"
+      },
+      {
+        "label": "Britannica「タイの河川」",
+        "url": "https://www.britannica.com/place/Thailand/Drainage"
+      },
+      {
+        "label": "Britannica「マレーシアの民族」",
+        "url": "https://www.britannica.com/place/Malaysia/People"
+      },
+      {
+        "label": "在マレーシア日本国大使館「ルックイースト政策」",
+        "url": "https://www.my.emb-japan.go.jp/English/JIS/education/LEP.htm"
+      },
+      {
+        "label": "Britannica「インドネシアの宗教」",
+        "url": "https://www.britannica.com/place/Indonesia/Religions"
+      },
+      {
+        "label": "Britannica「フィリピンの宗教」",
+        "url": "https://www.britannica.com/place/Philippines/Religion"
+      }
+    ]
   }
 }
