@@ -8204,5 +8204,57 @@
         "url": "https://www.britannica.com/place/Philippines/Religion"
       }
     ]
+  },
+  "guard-2024-27": {
+    "answer": 5,
+    "idea": "国名と事件名を一緒に確認し、第一次世界大戦までの流れを時系列で整理します。",
+    "steps": [
+      {
+        "text": "5が妥当です。ドイツ・オーストリア＝ハンガリー・イタリアが三国同盟を結び、英国・フランス・ロシアの間には三国協商が成立しました。1914年、サラエヴォでオーストリア＝ハンガリーの皇位継承者が暗殺され、その後の外交危機を経て第一次世界大戦が始まりました。"
+      },
+      {
+        "text": "1は事件を取り違えています。アフリカで植民地をめぐって英国とフランスが対立したのはファショダ事件です。ドレフュス事件はフランス軍の将校に対する冤罪をめぐる事件です。"
+      },
+      {
+        "text": "2も時期と国名が違います。盧溝橋事件は1937年に日中戦争が拡大するきっかけとなりました。日清戦争後に遼東半島の返還を日本に求めた三国干渉は、ロシア・ドイツ・フランスによるものです。"
+      },
+      {
+        "text": "3は政策を唱えた国と改革の担い手が違います。清をめぐる門戸開放・領土保全を唱えたのは米国です。清の変法運動では康有為らが改革を進めようとし、西太后らの保守派がこれを抑えました。"
+      },
+      {
+        "text": "4は出来事の時系列が違います。ポーツマス条約は1905年に日露戦争を終結させました。社会主義政権の成立につながったのは1917年のロシア革命で、ゴルバチョフが活動したのはそれよりずっと後のソ連末期です。"
+      }
+    ],
+    "check": "二つの陣営の成立からサラエヴォ事件を経て開戦に至る流れを述べた5です。",
+    "sources": [
+      {
+        "label": "第一次世界大戦国際事典「開戦への道」",
+        "url": "https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959200/pdf/1914-1918-Online-the_way_to_war-2014-10-08.pdf"
+      },
+      {
+        "label": "米国国務省歴史局「門戸開放通牒」",
+        "url": "https://history.state.gov/milestones/1899-1913/hay-and-china"
+      },
+      {
+        "label": "米国国務省歴史局「ポーツマス条約」",
+        "url": "https://history.state.gov/milestones/1899-1913/portsmouth-treaty"
+      },
+      {
+        "label": "Cambridge Core「康有為と1898年の改革運動」",
+        "url": "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/revisionism-reconsidered-kang-youwei-and-the-reform-movement-of-1898/1F508A419EBE8AFD80D11579E814DF6F"
+      },
+      {
+        "label": "外務省「日中歴史共同研究報告書」",
+        "url": "https://www.mofa.go.jp/mofaj/files/100512963.pdf#page=188"
+      },
+      {
+        "label": "Britannica「ファショダ事件」",
+        "url": "https://www.britannica.com/event/Fashoda-Incident"
+      },
+      {
+        "label": "Britannica「ドレフュス事件」",
+        "url": "https://www.britannica.com/event/Dreyfus-affair"
+      }
+    ]
   }
 }
