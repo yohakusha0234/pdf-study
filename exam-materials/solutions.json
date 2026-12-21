@@ -7860,5 +7860,89 @@
         "url": "https://www.maff.go.jp/j/study/other/keiei/kondan_kai/noukyou/pdf/data2_150421.pdf#page=15"
       }
     ]
+  },
+  "general-2023-36": {
+    "answer": 1,
+    "idea": "小選挙区では一つの選挙区から一人を選びます。この仕組みが得票と議席にどう影響するかを考えます。",
+    "steps": [
+      {
+        "text": "1が妥当です。例えばA党が40票、B党が35票、C党が25票を得た場合、最多得票のA党が一議席を獲得します。B・C党の計60票はこの選挙区の当選者に結びつきません。この仕組みは有力政党に議席が集まりやすく、二大政党制につながりやすい一方、少数意見を議席に反映しにくい面があります。"
+      },
+      {
+        "text": "2は年齢と時期が違います。立候補できる年齢は衆議院が満25歳以上、参議院が満30歳以上です。選挙権年齢を満18歳以上に引き下げたのは2015年の公職選挙法改正で、2016年に施行されました。"
+      },
+      {
+        "text": "3は誤りです。衆議院では小選挙区と比例代表で議席を別々に決める小選挙区比例代表並立制を採用しています。法律の条件を満たせば、小選挙区と比例代表への重複立候補も可能です。"
+      },
+      {
+        "text": "4は誤りです。議員一人当たりの有権者数が選挙区間で違うと、一票が議員の選出に持つ重みに差が出ます。最高裁は1976年に、1972年衆議院選挙の区割りと議員定数配分の規定を違憲と判断しました。"
+      },
+      {
+        "text": "5も誤りです。ウェブサイトやSNSによる選挙運動は一定の条件で可能です。選挙運動のために有権者の家などを個別に訪ねる戸別訪問は、公職選挙法第138条で禁止されています。"
+      }
+    ],
+    "check": "一つの選挙区から一人を選ぶ制度の特徴を適切に述べた1です。",
+    "sources": [
+      {
+        "label": "公職選挙法（第4条・第9条・第10条・第86条の2・第138条・第142条の3）",
+        "url": "https://laws.e-gov.go.jp/law/325AC1000000100"
+      },
+      {
+        "label": "衆議院調査局「選挙制度等が若年者の投票行動に与える影響について」",
+        "url": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/shiryo/2022ron19-07.pdf/%24File/2022ron19-07.pdf"
+      },
+      {
+        "label": "裁判所「昭和51年大法廷判決の要旨」",
+        "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90926.pdf#page=10"
+      }
+    ]
+  },
+  "general-2023-38": {
+    "answer": 2,
+    "idea": "為替制度の仕組み、相場を動かす要因、国際通貨制度の歴史を分けて考えます。",
+    "steps": [
+      {
+        "text": "2が妥当です。ファンダメンタルズとは、経済成長率・インフレ率・経常収支など経済の基礎的な条件です。例えば、ある国の物価が相手国より長く速いペースで上がると、その通貨で買える財やサービスが相対的に減ります。こうした基礎条件の変化は、長期の為替相場に影響する要因です。"
+      },
+      {
+        "text": "1は誤りです。固定相場制では通貨当局が他通貨などに対する基準を定め、それを維持します。変動相場制では主として外国為替市場の需要と供給で相場が動き、貿易収支だけに自動連動する仕組みではありません。"
+      },
+      {
+        "text": "3は円高と円安が逆です。例えば1ドル＝100円から1ドル＝150円になると、1ドルを買うのに必要な円が増えます。ドルの円で測った価値が上がり、円の価値はドルに対して下がるので円安です。"
+      },
+      {
+        "text": "4は出来事が混同されています。米国は1971年にドルと金との交換を停止しました。1985年のプラザ合意は米ドルの行き過ぎた上昇を是正するための政策協調で、固定相場制への移行を認めたものではありません。"
+      },
+      {
+        "text": "5は年代と機関が違います。ブレトン・ウッズ会議は1944年に開かれ、IMFと国際復興開発銀行の創設につながりました。アジア開発銀行（ADB）は別に1966年に発足しました。"
+      }
+    ],
+    "check": "経済の基礎条件を為替相場の長期的要因とする2です。",
+    "sources": [
+      {
+        "label": "IMF「為替相場制度の選択」",
+        "url": "https://www.imf.org/-/media/files/publications/miscellaneous/english/2022/mcm-technical-assistance-handbook/choice-of-exchange-rate-arrangement.pdf"
+      },
+      {
+        "label": "IMF「均衡実質為替相場と為替制度の選択」",
+        "url": "https://www.elibrary.imf.org/display/book/9781589060418/ch010.xml"
+      },
+      {
+        "label": "Federal Reserve History「金との交換停止」",
+        "url": "https://www.federalreservehistory.org/essays/gold-convertibility-ends"
+      },
+      {
+        "label": "Federal Reserve History「プラザ合意」",
+        "url": "https://www.federalreservehistory.org/essays/plaza-accord"
+      },
+      {
+        "label": "Federal Reserve History「ブレトン・ウッズ」",
+        "url": "https://www.federalreservehistory.org/essays/bretton-woods-created"
+      },
+      {
+        "label": "アジア開発銀行「ADBについて」",
+        "url": "https://www.adb.org/who-we-are/about"
+      }
+    ]
   }
 }
