@@ -8554,5 +8554,53 @@
         "url": "https://pubs.usgs.gov/gip/volc/types.html"
       }
     ]
+  },
+  "correction-2024-23": {
+    "answer": 2,
+    "idea": "気体の色・におい・空気との重さの違いを、利用目的と分けて確認します。",
+    "steps": [
+      {
+        "text": "2が妥当です。窒素は無色・無臭で、乾燥した空気の体積の約78％を占めます。菓子などの包装内の空気を窒素で置き換えると、食品に触れる酸素が減って酸化を抑えられます。"
+      },
+      {
+        "text": "1は誤りです。アンモニアは無色で刺激臭があり、水によく溶けます。"
+      },
+      {
+        "text": "3は誤りです。プロパンは燃料に使われますが、純粋なプロパンは無色・無臭で、同じ温度と圧力では空気より重い気体です。"
+      },
+      {
+        "text": "4は誤りです。純粋なメタンは無色・無臭です。メタンを主成分とする天然ガスを液化する理由は、体積を小さくして貯蔵・輸送しやすくするためです。"
+      },
+      {
+        "text": "5は誤りです。硫化水素は無色で、低濃度では腐った卵のようなにおいがあり、空気より重い気体です。飛行船を浮かせるには空気より軽い気体が必要なので、硫化水素はその用途に合いません。"
+      }
+    ],
+    "check": "窒素の性質、空気中の割合、包装での用途がすべて合う2です。",
+    "sources": [
+      {
+        "label": "米国海洋大気庁「大気の組成」",
+        "url": "https://www.noaa.gov/jetstream/atmosphere"
+      },
+      {
+        "label": "米国規則制定資料「食品用窒素の用途」",
+        "url": "https://downloads.regulations.gov/FDA-2013-N-0013-0001/attachment_20.pdf#page=18"
+      },
+      {
+        "label": "米国労働安全衛生研究所「アンモニア」",
+        "url": "https://www.cdc.gov/niosh/npg/npgd0028.html"
+      },
+      {
+        "label": "米国労働安全衛生研究所「プロパン」",
+        "url": "https://www.cdc.gov/niosh/npg/npgd0524.html"
+      },
+      {
+        "label": "米国労働安全衛生研究所「硫化水素」",
+        "url": "https://www.cdc.gov/niosh/npg/npgd0337.html"
+      },
+      {
+        "label": "米国エネルギー情報局「液化天然ガス」",
+        "url": "https://www.eia.gov/energyexplained/natural-gas/liquefied-natural-gas.php"
+      }
+    ]
   }
 }
