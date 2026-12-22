@@ -8886,5 +8886,127 @@
         "url": "https://laws.e-gov.go.jp/law/322AC0000000101"
       }
     ]
+  },
+  "correction-2024-36": {
+    "answer": 2,
+    "idea": "公共財の二つの性質に注目します。誰かを利用から締め出せるか、利用者が増えても他の人が利用できるかを考えます。",
+    "steps": [
+      {
+        "text": "2が妥当です。料金を払わない人を排除しにくい性質を非排除性、ある人が利用しても他の人の利用を妨げにくい性質を非競合性といいます。無料で使える道路や公園では料金を集めにくく、民間企業だけでは供給が不足しがちです。実際には混雑すると利用が競合するため、ここでは公共財の基本的な性質を問うています。"
+      },
+      {
+        "text": "1は機関名と用語が違います。独占禁止法を運用して市場競争を守るのは公正取引委員会です。少数の企業が価格を維持することは、それだけで外部不経済を意味しません。"
+      },
+      {
+        "text": "3は誤りです。ビルト・イン・スタビライザーは、景気に応じて税収や失業給付などが自動的に変化し、景気の振れを抑える仕組みです。中央銀行が判断して行う市場操作とは区別します。"
+      },
+      {
+        "text": "4は公平の種類が違います。負担能力が同じ人に同じ負担を求めるのが水平的公平です。累進課税は、負担能力が大きい人により高い税率を適用する垂直的公平の考え方に対応します。"
+      },
+      {
+        "text": "5は誤りです。財政法第4条の例外に基づく建設国債と、特例法に基づく特例国債は根拠が異なります。特例国債はリーマン・ショックより前から発行されています。"
+      }
+    ],
+    "check": "非排除性・非競合性と民間による供給の難しさを結び付けた2です。",
+    "sources": [
+      {
+        "label": "OpenStax「公共財」",
+        "url": "https://openstax.org/books/principles-microeconomics-3e/pages/13-3-public-goods"
+      },
+      {
+        "label": "OpenStax「自動安定化装置」",
+        "url": "https://openstax.org/books/principles-macroeconomics-3e/pages/17-5-automatic-stabilizers"
+      },
+      {
+        "label": "公正取引委員会",
+        "url": "https://www.jftc.go.jp/"
+      },
+      {
+        "label": "財政法第4条",
+        "url": "https://laws.e-gov.go.jp/law/322AC0000000034"
+      }
+    ]
+  },
+  "correction-2024-38": {
+    "answer": 3,
+    "idea": "各記述の代表的な用語や著作を手掛かりに、思想家を特定します。",
+    "steps": [
+      {
+        "text": "Bはデカルトです。確実な知識の出発点を探すために、疑えるものは疑いました。しかし、疑っている間は、考えている自分が存在することまでは疑えません。これが「我思う、ゆえに我あり」です。"
+      },
+      {
+        "text": "Cはパスカルです。『パンセ』の「考える葦」は、自然の前で人間が葦のように弱い一方で、自分の弱さを自覚し、考えることができるという意味です。"
+      },
+      {
+        "text": "Aの帰納法とイドラはベーコンです。帰納とは、個別の観察から一般的な知識を導くことです。Dの「目的の国」はカントの概念で、互いを単なる手段として扱わず、目的として尊重する考えに関わります。"
+      },
+      {
+        "text": "Eの「人倫」はヘーゲルの概念です。個人の道徳的判断と、家族や市民社会などにおける制度や慣習との関係を考えます。"
+      }
+    ],
+    "check": "デカルトはB、パスカルはCなので3です。",
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia of Philosophy「Descartes’ Epistemology」",
+        "url": "https://plato.stanford.edu/entries/descartes-epistemology/"
+      },
+      {
+        "label": "パスカル『パンセ』英訳",
+        "url": "https://www.gutenberg.org/ebooks/18269"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy「Francis Bacon」",
+        "url": "https://plato.stanford.edu/entries/francis-bacon/"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy「Kant’s Moral Philosophy」",
+        "url": "https://plato.stanford.edu/entries/kant-moral/"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy「Hegel’s Social and Political Philosophy」",
+        "url": "https://plato.stanford.edu/entries/hegel-social-political/"
+      }
+    ]
+  },
+  "correction-2024-39": {
+    "answer": 2,
+    "idea": "条約が規制するもの、オゾンの増減、エネルギー源、ごみの影響を順に確認します。",
+    "steps": [
+      {
+        "text": "Aは妥当です。ワシントン条約（CITES）は、野生動植物が国際取引によって絶滅の危機にさらされないよう取引を規制します。ジャイアントパンダやゴリラは附属書Iに掲載されています。"
+      },
+      {
+        "text": "Bは誤りです。オゾンホールはオゾンが極端に減少した領域で、代表例は南極上空で南半球の春に現れます。オゾンが赤道上空で増加した領域ではありません。"
+      },
+      {
+        "text": "Cは妥当です。太陽光、風力、地熱、バイオマスは、自然の働きなどによって補われる再生可能エネルギー源です。"
+      },
+      {
+        "text": "Dは誤りです。多くのプラスチックは海中で短期間に消滅せず、小さな破片になって残ります。海洋生物が誤って食べたり、絡まったりする被害があります。"
+      }
+    ],
+    "check": "妥当なのはAとCなので2です。",
+    "sources": [
+      {
+        "label": "CITES「条約の概要」",
+        "url": "https://cites.org/eng/disc/what.php"
+      },
+      {
+        "label": "CITES「附属書」",
+        "url": "https://cites.org/eng/app/appendices.php"
+      },
+      {
+        "label": "NASA「オゾンホール」",
+        "url": "https://science.nasa.gov/earth/earth-observatory/world-of-change/ozone-hole/"
+      },
+      {
+        "label": "米国エネルギー情報局「再生可能エネルギー」",
+        "url": "https://www.eia.gov/energyexplained/renewable-sources/"
+      },
+      {
+        "label": "NOAA「海洋ごみと野生生物」",
+        "url": "https://marinedebris.noaa.gov/why-marine-debris-problem/wildlife-and-habitat-impacts"
+      }
+    ]
   }
 }
