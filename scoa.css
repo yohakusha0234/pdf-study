@@ -1,0 +1,20 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #27392e;
+  background: #f7f4eb;
+}
+body { margin: 0; }
+main { max-width: 54rem; margin: auto; padding: 1rem; }
+section { background: #fffdf7; border: 1px solid #ccd6c9; border-radius: 1rem; padding: 1rem; margin: 1rem 0; }
+a { color: #315e48; }
+button, select, input { font: inherit; max-width: 100%; }
+button, select { min-height: 44px; border: 1px solid #738d78; border-radius: .5rem; background: #e5eee1; color: inherit; padding: .45rem .7rem; }
+button[aria-pressed="true"] { background: #42674f; color: white; }
+button:disabled { opacity: .55; }
+.actions { display: flex; gap: .5rem; flex-wrap: wrap; margin: .75rem 0; }
+#choices button { flex: 1 1 3rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+#question { white-space: pre-wrap; overflow-wrap: anywhere; }
+#question img { display: block; max-width: 100%; height: auto; margin-block: .5rem; }
+.session-header { display: flex; justify-content: space-between; gap: 1rem; position: sticky; top: 0; background: #fffdf7; padding: .5rem 0; font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 3px solid #315e48; outline-offset: 2px; }
