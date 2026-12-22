@@ -9818,5 +9818,45 @@
         "url": "https://pubs.usgs.gov/gip/dynamic/hotspots.html"
       }
     ]
+  },
+  "coast-academy-2025-24": {
+    "answer": 1,
+    "idea": "生物が遺伝情報を保存する仕組みと、細胞内の構造や役割を区別します。",
+    "steps": [
+      {
+        "text": "1は正しい記述です。原核生物も真核生物も遺伝情報をDNAに保存します。原核細胞の染色体DNAは核膜で囲まれておらず、真核細胞の染色体DNAは通常、核膜で囲まれた核にあります。"
+      },
+      {
+        "text": "2では細胞壁と細胞膜を混同しています。細胞膜は細胞の内外を隔てます。細胞壁がある場合、細胞壁は細胞膜より外側にあるので、細胞壁があっても細胞膜はあります。"
+      },
+      {
+        "text": "3の葉緑体とミトコンドリアには二重膜と独自のDNAがあり、分裂して数を増やします。ゴルジ体は一枚の膜で囲まれた平たい袋が重なった構造で、独自のDNAをもちません。"
+      },
+      {
+        "text": "4の小胞体が核膜の外側につながる点は正しいです。ただし、表面にリボソームが付いてタンパク質を合成するのは粗面小胞体です。滑面小胞体の表面にはリボソームが付いていません。"
+      },
+      {
+        "text": "5の中心体は典型的な動物細胞にあり、微小管を組織します。多くの植物細胞は、この動物細胞型の中心体をもちません。"
+      }
+    ],
+    "check": "原核生物と真核生物が共通してDNAをもつと述べた1が正解です。",
+    "sources": [
+      {
+        "label": "OpenStax Biology 2e 原核細胞",
+        "url": "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells"
+      },
+      {
+        "label": "OpenStax Biology 2e 真核細胞",
+        "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+      },
+      {
+        "label": "OpenStax Biology 2e 細胞内膜系",
+        "url": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins"
+      },
+      {
+        "label": "OpenStax Biology 2e 真核生物の起源",
+        "url": "https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins"
+      }
+    ]
   }
 }
