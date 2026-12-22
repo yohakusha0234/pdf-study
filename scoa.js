@@ -115,26 +115,29 @@ function feedback(q, pick) {
   return (pick === q.answer ? '正解。' : '正答は ' + q.choices[q.answer] + '。') +
     (q.explanation ? '\n' + (q.aiExplanation ? 'AI作成・検証済みの解説\n' : '') + q.explanation : '');
 }
+function drawPrompt(q, source, question) {
+  source.textContent = '出典 ';
+  if (q.url) {
+    const link = document.createElement('a');
+    link.href = q.url;
+    link.textContent = q.source;
+    source.append(link);
+  } else source.append(q.source);
+  question.textContent = q.prompt ?? '';
+  for (const src of q.images ?? []) {
+    const image = document.createElement('img');
+    image.src = src;
+    image.alt = q.source + 'の問題と選択肢';
+    question.append(image);
+  }
+}
 function drawQuestion() {
   const run = data.run;
   $('session').hidden = !run;
   if (!run || tick()) return;
   const q = currentQuestions[run.at];
   $('position').textContent = (run.at + 1) + ' / ' + currentQuestions.length + ' · ' + q.subject;
-  $('source').textContent = '出典 ';
-  if (q.url) {
-    const link = document.createElement('a');
-    link.href = q.url;
-    link.textContent = q.source;
-    $('source').append(link);
-  } else $('source').append(q.source);
-  $('question').textContent = q.prompt ?? '';
-  for (const src of q.images ?? []) {
-    const image = document.createElement('img');
-    image.src = src;
-    image.alt = q.source + 'の問題と選択肢';
-    $('question').append(image);
-  }
+  drawPrompt(q, $('source'), $('question'));
   $('feedback').textContent = run.deadline === null && Object.hasOwn(run.picks, q.id)
     ? feedback(q, run.picks[q.id]) : '';
   $('choices').replaceChildren(...q.choices.map((label, index) => {
@@ -202,13 +205,63 @@ function finish(expired = false) {
     li.textContent = subject + '：' + row.correct + ' / ' + (run.deadline === null ? row.answered : row.total) + '問';
     return li;
   }));
+  data.result = {
+    summary: $('summary').textContent,
+    subjects: [...$('breakdown').children].map(item => item.textContent),
+    missed: currentQuestions.flatMap((q, index) => {
+      const pick = run.picks[q.id];
+      if (pick === q.answer || (pick === undefined && run.deadline === null)) return [];
+      return [{ id: q.id, index, pick }];
+    })
+  };
   data.run = null;
   currentQuestions = [];
   save();
   drawControls();
   drawQuestion();
-  $('result').hidden = false;
+  drawResult();
   $('result').scrollIntoView();
+}
+function drawResult() {
+  if (!data.result || data.run) return;
+  $('summary').textContent = data.result.summary;
+  $('breakdown').replaceChildren(...data.result.subjects.map(subject => {
+    const item = document.createElement('li');
+    item.textContent = subject;
+    return item;
+  }));
+  const lookup = new Map(bank().map(q => [q.id, q]));
+  $('missed').replaceChildren(...data.result.missed.flatMap(({ id, index, pick }) => {
+    const q = lookup.get(id);
+    if (!q) return [];
+    const detail = document.createElement('details');
+    const summary = document.createElement('summary');
+    summary.textContent = (index + 1) + '問目 · ' + q.subject + ' · ' + (pick === undefined ? '未回答' : '不正解');
+    detail.append(summary);
+    detail.addEventListener('toggle', () => {
+      if (!detail.open || detail.childElementCount > 1) return;
+      const source = document.createElement('p');
+      const question = document.createElement('div');
+      const answer = document.createElement('p');
+      question.className = 'review-question';
+      answer.className = 'review-answer';
+      drawPrompt(q, source, question);
+      const choices = document.createElement('ol');
+      if (q.prompt) {
+        for (const label of q.choices) {
+          const item = document.createElement('li');
+          item.textContent = label;
+          choices.append(item);
+        }
+      }
+      answer.textContent = (pick === undefined ? '' : 'あなたの回答：' + q.choices[pick] + '\n') + feedback(q, pick);
+      detail.append(source, question);
+      if (choices.childElementCount) detail.append(choices);
+      detail.append(answer);
+    });
+    return [detail];
+  }));
+  $('result').hidden = false;
 }
 function tick() {
   const deadline = data.run?.deadline;
@@ -271,4 +324,5 @@ if (data.run) {
 }
 drawControls();
 drawQuestion();
+if (!data.run) drawResult();
 setInterval(tick, 500);
