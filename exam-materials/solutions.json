@@ -9110,5 +9110,41 @@
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance"
       }
     ]
+  },
+  "guard-2023-25": {
+    "answer": 2,
+    "idea": "溶岩の流れやすさ、冷え方、火山の形を結び付けます。",
+    "steps": [
+      {
+        "text": "2が妥当です。一般に、温度が低く二酸化ケイ素（SiO₂）が多いマグマほど粘りが強くなります。粘りが強いと気泡が抜けにくく、内部にたまったガスが急に膨張すると爆発的な噴火が起きやすくなります。"
+      },
+      {
+        "text": "1の溶岩ドームは、粘りの強い溶岩が火口の近くに盛り上がってできる地形です。地面が陥没してできる地形とは成り立ちが違います。"
+      },
+      {
+        "text": "3は火山の種類を混同しています。富士山は溶岩や火山砕屑物が重なった成層火山です。マウナロアは流れやすい溶岩が広がってできた盾状火山です。"
+      },
+      {
+        "text": "4は組織が逆です。地下でゆっくり冷える深成岩は結晶が成長して等粒状組織を示します。先にできた大きな結晶が、急に冷えて固まった細かい部分に散らばるのが、火山岩に見られる斑状組織です。"
+      },
+      {
+        "text": "5は鉱物の特徴が逆です。鉄やマグネシウムを多く含む鉱物は一般に色が濃く、密度も大きい傾向があります。"
+      }
+    ],
+    "check": "温度とSiO₂の量を粘性に結び付け、ガスが抜けにくい場合の噴火を説明した2です。",
+    "sources": [
+      {
+        "label": "米国地質調査所「シリカ」",
+        "url": "https://volcano.wr.usgs.gov/volcanic_ash/glossary/silica.html"
+      },
+      {
+        "label": "米国地質調査所「火山の主な種類」",
+        "url": "https://pubs.usgs.gov/gip/volc/types.html"
+      },
+      {
+        "label": "OpenGeology「火成岩」",
+        "url": "https://opengeology.org/textbook/4-igneous-processes-and-volcanoes/"
+      }
+    ]
   }
 }
