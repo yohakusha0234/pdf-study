@@ -9008,5 +9008,107 @@
         "url": "https://marinedebris.noaa.gov/why-marine-debris-problem/wildlife-and-habitat-impacts"
       }
     ]
+  },
+  "guard-2023-22": {
+    "answer": 5,
+    "idea": "運動エネルギーの式と、発電や照明でエネルギーが変わる順序を確認します。",
+    "steps": [
+      {
+        "text": "5が妥当です。運動エネルギーは（1/2）× 質量 × 速さ²です。速さが同じなら質量を2倍にすると2倍、質量が同じなら速さを2倍にすると2² = 4倍になります。"
+      },
+      {
+        "text": "1では、光を電子の移動と混同しています。白熱電球では電流でフィラメントが熱くなって光を出し、可視光だけにすべての電気エネルギーが変わるわけではありません。"
+      },
+      {
+        "text": "2の電池は、内部の化学反応を利用して回路に電気エネルギーを供給します。内部で電磁波を移動させ続けて蓄える装置ではありません。"
+      },
+      {
+        "text": "3の原子力発電では、核分裂で生じる熱で蒸気を作り、タービンを回して発電機を動かします。4の太陽では、水素の原子核が核融合することでエネルギーが生まれます。酸素と水素の化学反応によるものではありません。"
+      }
+    ],
+    "check": "質量に比例し、速さの2乗に比例すると述べた5です。",
+    "sources": [
+      {
+        "label": "OpenStax「運動エネルギー」",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/7-2-kinetic-energy"
+      },
+      {
+        "label": "OpenStax「電池と燃料電池」",
+        "url": "https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells"
+      },
+      {
+        "label": "米国エネルギー情報局「原子力発電」",
+        "url": "https://www.eia.gov/energyexplained/nuclear/nuclear-power-plants.php"
+      },
+      {
+        "label": "NASA「太陽」",
+        "url": "https://science.nasa.gov/sun/facts/"
+      }
+    ]
+  },
+  "guard-2023-23": {
+    "answer": 5,
+    "idea": "酸と塩基が水中で何を生じるかを確認し、強さと濃さを区別します。",
+    "steps": [
+      {
+        "text": "5が妥当です。水酸化ナトリウムは水に溶けた分がほぼ完全にイオンに分かれる強塩基です。アンモニアは水に溶けたうち一部だけが水と反応して水酸化物イオンを生じる弱塩基です。"
+      },
+      {
+        "text": "1は誤りです。水溶液で水素イオンを生じるのが酸です。硫酸は式 H₂SO₄ から最大2個、硝酸 HNO₃ は1個の水素イオンを放出できます。"
+      },
+      {
+        "text": "2は誤りです。塩基性の水溶液は赤色リトマス紙を青色にします。アルカリとは水に溶ける塩基のことです。"
+      },
+      {
+        "text": "3は塩化ナトリウムの分類が誤りです。塩化ナトリウムの水溶液はほぼ中性です。酸性塩という用語は、例えば炭酸水素ナトリウムのように、元の酸から電離できる水素が残った塩を指し、水溶液が酸性かどうかと同じ意味ではありません。"
+      },
+      {
+        "text": "4は誤りです。酸性が強いほどpHは小さくなります。pHの変化は対数で表され、2倍に薄めることとpHが1変わることは同じではありません。例えば25℃の強塩基の水溶液で水酸化物イオン濃度を半分にすると、pHは約0.30下がります。"
+      }
+    ],
+    "check": "強塩基と弱塩基の例がともに合う5です。",
+    "sources": [
+      {
+        "label": "OpenStax「酸と塩基の相対的な強さ」",
+        "url": "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases"
+      },
+      {
+        "label": "OpenStax「pHとpOH」",
+        "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh"
+      },
+      {
+        "label": "OpenStax「塩の加水分解」",
+        "url": "https://openstax.org/books/chemistry-2e/pages/14-4-hydrolysis-of-salts"
+      }
+    ]
+  },
+  "guard-2023-24": {
+    "answer": 1,
+    "idea": "前半は血糖を下げるホルモン、後半は寒いときに熱を逃がしにくくする神経を考えます。",
+    "steps": [
+      {
+        "text": "Aはすい臓です。ランゲルハンス島はすい臓の中にあり、B細胞（β細胞）は血糖が上がるとBのインスリンを分泌します。"
+      },
+      {
+        "text": "インスリンはグルコースの取り込みや利用を促し、肝臓ではグルコースをCのグリコーゲンとして蓄える方向に働きます。これにより血液中のグルコースが減り、血糖値が下がります。"
+      },
+      {
+        "text": "Dは交感神経です。寒いときには皮膚の血管が収縮して体表に流れる血液が減り、体から熱が逃げにくくなります。"
+      },
+      {
+        "text": "2はCとD、3はBとDが合いません。4と5はランゲルハンス島のある臓器を腎臓とする点で除けます。"
+      }
+    ],
+    "check": "すい臓・インスリン・グリコーゲン・交感神経を並べた1です。",
+    "sources": [
+      {
+        "label": "OpenStax「内分泌器官としてのすい臓」",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas"
+      },
+      {
+        "label": "OpenStax「エネルギーと熱の収支」",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance"
+      }
+    ]
   }
 }
