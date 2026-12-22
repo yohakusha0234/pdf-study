@@ -9703,5 +9703,34 @@
         "url": "https://www.jma.go.jp/jma/kishou/info/ooametebiki_main.pdf"
       }
     ]
+  },
+  "correction-2023-29": {
+    "answer": 2,
+    "idea": "羅針盤で一定の方角を保つ航路を、地図で直線として描ける図法を探します。",
+    "steps": [
+      {
+        "text": "同じ角度で経線を横切り続ける航路を等角航路といいます。メルカトル図法では、経線と緯線が直角に交わり、等角航路を直線で表せます。"
+      },
+      {
+        "text": "2では経線が等間隔の縦の直線、緯線が横の直線です。緯線の間隔は赤道付近よりも高緯度側で広くなっています。これがメルカトル図法の見分け方です。"
+      },
+      {
+        "text": "1は外形が円で、経線と緯線が直交する長方形の格子ではありません。3は地図が分断され、4と5は外側の経線が曲線です。いずれも2の格子とは違います。"
+      },
+      {
+        "text": "高緯度の地域ほど大きく拡大されるため、面積の比較には向きません。また等角航路が直線でも、それが地球上で最短の経路とは限りません。"
+      }
+    ],
+    "check": "等角航路を直線で示すメルカトル図法は2です。",
+    "sources": [
+      {
+        "label": "国土地理院「メルカトル図法が普及した理由の一つ」",
+        "url": "https://www.gsi.go.jp/kaiseki/RegistratedinJan19.2021/20210119Oneofthereasons_whytheMercatorprojectiobecamepopular.pdf"
+      },
+      {
+        "label": "国土地理院「地球上と地図上の最短距離」",
+        "url": "https://www.gsi.go.jp/kaiseki/RegistratedinJan19.2021/20210119Theshortestdistanceonearthandonthemap.pdf"
+      }
+    ]
   }
 }
