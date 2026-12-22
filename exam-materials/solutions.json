@@ -9967,5 +9967,49 @@
         "url": "https://history.state.gov/historicaldocuments/frus1941v04/d485"
       }
     ]
+  },
+  "coast-academy-2025-29": {
+    "answer": 4,
+    "idea": "ASEANの発足年と経済共同体の発足年を確かめ、農業・政策・宗教の記述も一つずつ確認します。",
+    "steps": [
+      {
+        "text": "4のASEANは1967年にインドネシア、マレーシア、フィリピン、シンガポール、タイの5か国で発足しました。その後に加盟国が増え、2015年にASEAN経済共同体（AEC）が発足しました。"
+      },
+      {
+        "text": "1のブミプトラ政策ではマレー系や先住民が優遇の対象です。中国系住民を優遇するという記述は逆です。"
+      },
+      {
+        "text": "2で稲作と関係が深いのは、雨季と乾季をもたらす季節風（モンスーン）です。天然ゴムなどの商品作物には、販売向けに栽培するプランテーションの例があります。"
+      },
+      {
+        "text": "3の高収量品種と灌漑・肥料を組み合わせた農業の変化は緑の革命です。プランテーションは商品作物を栽培する大規模農園を指します。"
+      },
+      {
+        "text": "5では多数派の宗教が入れ替わっています。タイ・ミャンマーでは仏教、インドネシア・マレーシアではイスラームの信者が最も多いです。"
+      }
+    ],
+    "check": "ASEANは1967年に5か国で発足し、AECは2015年に発足したので4です。",
+    "sources": [
+      {
+        "label": "ASEAN「History」",
+        "url": "https://asean.org/the-founding-of-asean/"
+      },
+      {
+        "label": "ASEAN第27回首脳会議議長声明",
+        "url": "https://www.asean.org/wp-content/uploads/2015/12/Final-Chairmans-Statement-of-27th-ASEAN-Summit-25-November-2015.pdf"
+      },
+      {
+        "label": "マレーシア連邦憲法 第153条",
+        "url": "https://www.wipo.int/wipolex/en/legislation/details/6823"
+      },
+      {
+        "label": "Pew Research Center「Religious landscape and change」",
+        "url": "https://www.pewresearch.org/religion/2023/09/12/religious-landscape-and-change/"
+      },
+      {
+        "label": "ミャンマー統計年鑑",
+        "url": "https://monpifer.gov.mm/sites/default/files/upload_pdf/2019/12/Statistical%20Yeabook%202018_1.pdf"
+      }
+    ]
   }
 }
