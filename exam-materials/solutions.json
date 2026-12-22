@@ -8690,5 +8690,97 @@
         "url": "https://www.britannica.com/science/karst"
       }
     ]
+  },
+  "correction-2024-26": {
+    "answer": 3,
+    "idea": "出来事の名前だけでなく、年代と相手国がそろっているかを確かめます。",
+    "steps": [
+      {
+        "text": "3が妥当です。日米両国が1971年に沖縄返還協定に調印し、1972年に沖縄が日本に返還されました。また1972年の日中共同声明により、日本と中華人民共和国の国交が正常化しました。"
+      },
+      {
+        "text": "1は公害病の発生地が違います。熊本県水俣市で問題になったのは水俣病です。イタイイタイ病は富山県の神通川流域で発生しました。"
+      },
+      {
+        "text": "2は法律と年代が違います。1960年の安保闘争は日米安全保障条約の改定をめぐるもので、国際平和協力法（PKO法）が成立したのは1992年です。"
+      },
+      {
+        "text": "4は石油危機の時期と原因が違います。第一次石油危機は1973年の第四次中東戦争を背景に起き、高度経済成長が終わる転機になりました。"
+      },
+      {
+        "text": "5は戦争と法律の年代が違います。ベトナム戦争は1975年に終結し、日本の平和安全法制は2015年に成立しました。"
+      }
+    ],
+    "check": "沖縄返還と日中国交正常化をともに1970年代の出来事として挙げた3です。",
+    "sources": [
+      {
+        "label": "外務省「沖縄返還」",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1972/s47-2-1-3-1.htm"
+      },
+      {
+        "label": "外務省「日中共同声明」",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1972/s47-shiryou-4-1.htm"
+      },
+      {
+        "label": "環境省「公害による健康被害」",
+        "url": "https://www.env.go.jp/policy/hakusyo/s48/1122.html"
+      },
+      {
+        "label": "内閣府「国際平和協力」",
+        "url": "https://www.cao.go.jp/pko/pko_j/cooperation.html"
+      },
+      {
+        "label": "資源エネルギー庁「エネルギー白書」",
+        "url": "https://www.enecho.meti.go.jp/about/whitepaper/2018pdf/whitepaper2018pdf_1_1.pdf#page=18"
+      }
+    ]
+  },
+  "correction-2024-28": {
+    "answer": 5,
+    "idea": "国の位置を地図で思い浮かべ、地形・農産物・歴史上の相手国を一つずつ確認します。",
+    "steps": [
+      {
+        "text": "5が妥当です。ブラジルではコーヒーやサトウキビが栽培されています。アルゼンチンのパンパは温帯の平原で、小麦やトウモロコシの栽培や牛の放牧に利用されます。"
+      },
+      {
+        "text": "1は旧宗主国の組み合わせが違います。メキシコやチリはスペインから、ブラジルはポルトガルから、いずれも19世紀前半に独立しました。"
+      },
+      {
+        "text": "2は位置と相手国が違います。キューバはカリブ海の島国です。キューバ危機ではソ連のミサイル配備が問題になり、米国とソ連の交渉で危機が回避されました。"
+      },
+      {
+        "text": "3は山脈の名前が違います。南米の太平洋側を南北に連なるのはアンデス山脈です。ロッキー山脈は北米にあります。"
+      },
+      {
+        "text": "4は産品と国際的な枠組みが違います。チリは銅の主要な輸出国で、設問のいう原油中心の説明は当てはまりません。また、チリはBRICSの加盟国ではありません。"
+      }
+    ],
+    "check": "ブラジルの栽培作物と、パンパの農業・牧畜を正しく結び付けた5です。",
+    "sources": [
+      {
+        "label": "米国農務省「ブラジルの農業」",
+        "url": "https://www.ers.usda.gov/topics/international-markets-us-trade/countries-regions/brazil"
+      },
+      {
+        "label": "OECD「アルゼンチンの農業政策」",
+        "url": "https://www.oecd.org/en/publications/agricultural-policies-in-argentina_9789264311695-en/full-report/component-14.html"
+      },
+      {
+        "label": "米国国務省歴史局「キューバ危機」",
+        "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
+      },
+      {
+        "label": "Britannica「アンデス山脈」",
+        "url": "https://www.britannica.com/place/Andes-Mountains"
+      },
+      {
+        "label": "世界銀行「チリの銅輸出」",
+        "url": "https://wits.worldbank.org/trade/comtrade/en/country/CHL/year/2025/tradeflow/Exports/partner/ALL/product/74"
+      },
+      {
+        "label": "ブラジル政府「BRICSについて」",
+        "url": "https://brics.br/en/about-the-brics"
+      }
+    ]
   }
 }
