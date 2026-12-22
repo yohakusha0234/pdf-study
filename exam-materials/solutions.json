@@ -9146,5 +9146,49 @@
         "url": "https://opengeology.org/textbook/4-igneous-processes-and-volcanoes/"
       }
     ]
+  },
+  "guard-2023-28": {
+    "answer": 3,
+    "idea": "条約名が似ていても、船への補給を認めた段階と、貿易を始めた段階を区別します。",
+    "steps": [
+      {
+        "text": "3が妥当です。1858年、大老の井伊直弼は孝明天皇の勅許を得ずに日米修好通商条約を結びました。領事裁判権を認めるなど日本に不利な内容を含み、英国・フランスなどとも同様の条約が結ばれました。"
+      },
+      {
+        "text": "1は順序が逆です。異国船打払令は1825年、新水給与令は1842年です。薩英戦争はそれらより後の1863年に起きました。"
+      },
+      {
+        "text": "2では開港地と条約の役割が違います。1854年の日米和親条約で開港を約束したのは下田と箱館です。通商の取り決めは1858年の日米修好通商条約で行われました。"
+      },
+      {
+        "text": "4は交渉の結果が違います。岩倉使節団は条約改正の予備交渉を試みましたが、関税自主権の回復は実現しませんでした。関税自主権を完全に回復したのは1911年です。"
+      },
+      {
+        "text": "5で日本軍艦が朝鮮側から砲撃を受け、日朝修好条規につながった事件は江華島事件です。大津事件は日本を訪れたロシア皇太子が襲われた事件です。"
+      }
+    ],
+    "check": "1858年の通商条約の締結経緯と、他の欧米諸国との条約を述べた3です。",
+    "sources": [
+      {
+        "label": "国立公文書館「幕末の外交」",
+        "url": "https://www.archives.go.jp/exhibition/digital/modean_state/contents/diplomacy/index.html"
+      },
+      {
+        "label": "国立公文書館「激動幕末 年表」",
+        "url": "https://www.archives.go.jp/exhibition/digital/bakumatsu/history.html"
+      },
+      {
+        "label": "国立公文書館「条約改正」",
+        "url": "https://www.archives.go.jp/exhibition/digital/modean_state/contents/negotiation/index.html"
+      },
+      {
+        "label": "国立公文書館「日朝修好条規」",
+        "url": "https://www.archives.go.jp/ayumi/kobetsu/m09_1876_01.html"
+      },
+      {
+        "label": "国立国会図書館「近代日本人の肖像 年表」",
+        "url": "https://www.ndl.go.jp/modern/utility/chronology.html"
+      }
+    ]
   }
 }
