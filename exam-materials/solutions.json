@@ -9190,5 +9190,97 @@
         "url": "https://www.ndl.go.jp/modern/utility/chronology.html"
       }
     ]
+  },
+  "guard-2023-26": {
+    "answer": 3,
+    "idea": "革命・戦争・条約について、年代と当事者を組み合わせて確認します。",
+    "steps": [
+      {
+        "text": "3が妥当です。清はアヘンの流入を取り締まり、林則徐がアヘンを没収・処分しました。イギリスとのアヘン戦争に敗れた清は、1842年の南京条約で香港島をイギリスに割譲しました。"
+      },
+      {
+        "text": "1は時系列が違います。クロムウェルは清教徒革命で議会派を率いた人物です。名誉革命はその後の1688年に起こり、権利の章典は翌1689年に成立しました。"
+      },
+      {
+        "text": "2は運動と人物が違います。チャーティスト運動は19世紀イギリスの政治改革運動です。アメリカ独立宣言の主な起草者はトマス・ジェファソンです。"
+      },
+      {
+        "text": "4は人物と順序が違います。インド大反乱は1857年に起き、その後イギリスが直接統治を始め、ヴィクトリア女王がインド皇帝の称号を得ました。インドの独立は1947年です。"
+      },
+      {
+        "text": "5は政策と同盟国が違います。ドイツの進出に関連するのはベルリン・ビザンティウム・バグダードを結ぶ3B政策です。イギリスが三国協商を結んだ相手はフランスとロシアです。"
+      }
+    ],
+    "check": "清のアヘン取締り、戦争、南京条約と香港島割譲の順序が合う3です。",
+    "sources": [
+      {
+        "label": "香港政府「歴史的背景」",
+        "url": "https://www.heritage.gov.hk/filemanager/heritage/en/content_253/Chapter2-Understanding.pdf#page=57"
+      },
+      {
+        "label": "英国議会「権利の章典」",
+        "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/billofrights/"
+      },
+      {
+        "label": "米国国立公文書館「独立宣言」",
+        "url": "https://www.archives.gov/founding-docs/declaration"
+      },
+      {
+        "label": "Britannica「インド大反乱」",
+        "url": "https://www.britannica.com/event/Indian-Mutiny"
+      },
+      {
+        "label": "第一次世界大戦国際事典「開戦への道」",
+        "url": "https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959200/pdf/1914-1918-Online-the_way_to_war-2014-10-08.pdf"
+      }
+    ]
+  },
+  "guard-2023-27": {
+    "answer": 5,
+    "idea": "歴史上の人物を、王朝・帝国と活動した時期に結び付けます。",
+    "steps": [
+      {
+        "text": "5が妥当です。オスマン帝国には常備歩兵のイェニチェリがあり、スレイマン1世の時代に大きく発展しました。彼の死後の1571年、レパントの海戦でオスマン艦隊はスペインなどが参加した連合艦隊に敗れました。"
+      },
+      {
+        "text": "1は移住の向きと行き先が違います。ムハンマドは622年にメッカからメディナに移住しました。これをヒジュラといいます。"
+      },
+      {
+        "text": "2は王朝の創始者が違います。ウマイヤ朝を開いたのはムアーウィヤです。ティムールはそれより後に中央アジアを中心とするティムール朝を築きました。"
+      },
+      {
+        "text": "3は人物の属する王朝が違います。アッバース1世はサファヴィー朝の君主です。ムガル帝国で他宗教との融和を進めた君主としてアクバルが知られています。"
+      },
+      {
+        "text": "4は時代も勢力も違います。サラディンはアイユーブ朝を開いた人物です。コンスタンティノープルを1453年に征服してビザンツ帝国を滅ぼしたのは、オスマン帝国のメフメト2世です。"
+      }
+    ],
+    "check": "スレイマン1世の時代からレパントの海戦への順序が合う5です。",
+    "sources": [
+      {
+        "label": "Britannica「オスマン帝国」",
+        "url": "https://www.britannica.com/place/Ottoman-Empire"
+      },
+      {
+        "label": "スペイン文化省「レパントの海戦」",
+        "url": "https://www.cultura.gob.es/dam/jcr%3A00026a94-e2e1-4be0-b338-637b7638d82c/battle-of-lepanto.pdf#page=2"
+      },
+      {
+        "label": "Britannica「ヒジュラ」",
+        "url": "https://www.britannica.com/event/Hijrah-Islam"
+      },
+      {
+        "label": "Britannica「ウマイヤ朝」",
+        "url": "https://www.britannica.com/topic/Umayyad-dynasty-Islamic-history"
+      },
+      {
+        "label": "Britannica「アクバル」",
+        "url": "https://www.britannica.com/biography/Akbar"
+      },
+      {
+        "label": "Britannica「サラディン」",
+        "url": "https://www.britannica.com/biography/Saladin"
+      }
+    ]
   }
 }
