@@ -18,3 +18,7 @@ button:disabled { opacity: .55; }
 #question img { display: block; max-width: 100%; height: auto; margin-block: .5rem; }
 .session-header { display: flex; justify-content: space-between; gap: 1rem; position: sticky; top: 0; background: #fffdf7; padding: .5rem 0; font-variant-numeric: tabular-nums; }
 :focus-visible { outline: 3px solid #315e48; outline-offset: 2px; }
+#missed details { border-top: 1px solid #ccd6c9; }
+#missed summary { min-height: 44px; display: list-item; padding-block: .65rem; box-sizing: border-box; cursor: pointer; }
+.review-question, .review-answer { white-space: pre-wrap; overflow-wrap: anywhere; }
+.review-question img { display: block; max-width: 100%; height: auto; margin-block: .5rem; }
