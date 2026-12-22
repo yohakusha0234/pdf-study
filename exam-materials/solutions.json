@@ -9481,5 +9481,82 @@
         "url": "https://www.fsa.go.jp/policy/payoff/"
       }
     ]
+  },
+  "guard-2023-39": {
+    "answer": 5,
+    "idea": "細胞をどこから得るかという科学の話と、医療や表示に適用される制度を分けて確かめます。",
+    "steps": [
+      {
+        "text": "5が妥当です。iPS細胞は、皮膚などの体細胞を、さまざまな種類の細胞に変化できる状態にしたものです。作製に胚を使う必要はなく、病気の研究や再生医療への応用が研究されています。"
+      },
+      {
+        "text": "1は誤りです。日本のクローン技術規制法第3条は、ヒトクローン胚などを人や動物の胎内に移植することを禁止しています。"
+      },
+      {
+        "text": "2は誤りです。安全性審査と食品表示は目的が異なります。遺伝子組換えに関する表示義務は、食品表示基準で定めた対象に適用されます。"
+      },
+      {
+        "text": "3は「本人の書面がある場合に限る」が誤りです。本人が拒否を示していない場合には、要件を満たせば、家族の書面による承諾で臓器提供ができる場合があります。"
+      },
+      {
+        "text": "4の説明はインフォームド・コンセントです。リビング・ウィルは、終末期の医療などについて本人が意思を示せるうちに希望を文書などにしておくものです。"
+      }
+    ],
+    "check": "体細胞から作製できるiPS細胞を説明した5です。",
+    "sources": [
+      {
+        "label": "京都大学iPS細胞研究所「iPS細胞に関する質問」",
+        "url": "https://www.cira.kyoto-u.ac.jp/j/faq/faq_ips.html"
+      },
+      {
+        "label": "ヒトに関するクローン技術等の規制に関する法律",
+        "url": "https://laws.e-gov.go.jp/law/412AC0000000146"
+      },
+      {
+        "label": "消費者庁「食品表示法と食品表示基準」",
+        "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/"
+      },
+      {
+        "label": "厚生労働省「臓器移植」",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/zouki_ishoku/index.html"
+      }
+    ]
+  },
+  "guard-2023-40": {
+    "answer": 1,
+    "idea": "仁と孝悌、法と賞罰、無為自然という三つの手掛かりから思想家を選びます。",
+    "steps": [
+      {
+        "text": "Aは孔子です。儒家の中心的な徳である仁を、身近な人への思いやりから考えます。親を敬う孝と兄や年長者を敬う悌は、孔子の教えを伝える『論語』で仁の根本に関わるものとして述べられています。"
+      },
+      {
+        "text": "Bは韓非子です。君主が人々の利害を見極め、法に基づく賞罰で政治を行うことを重視しました。朱子や荀子よりも、設問の法家の説明に当てはまります。"
+      },
+      {
+        "text": "Cは老子です。無為自然は、作為を押しつけず、物事の自然なあり方に従う考えです。『老子』には、人々が身近な生活に満足する小さな国の姿が描かれています。"
+      },
+      {
+        "text": "Aが孔子なので4・5は除けます。残る1・2・3のうち、Bを韓非子、Cを老子とするのは1です。"
+      }
+    ],
+    "check": "A・B・Cの順に孔子・韓非子・老子となる1です。",
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia of Philosophy「Confucius」",
+        "url": "https://plato.stanford.edu/entries/confucius/"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy「Legalism in Chinese Philosophy」",
+        "url": "https://plato.stanford.edu/entries/chinese-legalism/"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy「Laozi」",
+        "url": "https://plato.stanford.edu/entries/laozi/"
+      },
+      {
+        "label": "Chinese Text Project『道徳経』",
+        "url": "https://ctext.org/dao-de-jing/zh"
+      }
+    ]
   }
 }
