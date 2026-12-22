@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCOA対策｜余白。</title>
+<link rel="stylesheet" href="scoa.css">
+<main>
+  <a href="./">余白。のホーム</a>
+  <h1>SCOA対策</h1>
+  <p><a href="https://www.city.sakata.lg.jp/shisei/shisyokuin/saiyoushiken/jinjisaiyo202612_1.files/R0812shokuinsaiyo_syakaijin.pdf#page=2">酒田市の試験案内（社会人経験者・12月募集）</a></p>
+  <section>
+    <h2>練習を選ぶ</h2>
+    <label>試験区分 <select id="type"><option>SCOA-A</option><option>SCOA-C</option></select></label>
+    <p id="description"></p>
+    <label>分野 <select id="subject"></select></label>
+    <div class="actions">
+      <button id="mock">120問・60分で始める</button>
+      <button id="practice">分野別練習</button>
+      <button id="review">苦手問題を復習</button>
+    </div>
+    <p id="stats"></p>
+    <p id="external"><a href="https://theworkgym.com/ja/shiken/scoa/mogi-shiken-1/">The Work Gymで無料模試を解く</a> · <a href="https://theworkgym.com/ja/shiken/scoa/mogi-shiken-2/">第2回</a></p>
+    <details>
+      <summary>利用許諾のある教材を追加</summary>
+      <p>JSONをまとめて読み込み、教材と記録をこのブラウザに保存します。The Work Gymの問題は同サイト上で利用してください。</p>
+      <p><a href="https://github.com/yohakusha0234/pdf-study/blob/main/SCOA_WORKFLOW.md">JSON形式と利用条件</a></p>
+      <label>教材JSON <input id="import" type="file" accept=".json,application/json"></label>
+    </details>
+    <p id="status" role="status"></p>
+  </section>
+  <section id="session" hidden>
+    <div class="session-header"><strong id="position"></strong><strong id="clock"></strong></div>
+    <p id="source"></p>
+    <div id="question"></div>
+    <div id="choices" class="actions" aria-label="選択肢"></div>
+    <p id="feedback" role="status"></p>
+    <div class="actions">
+      <button id="previous">前へ</button>
+      <button id="next">次へ</button>
+      <button id="finish">終了して集計</button>
+    </div>
+  </section>
+  <section id="result" hidden><h2>結果</h2><p id="summary"></p><ul id="breakdown"></ul></section>
+</main>
+<script type="module" src="scoa.js"></script>
+</html>
