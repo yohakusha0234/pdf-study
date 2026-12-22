@@ -9858,5 +9858,74 @@
         "url": "https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins"
       }
     ]
+  },
+  "coast-academy-2025-26": {
+    "answer": 3,
+    "idea": "帝政の崩壊、臨時政府、ボリシェヴィキ政権の順に整理します。",
+    "steps": [
+      {
+        "text": "3が正しい記述です。ボリシェヴィキ政権は土地の私的所有を廃止し、1918年には選挙で発足した憲法制定議会を武力で解散させました。こうして他党が政治を担う余地が狭まり、一党支配が進みました。"
+      },
+      {
+        "text": "1の血の日曜日事件では、1905年に請願に向かった人々に軍が発砲しました。ニコライ2世が退位したのは1917年で、一家が処刑されたのは翌1918年です。"
+      },
+      {
+        "text": "2では政権を率いた人物が違います。帝政崩壊後の臨時政府はリヴォフ、次いでケレンスキーが率いました。臨時政府を倒したボリシェヴィキの中心人物がレーニンです。"
+      },
+      {
+        "text": "4の秘密警察はチェカです。コミンテルンは各国の共産主義運動をまとめるための国際組織です。5のネップは国内経済を立て直すため、民間取引などを部分的に認めた新経済政策です。"
+      }
+    ],
+    "check": "以上から正解は3です。",
+    "sources": [
+      {
+        "label": "OpenStax「Theaters of War」",
+        "url": "https://openstax.org/books/world-history-volume-2/pages/13-2-theaters-of-war"
+      },
+      {
+        "label": "米国議会図書館「Internal Workings of the Soviet Union」",
+        "url": "https://loc.gov/exhibits/archives/intn.html"
+      },
+      {
+        "label": "革命期の土地・議会に関する布告",
+        "url": "https://www.marxists.org/history/ussr/events/revolution/documents/decrees.pdf"
+      }
+    ]
+  },
+  "coast-academy-2025-27": {
+    "answer": 2,
+    "idea": "1857年の反乱を境に、東インド会社による統治から英国政府の直接統治に変わった流れを押さえます。",
+    "steps": [
+      {
+        "text": "2のとおり、1857年に東インド会社のインド人兵士（セポイ）を起点とした反乱が起き、英国側が鎮圧しました。最後のムガル皇帝は廃位され、1858年に会社から英国王室へ統治権が移りました。"
+      },
+      {
+        "text": "1のムガル帝国はイスラーム王朝です。18世紀後半に英国東インド会社が徴税権を得て勢力を広げたのはベンガルなどで、スペインを追い出してムンバイの徴税権を獲得したという説明は違います。"
+      },
+      {
+        "text": "3のインド皇帝の称号を得たのはヴィクトリア女王です。インド国民会議は1885年に結成され、のちに独立運動を担いました。"
+      },
+      {
+        "text": "4で1905年に分割されたのはベンガルです。全インド＝ムスリム連盟はムスリムの政治的利益を擁護する組織として結成されました。"
+      },
+      {
+        "text": "5のガンディーはローラット法に対し、非暴力を掲げて抗議を呼びかけました。ガンディーが先に武力闘争を始め、それに対して法が作られたという順番ではありません。"
+      }
+    ],
+    "check": "以上から正解は2です。",
+    "sources": [
+      {
+        "label": "英国議会「East India Company and Raj 1785–1858」",
+        "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/east-india-company-and-raj-1785-1858/"
+      },
+      {
+        "label": "英国議会「Government of the Raj 1858–1914」",
+        "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/government-of-the-raj-1858-1914/"
+      },
+      {
+        "label": "OpenStax「Exploitation and Resistance」",
+        "url": "https://openstax.org/books/world-history-volume-2/pages/9-4-exploitation-and-resistance"
+      }
+    ]
   }
 }
