@@ -34,6 +34,7 @@ const publicQuestions = catalog.flatMap(paper => paper.questions.filter(q => ski
   source: [paper.source, paper.year, paper.exam, 'No. ' + q.number].join(' '),
   url: paper.sourceUrl, answer: q.answer - 1,
   choices: ['1', '2', '3', '4', '5'],
+  aiExplanation: true,
   explanation: solutions[paper.id + '-' + q.number]?.steps?.map(s => s.text).join('\n')
 })));
 const bank = () => [...publicQuestions, ...data.imported];
@@ -112,7 +113,7 @@ function timeOnQuestion(run) {
 }
 function feedback(q, pick) {
   return (pick === q.answer ? '正解。' : '正答は ' + q.choices[q.answer] + '。') +
-    (q.explanation ? '\n' + q.explanation : '');
+    (q.explanation ? '\n' + (q.aiExplanation ? 'AI作成・検証済みの解説\n' : '') + q.explanation : '');
 }
 function drawQuestion() {
   const run = data.run;
