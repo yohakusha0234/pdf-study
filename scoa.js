@@ -52,12 +52,14 @@ function drawControls() {
   $('description').textContent = type === 'SCOA-A'
     ? '既存の公務員試験問題を5分野に分類したペース練習です。120問・60分では各分野24問を出題します。'
     : '照合・分類・言語・計算・読図・記憶の練習です。利用許諾のあるSCOA-C教材を読み込むと開始できます。';
-  $('external').hidden = type !== 'SCOA-A';
+  $('external-a').hidden = type !== 'SCOA-A';
+  $('external-c').hidden = type !== 'SCOA-C';
   const filtered = pool.filter(q => !$('subject').value || q.subject === $('subject').value);
   const busy = Boolean(data.run);
   $('mock').hidden = type !== 'SCOA-A';
   $('mock').disabled = busy || !groups[type].every(s => pool.filter(q => q.subject === s && q.choices.length === 5).length >= 24);
   $('practice').disabled = busy || !filtered.length;
+  $('paced').disabled = busy || !filtered.length;
   $('review').disabled = busy || !filtered.some(weak);
   $('import').disabled = busy;
   const totals = filtered.reduce((sum, q) => {
@@ -97,6 +99,7 @@ function begin(mode) {
     ids: currentQuestions.map(q => q.id), at: 0, picks: {}, times: {},
     deadline: mode === 'mock' ? Date.now() + 3600000 : null
   };
+  if (mode === 'paced') data.run.questionDeadlines = {};
   enteredAt = Date.now();
   $('result').hidden = true;
   save();
@@ -107,6 +110,10 @@ function begin(mode) {
 function timeOnQuestion(run) {
   const q = currentQuestions[run.at];
   const now = Date.now();
+  if (run.questionDeadlines && Object.hasOwn(run.picks, q.id)) {
+    enteredAt = now;
+    return;
+  }
   const elapsed = Math.max(0, Math.min(now, run.deadline ?? now) - enteredAt);
   run.times[q.id] = (run.times[q.id] ?? 0) + elapsed;
   enteredAt = now;
@@ -134,12 +141,17 @@ function drawPrompt(q, source, question) {
 function drawQuestion() {
   const run = data.run;
   $('session').hidden = !run;
-  if (!run || tick()) return;
+  if (!run) return;
   const q = currentQuestions[run.at];
+  if (run.questionDeadlines && !Object.hasOwn(run.questionDeadlines, q.id)) {
+    run.questionDeadlines[q.id] = Date.now() + 30000;
+    save();
+  }
+  if (tick()) return;
   $('position').textContent = (run.at + 1) + ' / ' + currentQuestions.length + ' · ' + q.subject;
   drawPrompt(q, $('source'), $('question'));
   $('feedback').textContent = run.deadline === null && Object.hasOwn(run.picks, q.id)
-    ? feedback(q, run.picks[q.id]) : '';
+    ? (run.picks[q.id] === -1 ? '時間切れ。' : '') + feedback(q, run.picks[q.id]) : '';
   $('choices').replaceChildren(...q.choices.map((label, index) => {
     const button = document.createElement('button');
     button.textContent = label;
@@ -176,10 +188,10 @@ function finish(expired = false) {
   let totalMs = 0;
   for (const q of currentQuestions) {
     const pick = run.picks[q.id];
-    const submitted = pick !== undefined;
+    const submitted = pick !== undefined && pick !== -1;
     const right = submitted && pick === q.answer;
     const stat = data.stats[q.id] ?? { attempts: 0, correct: 0, ms: 0 };
-    if (submitted || run.deadline !== null) {
+    if (submitted || pick === -1 || run.deadline !== null) {
       const ms = run.times[q.id] ?? 0;
       stat.attempts += 1;
       stat.correct += Number(right);
@@ -193,13 +205,14 @@ function finish(expired = false) {
     const row = bySubject.get(q.subject) ?? { total: 0, correct: 0, answered: 0 };
     row.total += 1;
     row.correct += Number(right);
-    row.answered += Number(submitted);
+    row.answered += Number(submitted || pick === -1);
     bySubject.set(q.subject, row);
   }
-  const total = run.deadline === null ? answered : currentQuestions.length;
+  const timedOut = Object.values(run.picks).filter(pick => pick === -1).length;
+  const total = run.deadline === null ? answered + timedOut : currentQuestions.length;
   $('summary').textContent = (expired ? '時間切れ。' : '') + '正答 ' + correct + ' / ' + total +
     '（' + (total ? Math.round(correct / total * 100) : 0) + '%）・未回答 ' +
-    (currentQuestions.length - answered) + '問・回答済み平均 ' + (answered ? (totalMs / answered / 1000).toFixed(1) : '—') + '秒';
+    (currentQuestions.length - answered) + '問' + (timedOut ? '（時間切れ ' + timedOut + '問）' : '') + '・回答済み平均 ' + (answered ? (totalMs / answered / 1000).toFixed(1) : '—') + '秒';
   $('breakdown').replaceChildren(...[...bySubject].map(([subject, row]) => {
     const li = document.createElement('li');
     li.textContent = subject + '：' + row.correct + ' / ' + (run.deadline === null ? row.answered : row.total) + '問';
@@ -236,7 +249,7 @@ function drawResult() {
     if (!q) return [];
     const detail = document.createElement('details');
     const summary = document.createElement('summary');
-    summary.textContent = (index + 1) + '問目 · ' + q.subject + ' · ' + (pick === undefined ? '未回答' : '不正解');
+    summary.textContent = (index + 1) + '問目 · ' + q.subject + ' · ' + (pick === -1 ? '時間切れ' : pick === undefined ? '未回答' : '不正解');
     detail.append(summary);
     detail.addEventListener('toggle', () => {
       if (!detail.open || detail.childElementCount > 1) return;
@@ -254,7 +267,7 @@ function drawResult() {
           choices.append(item);
         }
       }
-      answer.textContent = (pick === undefined ? '' : 'あなたの回答：' + q.choices[pick] + '\n') + feedback(q, pick);
+      answer.textContent = (pick === undefined || pick === -1 ? '' : 'あなたの回答：' + q.choices[pick] + '\n') + feedback(q, pick);
       detail.append(source, question);
       if (choices.childElementCount) detail.append(choices);
       detail.append(answer);
@@ -264,17 +277,34 @@ function drawResult() {
   $('result').hidden = false;
 }
 function tick() {
-  const deadline = data.run?.deadline;
+  const run = data.run;
+  const q = currentQuestions[run?.at];
+  const questionDeadline = q && !Object.hasOwn(run.picks, q.id) ? run.questionDeadlines?.[q.id] : null;
+  const deadline = run?.deadline ?? questionDeadline;
   if (!deadline) { $('clock').textContent = ''; return false; }
   const remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
   $('clock').textContent = Math.floor(remaining / 60) + ':' + String(remaining % 60).padStart(2, '0');
-  if (remaining === 0) { finish(true); return true; }
+  if (remaining === 0) {
+    if (questionDeadline) {
+      run.times[q.id] = 30000;
+      run.picks[q.id] = -1;
+      enteredAt = Date.now();
+      save();
+      drawQuestion();
+    } else finish(true);
+    return true;
+  }
   return false;
 }
-$('type').onchange = drawControls;
+$('type').onchange = () => {
+  data.selectedType = $('type').value;
+  save();
+  drawControls();
+};
 $('subject').onchange = drawControls;
 $('mock').onclick = () => begin('mock');
 $('practice').onclick = () => begin('practice');
+$('paced').onclick = () => begin('paced');
 $('review').onclick = () => begin('review');
 $('previous').onclick = () => move(-1);
 $('next').onclick = () => move(1);
@@ -312,6 +342,7 @@ $('import').onchange = async event => {
   } catch (error) { $('status').textContent = error.message; }
   finally { input.value = ''; }
 };
+if (Object.hasOwn(groups, data.selectedType)) $('type').value = data.selectedType;
 if (data.run) {
   const lookup = new Map(bank().map(q => [q.id, q]));
   currentQuestions = data.run.ids.map(id => lookup.get(id));
